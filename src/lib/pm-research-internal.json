@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "brand": "Nim",
+    "role": "Product Manager",
+    "roleKo": "프로덕트 매니저",
+    "updatedAt": "2026-12-29",
+    "roleFocus": [
+      {
+        "en": "Own the creation flow from idea to export",
+        "ko": "아이디어부터 내보내기까지 제작 흐름 총괄"
+      },
+      {
+        "en": "Turn reviews and support signals into roadmap",
+        "ko": "리뷰·지원 신호를 로드맵으로 전환"
+      },
+      {
+        "en": "Model catalog, agent and MCP workflows",
+        "ko": "모델 카탈로그·에이전트·MCP 워크플로"
+      },
+      {
+        "en": "Plans, credits and pricing experiments",
+        "ko": "플랜·크레딧·가격 실험"
+      }
+    ],
+    "facts": [
+      {
+        "en": "Nim is an all-in-one AI video creation app launched in January 2025 that has grown to 5M+ users; its site lists 500+ templates, MCP agent-ready and a $0.02/s starting price.",
+        "ko": "Nim은 2025년 1월 출시해 500만 명 이상이 쓴 올인원 AI 영상 제작 앱입니다. 사이트에 500개 이상 템플릿, MCP 에이전트 지원, $0.02/s 시작 가격을 내걸고 있습니다."
+      },
+      {
+        "en": "Nim exists in three forms: a self-service web app, an MCP plugin for Claude and ChatGPT/Codex, and an ad production service for large brands.",
+        "ko": "Nim은 셀프서비스 웹앱, Claude·ChatGPT/Codex용 MCP 플러그인, 대형 브랜드용 광고 제작 서비스 세 가지 형태로 있습니다."
+      },
+      {
+        "en": "Paid plans: Starter 1,700 credits a month, Pro 4,500 plus 2,000 bonus credits, Max 12,000 plus 6,000; the watermark applies on Free and Starter plans.",
+        "ko": "유료 플랜은 Starter 월 1,700크레딧, Pro 4,500+2,000보너스, Max 12,000+6,000이며, 워터마크는 무료와 Starter에 붙습니다."
+      },
+      {
+        "en": "Nim’s pricing FAQ says a buyer who accidentally purchased an annual plan can switch to monthly if they email support within 7 days of purchase.",
+        "ko": "Nim 가격 FAQ에 따르면 실수로 연간 플랜을 산 경우 구매 후 7일 안에 지원 메일로 문의하면 월간으로 바꿔 줍니다."
+      },
+      {
+        "en": "Nim’s Trustpilot profile shows 11 reviews and a TrustScore of 2.0, with 9 reviews in the last 12 months.",
+        "ko": "Nim의 Trustpilot 프로필은 리뷰 11개, 신뢰점수 2.0이며 최근 12개월 리뷰는 9개입니다."
+      }
+    ]
+  }
+}

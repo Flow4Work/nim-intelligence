@@ -1,0 +1,249 @@
+{
+  "intro": {
+    "en": "Competitor reviews and bug reports show two problems our product opportunities do not cover yet.",
+    "ko": "경쟁 제품 리뷰와 버그 제보를 보면, 제품 기회가 아직 다루지 않은 문제가 두 가지 있습니다."
+  },
+  "question": {
+    "en": "What problems are users still hitting that our product opportunities miss?",
+    "ko": "제품 기회가 아직 다루지 못한 문제가 더 있을까요?"
+  },
+  "approachQuestion": {
+    "en": "How should we solve it? Pick a way below and I will draft the solution and blueprint.",
+    "ko": "이 문제, 어떤 방법으로 풀어볼까요? 아래에서 고르면 해결안과 설계안을 만듭니다."
+  },
+  "pickProblem": {
+    "en": "Pick the problem to solve first, and I will draft the solution and blueprint.",
+    "ko": "먼저 풀 문제를 고르면, 해결안과 실행 설계를 만들어 드립니다."
+  },
+  "otherApproach": {
+    "en": "Design with another approach",
+    "ko": "다른 해결 방법으로 설계해보기"
+  },
+  "sourceLabel": {
+    "en": "Original",
+    "ko": "원문"
+  },
+  "resultLead": {
+    "en": "Drafted the solution and the design in this direction. It is added to Product opportunities on the left and opened in the Execution blueprint.",
+    "ko": "이 방향으로 해결안과 설계안을 만들었습니다. 왼쪽 제품 기회에 추가했고, 가운데 실행 설계에 열어 두었습니다."
+  },
+  "another": {
+    "en": "Design for another problem",
+    "ko": "다른 문제점으로 설계해보기"
+  },
+  "findings": [
+    {
+      "id": "cancel-maze",
+      "letter": "A",
+      "title": {
+        "en": "Cancelling a plan takes too many steps",
+        "ko": "구독 해지에 화면이 너무 많습니다"
+      },
+      "summary": {
+        "en": "People who want to stop paying face several confirmation screens and often give up.",
+        "ko": "결제를 멈추려는 사람이 확인 화면을 여러 개 지나다 포기하기 일쑤입니다."
+      },
+      "quote": {
+        "en": "The cancellation process is deliberately confusing, with approximately five different calls to action or decision points.",
+        "ko": "해지 과정이 일부러 헷갈리게 되어 있다. 결정해야 할 화면이 다섯 개쯤 된다."
+      },
+      "source": {
+        "name": "Creatify",
+        "where": "Trustpilot",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        },
+        "date": "2026-11-02",
+        "url": "https://www.trustpilot.com/reviews/6ae8f6037bdc9058fd907b79"
+      },
+      "why": {
+        "en": "Subscribers who try to leave meet about five decisions, so many stay subscribed by mistake and later dispute the charge. Those reviews are what a new buyer reads first, and Nim still handles accidental annual plans by asking them to email support in 7 days.",
+        "ko": "해지하려는 구독자가 결정 화면을 다섯 개쯤 지나야 해서, 실수로 구독이 유지되고 나중에 결제를 다툽니다. 새로 사는 사람이 가장 먼저 읽는 글이 이런 리뷰이고, Nim도 실수로 산 연간 플랜은 7일 안에 메일로 문의해야 바꿔 줍니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "two-tap-cancel",
+          "title": {
+            "en": "Cancel in two taps with an email receipt",
+            "ko": "두 번 누르면 해지, 메일 영수증"
+          },
+          "rationale": {
+            "en": "The maze exists because each screen tries to keep the subscriber. Removing the extra screens makes leaving a single clear action, and a dated receipt answers the refund worry before it starts.",
+            "ko": "해지가 복잡한 건 화면마다 구독자를 붙잡으려 하기 때문입니다. 군더더기 화면을 없이면 해지가 한 가지 분명한 행동이 되고, 날짜가 적힌 영수증은 환불 걱정을 미리 덜어 줍니다."
+          },
+          "hint": {
+            "en": "One Cancel button, no extra screens",
+            "ko": "해지 버튼 하나, 추가 화면 없이"
+          },
+          "benchmark": [
+            {
+              "name": "Apple",
+              "text": {
+                "en": "Subscriptions cancel from Settings in a few taps, and an already cancelled plan shows a red expiry message instead of a Cancel button.",
+                "ko": "설정에서 구독을 몇 번 눌러 해지하고, 이미 해지된 구독은 해지 버튼 대신 만료 안내를 보여줍니다."
+              }
+            },
+            {
+              "name": "HeyGen",
+              "text": {
+                "en": "Its help centre walks subscribers to Manage Billing, then a single Cancel Plan button that ends billing at the cycle end.",
+                "ko": "헬프센터에서 결제 관리로 이동해 해지 버튼 하나만 누르게 하며, 결제 주기가 끝날 때 해지됩니다."
+              }
+            },
+            {
+              "name": "Stripe",
+              "text": {
+                "en": "The customer portal has one Cancel subscription option, set by the business to cancel immediately or at the period end.",
+                "ko": "고객 포털에 해지 옵션 하나가 있고, 즉시 또는 기간 종료 시점에 해지되도록 설정합니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "pause-plan",
+          "title": {
+            "en": "Offer a pause for a month or two instead of cancelling",
+            "ko": "해지 대신 한두 달 일시정지 제공"
+          },
+          "rationale": {
+            "en": "Many people cancel because one month is quiet, not because they are done. A pause keeps the credits and the habit alive, and it gives the billing team a real alternative to argue for at the cancel screen.",
+            "ko": "한 달이 한가해서 해지하는 사람이 많지, 정말 그만두려는 게 아닙니다. 일시정지는 크레딧과 습관을 살려 두고, 해지 화면에서 권할 수 있는 실제 대안이 됩니다."
+          },
+          "hint": {
+            "en": "Stop billing for a while, keep credits",
+            "ko": "잠시 결제를 멈추고 크레딧 유지"
+          },
+          "benchmark": [
+            {
+              "name": "Stripe",
+              "text": {
+                "en": "The customer portal lets customers pause a subscription for a chosen duration, with up to five pause options, and resume it automatically.",
+                "ko": "고객 포털에서 정한 기간 동안 구독을 멈추고 자동으로 다시 시작하며, 기간 선택지는 최대 다섯 개입니다."
+              }
+            },
+            {
+              "name": "HeyGen",
+              "text": {
+                "en": "Its help centre shows a Pause Plan button next to Cancel Plan on the billing screen.",
+                "ko": "결제 화면에서 해지 옆에 플랜 일시정지 버튼을 함께 안내합니다."
+              }
+            },
+            {
+              "name": "Recharge",
+              "text": {
+                "en": "It shows pause after a customer clicks cancel; 1,700 merchants using the feature saw an average 9.6% save rate.",
+                "ko": "해지 버튼을 누른 뒤 일시정지를 제안하며, 이 기능을 쓴 1,700개 판매자가 평균 9.6%의 유지 효과를 봤습니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "face-drift",
+      "letter": "B",
+      "title": {
+        "en": "The same character changes face between shots",
+        "ko": "같은 캐릭터가 장면마다 다른 얼굴"
+      },
+      "summary": {
+        "en": "In multi-shot videos the face drifts, so clips of the same person cannot be used together.",
+        "ko": "여러 장면 영상에서 얼굴이 달라져, 같은 인물의 클립을 함께 쓸 수 없습니다."
+      },
+      "quote": {
+        "en": "Within only a 6 sec scene, there was significant identity drift and an attempted correction at my expense yielded nothing.",
+        "ko": "6초 장면에서도 얼굴이 크게 달라졌고, 돈을 더 내서 고쳐봐도 소용없었습니다."
+      },
+      "source": {
+        "name": "Runway",
+        "where": "Trustpilot",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        },
+        "date": "2026-12-17",
+        "url": "https://www.trustpilot.com/reviews/6b23bd1152b771a143c94166"
+      },
+      "why": {
+        "en": "One clip is perfect and the next shows a different person, so creators regenerate or drop the shot. It matters for Nim because long scripted videos are its headline use, and every extra shot is another chance for the face to change.",
+        "ko": "어떤 클립은 완벽한데 다음 클립은 다른 사람이 나와, 다시 만들거나 그 장면을 버립니다. Nim은 긴 대본 영상을 대표 기능으로 내세우는데, 장면이 늘수록 얼굴이 바뀔 기회도 늘어납니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "character-sheet-lock",
+          "title": {
+            "en": "Save one character sheet and tag it in every shot",
+            "ko": "캐릭터 시트를 저장해 모든 장면에 지정"
+          },
+          "rationale": {
+            "en": "The face changes because each shot starts from a text prompt only. A saved character sends the same face reference to every model, so consistency stops depending on luck.",
+            "ko": "각 장면이 글 프롬프트만으로 시작해서 얼굴이 바뀝니다. 저장한 캐릭터가 모든 모델에 같은 얼굴 자료를 보내면, 일치 여부가 운에 좌우되지 않습니다."
+          },
+          "hint": {
+            "en": "Train a face once, reuse it in every clip",
+            "ko": "얼굴을 한 번 저장해 모든 클립에 재사용"
+          },
+          "benchmark": [
+            {
+              "name": "Higgsfield",
+              "text": {
+                "en": "Soul ID trains one face from 20 to 80 photos for 25 to 30 credits and reuses the same face across generations and styles.",
+                "ko": "Soul ID는 사진 20~80장으로 얼굴을 한 번 학습(25~30크레딧)해 스타일이 달라도 같은 얼굴을 씁니다."
+              }
+            },
+            {
+              "name": "Kling",
+              "text": {
+                "en": "Elements takes one to four reference images and binds the subject so its features stay stable across shots.",
+                "ko": "Elements는 참고 이미지 1~4장으로 대상을 묶어 장면이 바뀌어도 특징을 유지합니다."
+              }
+            },
+            {
+              "name": "Runway",
+              "text": {
+                "en": "Gen-4 References keeps a character consistent across lighting and locations from a single reference image.",
+                "ko": "Gen-4 References는 사진 한 장으로 조명과 장소가 달라도 같은 캐릭터를 유지합니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "face-repair",
+          "title": {
+            "en": "Repair the face in flagged shots instead of re-rendering",
+            "ko": "다시 만들지 않고 표시된 장면 얼굴만 수리"
+          },
+          "rationale": {
+            "en": "When a face does drift, the cheapest fix is to change only the face and keep the motion, clothes and background already paid for. That saves credits and avoids a new roll of the same dice.",
+            "ko": "얼굴이 틀어졌을 때 가장 싼 해법은 이미 돈을 낸 움직임·옷·배경은 두고 얼굴만 바꾸는 것입니다. 크레딧을 아끼고, 같은 문제가 또 나올 도박을 피합니다."
+          },
+          "hint": {
+            "en": "Swap in the right face on a bad shot",
+            "ko": "틀린 장면에 맞는 얼굴만 바꿔 넣기"
+          },
+          "benchmark": [
+            {
+              "name": "Higgsfield",
+              "text": {
+                "en": "Face Swap puts a chosen face into a clip that already exists, and on video it changes only the part picked.",
+                "ko": "Face Swap은 이미 만든 클립에 원하는 얼굴을 넣고, 영상에서는 고른 부분만 바꿉니다."
+              }
+            },
+            {
+              "name": "OpenArt",
+              "text": {
+                "en": "Its editor offers Replace Character on existing images and videos.",
+                "ko": "편집기에서 기존 이미지·영상의 캐릭터를 교체하는 기능을 제공합니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "checkedAt": "2026-12-29",
+  "contentPages": [
+    [
+      "Home - Make videos worth watching",
+      "홈 - Make videos worth watching",
+      "https://nim.video/"
+    ],
+    [
+      "Templates - 500+ one-click AI video workflows",
+      "템플릿 - 500개 이상 원클릭 AI 영상 워크플로",
+      "https://nim.video/templates"
+    ],
+    [
+      "Explore - community inspiration feed",
+      "Explore - 커뮤니티 영감 피드",
+      "https://nim.video/explore"
+    ],
+    [
+      "Chat - AI agent that turns ideas into videos",
+      "Chat - 아이디어를 영상으로 만드는 AI 에이전트",
+      "https://nim.video/chat"
+    ],
+    [
+      "MCP - Nim in ChatGPT and Claude",
+      "MCP - ChatGPT·Claude 안의 Nim",
+      "https://nim.video/mcp"
+    ],
+    [
+      "Subscription - Plans & Pricing",
+      "구독 - 요금제 안내",
+      "https://nim.video/subscription"
+    ],
+    [
+      "Ad Factory - managed AI ad production",
+      "Ad Factory - 대행형 AI 광고 제작",
+      "https://nim.video/ad-factory"
+    ],
+    [
+      "About Nim",
+      "Nim 소개",
+      "https://about.nim.video/"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Kaiber",
+      "price": "$10/mo Starter; $29/mo Creator; $99/mo Pro ($8/$23/$79 per month billed annually); $5 5-day trial",
+      "free": [
+        "Multi-model AI video suite: Canvas generates with Kling, Wan, Veo, Sora 2, Seedance, FLUX and Nano Banana, plus a Beat Sync music-video batch tool and a timeline Editor. Nearest direct rival in the 0.70-0.90x band below Nim.",
+        "멀티모델 AI 영상 스위트. Canvas에서 Kling, Wan, Veo, Sora 2, Seedance, FLUX, Nano Banana로 생성하고, Beat Sync 뮤직비디오 대량 제작 도구와 타임라인 Editor를 제공한다. Nim보다 작은 0.70-0.90배 구간의 가장 가까운 직접 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://kaiber.ai/pricing",
+      "note": [
+        "Multi-model AI video suite: Canvas generates with Kling, Wan, Veo, Sora 2, Seedance, FLUX and Nano Banana, plus a Beat Sync music-video batch tool and a timeline Editor. Nearest direct rival in the 0.70-0.90x band below Nim.",
+        "멀티모델 AI 영상 스위트. Canvas에서 Kling, Wan, Veo, Sora 2, Seedance, FLUX, Nano Banana로 생성하고, Beat Sync 뮤직비디오 대량 제작 도구와 타임라인 Editor를 제공한다. Nim보다 작은 0.70-0.90배 구간의 가장 가까운 직접 경쟁자."
+      ]
+    },
+    {
+      "name": "Aitubo",
+      "price": "Free $0 (50 tokens/mo); Basic $15/mo ($13 yearly); Standard $34/mo ($24 yearly); Pro $78/mo ($45 yearly)",
+      "free": [
+        "Multi-model AI image and video generation platform ('the most advanced image and video generation models are all here' - Seedream, Nano Banana, GPT Image, Kling etc.) with photo/video effects and a creator community; claims 2,000,000+ users.",
+        "멀티모델 AI 이미지·영상 생성 플랫폼. '가장 앞선 이미지·영상 생성 모델이 모두 여기 있다'며 Seedream, Nano Banana, GPT Image, Kling 등을 제공하고 포토·비디오 효과와 커뮤니티를 갖췄다. 200만 명 이상 사용자 주장."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.aitubo.ai/pricing",
+      "note": [
+        "Multi-model AI image and video generation platform ('the most advanced image and video generation models are all here' - Seedream, Nano Banana, GPT Image, Kling etc.) with photo/video effects and a creator community; claims 2,000,000+ users.",
+        "멀티모델 AI 이미지·영상 생성 플랫폼. '가장 앞선 이미지·영상 생성 모델이 모두 여기 있다'며 Seedream, Nano Banana, GPT Image, Kling 등을 제공하고 포토·비디오 효과와 커뮤니티를 갖췄다. 200만 명 이상 사용자 주장."
+      ]
+    },
+    {
+      "name": "LTX Studio",
+      "price": "Free and paid monthly/annual plans (prices on /studio/pricing; not captured in this session)",
+      "free": [
+        "Lightricks' all-in-one generative video platform for filmmakers, advertisers and creative teams: text/image-to-video on the LTX-2 model, preset visual styles, AI Characters/Objects/Locations elements, script-storyboard-edit workspace. Closest smaller rival by traffic after the 0.70-0.90x band; runs its own LTX model rather than a multi-vendor catalog.",
+        "Lightricks의 올인원 생성형 영상 플랫폼. LTX-2 모델 기반 텍스트·이미지→영상, 프리셋 비주얼 스타일, AI 캐릭터·사물·장소 요소, 스크립트-스토리보드-편집 워크스페이스를 제공한다. 0.70-0.90배 구간 다음으로 가까운 소형 경쟁자이며, 멀티벤더 카탈로그가 아닌 자사 LTX 모델을 쓴다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://ltx.studio",
+      "note": [
+        "Lightricks' all-in-one generative video platform for filmmakers, advertisers and creative teams: text/image-to-video on the LTX-2 model, preset visual styles, AI Characters/Objects/Locations elements, script-storyboard-edit workspace. Closest smaller rival by traffic after the 0.70-0.90x band; runs its own LTX model rather than a multi-vendor catalog.",
+        "Lightricks의 올인원 생성형 영상 플랫폼. LTX-2 모델 기반 텍스트·이미지→영상, 프리셋 비주얼 스타일, AI 캐릭터·사물·장소 요소, 스크립트-스토리보드-편집 워크스페이스를 제공한다. 0.70-0.90배 구간 다음으로 가까운 소형 경쟁자이며, 멀티벤더 카탈로그가 아닌 자사 LTX 모델을 쓴다."
+      ]
+    },
+    {
+      "name": "Viddo AI",
+      "price": "From $0.057/s (homepage banner); plan tiers not captured",
+      "free": [
+        "All-in-one multi-model AI video generator wrapping Google Veo 3.1, Kling 4.5, Seedance 2.6, MiniMax, Wan, Hailuo, Runway and OmniHuman with one-click video creator, prompt library, marketing-video and long-to-shorts tools; pitches 'unbeatable lowest price' per second.",
+        "Veo 3.1, Kling 4.5, Seedance 2.6, MiniMax, Wan, Hailuo, Runway, OmniHuman 등을 묶은 멀티모델 AI 영상 생성기. 원클릭 영상 제작, 프롬프트 라이브러리, 마케팅 영상·롱폼→숏폼 도구를 제공하고 초당 최저가를 내세운다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://viddo.ai/",
+      "note": [
+        "All-in-one multi-model AI video generator wrapping Google Veo 3.1, Kling 4.5, Seedance 2.6, MiniMax, Wan, Hailuo, Runway and OmniHuman with one-click video creator, prompt library, marketing-video and long-to-shorts tools; pitches 'unbeatable lowest price' per second.",
+        "Veo 3.1, Kling 4.5, Seedance 2.6, MiniMax, Wan, Hailuo, Runway, OmniHuman 등을 묶은 멀티모델 AI 영상 생성기. 원클릭 영상 제작, 프롬프트 라이브러리, 마케팅 영상·롱폼→숏폼 도구를 제공하고 초당 최저가를 내세운다."
+      ]
+    },
+    {
+      "name": "Sora (OpenAI)",
+      "price": "—",
+      "free": [
+        "OpenAI's own AI video app and the category benchmark Nim's buyers compare against. Included as a head-to-head catch-up rival on traffic (2.77x Nim) although it is a single-vendor model, not a multi-model catalog.",
+        "OpenAI의 AI 영상 앱으로, Nim 구매자가 비교하는 카테고리 기준점. 트래픽 기준(Nim의 2.77배) 따라가야 할 직접 경쟁자로 포함했으나 멀티모델 카탈로그가 아닌 단일 벤더 모델이다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://sora.com/",
+      "note": [
+        "OpenAI's own AI video app and the category benchmark Nim's buyers compare against. Included as a head-to-head catch-up rival on traffic (2.77x Nim) although it is a single-vendor model, not a multi-model catalog.",
+        "OpenAI의 AI 영상 앱으로, Nim 구매자가 비교하는 카테고리 기준점. 트래픽 기준(Nim의 2.77배) 따라가야 할 직접 경쟁자로 포함했으나 멀티모델 카탈로그가 아닌 단일 벤더 모델이다."
+      ]
+    },
+    {
+      "name": "BasedLabs",
+      "price": "Credit packs: $10 = 300 credits, $29 = 900 credits, $50 = 1,600 credits, up to $499",
+      "free": [
+        "AI image and video generator with '50+ powerful AI models' (Veo, Kling, Wan, Seedance, Nano Banana, GPT Image, FLUX...) plus video editor, face swap, voice changer and use-case pages (AI influencer, UGC, ads); credit-pack pricing; claims 'trusted by thousands of creators'.",
+        "'50개 이상의 강력한 AI 모델'(Veo, Kling, Wan, Seedance, Nano Banana, GPT Image, FLUX 등)을 제공하는 이미지·영상 생성기. 영상 편집기, 얼굴 스왑, 보이스 체인저, AI 인플루언서·UGC·광고 용도 페이지를 갖추고 크레딧 팩으로 판매한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.basedlabs.ai/pricing",
+      "note": [
+        "AI image and video generator with '50+ powerful AI models' (Veo, Kling, Wan, Seedance, Nano Banana, GPT Image, FLUX...) plus video editor, face swap, voice changer and use-case pages (AI influencer, UGC, ads); credit-pack pricing; claims 'trusted by thousands of creators'.",
+        "'50개 이상의 강력한 AI 모델'(Veo, Kling, Wan, Seedance, Nano Banana, GPT Image, FLUX 등)을 제공하는 이미지·영상 생성기. 영상 편집기, 얼굴 스왑, 보이스 체인저, AI 인플루언서·UGC·광고 용도 페이지를 갖추고 크레딧 팩으로 판매한다."
+      ]
+    },
+    {
+      "name": "Freepik (Magnific)",
+      "price": "Premium $20/mo ($14.50/mo billed annually); Pro and Business tiers also listed",
+      "free": [
+        "Rebranded 'Magnific (formerly Freepik)' AI creative platform: multi-model image and video generation (Seedance, Kling, Veo, Nano Banana...), video project editor, huge template/stock library - same 'all models + templates' proposition at 6.45x Nim's traffic.",
+        "'Magnific(구 Freepik)'로 리브랜딩한 AI 크리에이티브 플랫폼. 멀티모델 이미지·영상 생성(Seedance, Kling, Veo, Nano Banana 등), 영상 프로젝트 편집기, 방대한 템플릿·스톡 라이브러리를 제공해 '모든 모델 + 템플릿'이라는 제안이 같고 트래픽은 Nim의 6.45배다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.freepik.com/pricing",
+      "note": [
+        "Rebranded 'Magnific (formerly Freepik)' AI creative platform: multi-model image and video generation (Seedance, Kling, Veo, Nano Banana...), video project editor, huge template/stock library - same 'all models + templates' proposition at 6.45x Nim's traffic.",
+        "'Magnific(구 Freepik)'로 리브랜딩한 AI 크리에이티브 플랫폼. 멀티모델 이미지·영상 생성(Seedance, Kling, Veo, Nano Banana 등), 영상 프로젝트 편집기, 방대한 템플릿·스톡 라이브러리를 제공해 '모든 모델 + 템플릿'이라는 제안이 같고 트래픽은 Nim의 6.45배다."
+      ]
+    },
+    {
+      "name": "Krea",
+      "price": "Free $0 (100 units/day); Basic $9/mo ($5/mo annual); Pro $42/mo ($21/mo annual); Max $140/mo ($42/mo annual)",
+      "free": [
+        "'Free AI video and image studio for Pros': Seedance, Kling, Veo and other video models in one app, Krea Agent ('Describe it, Agent makes it'), AI Ad Generator, Krea Nodes, realtime and 3D tools - the closest multi-model creative-suite analogue at 43.6x Nim's traffic.",
+        "'프로를 위한 무료 AI 영상·이미지 스튜디오'. Seedance, Kling, Veo 등 영상 모델을 한 앱에 모으고 Krea Agent('설명하면 에이전트가 만든다'), AI 광고 생성기, Krea Nodes, 실시간·3D 도구를 제공한다. Nim 트래픽의 43.6배인 멀티모델 크리에이티브 스위트."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.krea.ai/pricing",
+      "note": [
+        "'Free AI video and image studio for Pros': Seedance, Kling, Veo and other video models in one app, Krea Agent ('Describe it, Agent makes it'), AI Ad Generator, Krea Nodes, realtime and 3D tools - the closest multi-model creative-suite analogue at 43.6x Nim's traffic.",
+        "'프로를 위한 무료 AI 영상·이미지 스튜디오'. Seedance, Kling, Veo 등 영상 모델을 한 앱에 모으고 Krea Agent('설명하면 에이전트가 만든다'), AI 광고 생성기, Krea Nodes, 실시간·3D 도구를 제공한다. Nim 트래픽의 43.6배인 멀티모델 크리에이티브 스위트."
+      ]
+    },
+    {
+      "name": "Higgsfield",
+      "price": "Free; Starter $19/mo (270 credits); Plus $59/mo ($30/mo billed annually, 1,200 credits); Ultra from $129/mo ($45/mo annual, 3,000 credits)",
+      "free": [
+        "'AI-native creative suite' for images, video, voice and audio with Soul ID characters, AI influencer/effects, MCP, Agentic Studios, Marketing Studio and third-party models (Veo, Kling, Wan, Seedance, MiniMax) - the fastest-growing direct rival by positioning, at 430x Nim's traffic.",
+        "이미지·영상·음성·오디오를 아우르는 'AI 네이티브 크리에이티브 스위트'. Soul ID 캐릭터, AI 인플루언서·효과, MCP, Agentic Studios, Marketing Studio와 외부 모델(Veo, Kling, Wan, Seedance, MiniMax)을 제공한다. Nim 트래픽의 430배인 최대 직접 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://higgsfield.ai/pricing.md",
+      "note": [
+        "'AI-native creative suite' for images, video, voice and audio with Soul ID characters, AI influencer/effects, MCP, Agentic Studios, Marketing Studio and third-party models (Veo, Kling, Wan, Seedance, MiniMax) - the fastest-growing direct rival by positioning, at 430x Nim's traffic.",
+        "이미지·영상·음성·오디오를 아우르는 'AI 네이티브 크리에이티브 스위트'. Soul ID 캐릭터, AI 인플루언서·효과, MCP, Agentic Studios, Marketing Studio와 외부 모델(Veo, Kling, Wan, Seedance, MiniMax)을 제공한다. Nim 트래픽의 430배인 최대 직접 경쟁자."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Comment on 'Veo 2: Our video generation model': Nim hosts Tencent Hunyuan",
+        "Comment on 'Veo 2: Our video generation model': Nim hosts Tencent Hunyuan"
+      ],
+      "url": "https://news.ycombinator.com/item?id=42437831",
+      "note": [
+        "A commenter stating 'My company (Nim) is hosting Hunyuan model' links to a quick try on Nim inside the Veo 2 launch thread.",
+        "'내 회사(Nim)가 Hunyuan 모델을 호스팅한다'는 댓글이 Veo 2 공개 스레드에서 Nim에서 바로 써보는 링크를 안내한다."
+      ]
+    },
+    {
+      "title": [
+        "Comment on 'Meta Movie Gen': trying Nim to fix Runway problems",
+        "Comment on 'Meta Movie Gen': trying Nim to fix Runway problems"
+      ],
+      "url": "https://news.ycombinator.com/item?id=41745989",
+      "note": [
+        "Reply to a user complaining about Runway, pointing to 'our new app Nim' at alpha.nim.video.",
+        "Runway 불만을 토로한 사용자에게 alpha.nim.video의 '새 앱 Nim'을 써보라고 답한 댓글이다."
+      ]
+    },
+    {
+      "title": [
+        "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+        "Show HN: Local Bakery: Local AI video generator for open and cloud AI models"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50701055",
+      "note": [
+        "Show HN for a local AI video generator supporting open and cloud models, the same multi-model category Nim plays in.",
+        "오픈 모델과 클라우드 모델을 모두 지원하는 로컬 AI 영상 생성기 Show HN으로, Nim이 속한 멀티모델 카테고리를 보여준다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/company/nimvideo",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/nimvideo",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/nim_video",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://youtube.com/@nim-ai",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Reddit r/NimVideo",
+      "url": "https://www.reddit.com/r/NimVideo/",
+      "kind": [
+        "Official community",
+        "공식 커뮤니티"
+      ]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/Z3HmHufuKP",
+      "kind": [
+        "Official community",
+        "공식 커뮤니티"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Show real credit cost before generate",
+        "생성 전 실제 크레딧 비용 표시"
+      ],
+      "body": [
+        "Starter at $17/mo promises 1,700 credits and up to 170 videos, but the published cost table charges 250 credits for a Seedance 2.5 video and 325 for Wan 3.0 Prime, so a new user can run out after about six videos. The cost is public on the pricing page yet invisible at the moment of choice.",
+        "스타터 월 $17은 1,700크레딧으로 최대 170개 영상이라고 안내하지만, 공개된 비용표에서 Seedance 2.5 영상은 250크레딧, Wan 3.0 Prime은 325크레딧이라 여섯 개면 소진된다. 비용은 가격 페이지에 공개돼 있지만 선택하는 순간에는 보이지 않는다."
+      ],
+      "hypothesis": [
+        "Showing per-model credit cost, remaining balance and an estimate in videos next to Generate reduces surprise depletion and raises first-to-second paid generation.",
+        "생성 버튼 옆에 모델별 크레딧 비용, 남은 잔액, 영상 환산 수량을 보여주면 예상 밖 소진이 줄고 첫 유료 생성에서 두 번째로 이어지는 비율이 오른다."
+      ],
+      "test": [
+        "A/B on the Create and template generate buttons for new free and Starter users over 3 weeks, 50/50 split at the user level.",
+        "크리에이트와 템플릿 생성 버튼에서 신규 무료·스타터 사용자를 3주간 사용자 단위 50대50로 나눠 A/B 테스트."
+      ],
+      "kpi": [
+        "Credits per completed video; second paid generation within 14 days.",
+        "완성 영상 당 크레딧, 14일 내 두 번째 유료 생성"
+      ],
+      "guardrail": [
+        "Generation start rate and upgrade rate must not drop.",
+        "생성 시작률과 업그레이드율이 떨어지면 안 됨"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "credits"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Lead new users with a template, not a blank prompt",
+        "빈 프롬프트 대신 템플릿으로 시작"
+      ],
+      "body": [
+        "Nim exposes 500+ templates but the home page opens on a single Try for free button, so the blank workspace is the default first screen. With 5M+ creators and a template library built as easy starting points, the first choice matters more than the editor.",
+        "Nim은 500개 이상 템플릿을 제공하지만 홈페이지는 Try for free 버튼 하나만 보여줘 빈 작업 화면이 기본 첫 화면이다. 500만 크리에이터와 쉬운 시작점으로 만든 템플릿 라이브러리를 가진 만큼 첫 선택이 편집기보다 중요하다."
+      ],
+      "hypothesis": [
+        "Sending visitors to one relevant template before signup raises qualified signup and 24-hour first render compared with the landing-first path.",
+        "가입 전에 관련 템플릿 하나로 보내는 것이 랜딩 우선 경로보다 유효 가입과 24시간 내 첫 렌더를 높인다."
+      ],
+      "test": [
+        "Redirect test on 50% of new visitors from landing to a template page keyed to referrer keyword, run for 3 weeks against the current path.",
+        "신규 방문자 50%를 유입 키워드에 맞는 템플릿 페이지로 보내 3주간 현재 경로와 비교."
+      ],
+      "kpi": [
+        "Signup completion rate and 24-hour first render rate.",
+        "가입 완료율, 24시간 내 첫 렌더 비율"
+      ],
+      "guardrail": [
+        "Bounce rate on the template page stays under 55%.",
+        "템플릿 페이지 이탈률 55% 미만 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "onboarding"
+        ],
+        "reviewTopics": [
+          "activation"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Cut MCP setup to three steps per client",
+        "MCP 연결을 세 단계로 줄이기"
+      ],
+      "body": [
+        "Nim is agent-ready and lists 16 MCP tools with OAuth 2.1 sign-in for Claude and ChatGPT, but the MCP page only shows two connect buttons. Setup depends on the client and the first prompt is left to the user.",
+        "Nim은 에이전트 대응을 내세우며 클로드·챗GPT용 16개 MCP 도구를 OAuth 2.1로 제공하지만 MCP 페이지에는 연결 버튼 두 개만 있다. 설정은 클라이언트마다 다르고 첫 프롬프트는 사용자 몫이다."
+      ],
+      "hypothesis": [
+        "A three-step guide per client plus one copyable starter prompt lifts connected users to first rendered video.",
+        "클라이언트별 세 단계 안내와 복사 가능한 시작 프롬프트 하나가 연결 사용자의 첫 렌더 도달을 높인다."
+      ],
+      "test": [
+        "A/B the MCP page for 4 weeks: current buttons versus three-step guide with starter prompts, measured on mcp_connected to mcp_tool_called.",
+        "4주간 MCP 페이지를 A/B 비교. 현재 버튼과 세 단계 가이드·시작 프롬프트를 mcp_connected에서 mcp_tool_called 전환으로 측정."
+      ],
+      "kpi": [
+        "Share of connected users who call a tool within 24 hours.",
+        "연결 사용자 중 24시간 내 도구를 호출하는 비율"
+      ],
+      "guardrail": [
+        "MCP tool error rate does not increase.",
+        "MCP 도구 오류율이 늘지 않아야 함"
+      ],
+      "evidence": {
+        "audit": [
+          "mcp"
+        ],
+        "reviewTopics": [
+          "mcp"
+        ],
+        "pages": [],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Turn failed renders into a recovery step",
+        "실패한 렌더를 회복 경로로 전환"
+      ],
+      "body": [
+        "The pricing FAQ says credits are refunded when a generation fails, so failure costs both the credit and the user's trust. Premium video models cost up to 325 credits per attempt and long videos run up to five minutes.",
+        "가격 FAQ는 생성 실패 시 크레딧을 환불한다고 안내한다. 실패는 크레딧과 신뢰를 함께 잃는 일이다. 고가 영상 모델은 한 번에 325크레딧까지 쓰고 긴 영상은 최대 5분까지 걸린다."
+      ],
+      "hypothesis": [
+        "A clear failure notice with one-tap retry on a cheaper model and a visible refund keeps users generating instead of leaving.",
+        "실패 안내와 더 저렴한 모델로 원탭 재시도, 환불 내역 표시를 함께 주면 사용자가 떠나지 않고 다시 생성한다."
+      ],
+      "test": [
+        "A/B on failed generation events for 3 weeks: current error toast versus recovery card with retry option.",
+        "실패 이벤트에서 3주간 A/B. 현재 오류 토스트와 재시도 카드 비교."
+      ],
+      "kpi": [
+        "Retry rate after failure; 24-hour return rate after a failure.",
+        "실패 후 재시도율, 실패 후 24시간 재방문율"
+      ],
+      "guardrail": [
+        "Refund complaints and support tickets do not rise.",
+        "환불 불만과 지원 문의가 늘지 않아야 함"
+      ],
+      "evidence": {
+        "audit": [
+          "generation"
+        ],
+        "reviewTopics": [
+          "reliability"
+        ],
+        "pages": [],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Cut long-video wait with checkpoints",
+        "긴 영상 대기를 구간 저장으로 줄이기"
+      ],
+      "body": [
+        "Nim markets videos up to five minutes with consistent characters as an agent skill, and several models cost 150 to 325 credits per generation. A long render that fails at the end loses the most credits and the most time.",
+        "Nim은 일관된 캐릭터로 최대 5분 영상을 만드는 기능을 에이전트 스킬로 내세우며 여러 모델이 생성당 150~325크레딧을 쓴다. 긴 렌더가 끝에서 실패하면 크레딧과 시간을 가장 많이 잃는다."
+      ],
+      "hypothesis": [
+        "Saving intermediate segments and resuming from the last good one raises long-video completion and lowers credits lost per finished long video.",
+        "중간 구간을 저장하고 마지막 정상 구간부터 이어 만들면 긴 영상 완성률이 오르고 완성 당 소실 크레딧이 줄어든다."
+      ],
+      "test": [
+        "Roll out checkpointing to 30% of long-video jobs above 60 seconds for 3 weeks and compare completion and credits per result.",
+        "60초 초과 긴 영상 작업의 30%에만 구간 저장을 적용해 3주간 완성률과 결과물 당 크레딧 비교."
+      ],
+      "kpi": [
+        "Long-video completion rate; credits spent per finished long video.",
+        "긴 영상 완성률, 완성된 긴 영상 당 소비 크레딧"
+      ],
+      "guardrail": [
+        "Median time to first render does not increase.",
+        "첫 렌더까지 중간 시간이 늘지 않아야 함"
+      ],
+      "evidence": {
+        "audit": [
+          "agent"
+        ],
+        "reviewTopics": [
+          "long video"
+        ],
+        "pages": [],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#45607a",
+      "match": "\\bnim\\b|nim video|nim ai|nim\\.video"
+    },
+    {
+      "id": "rivals",
+      "name": [
+        "Model rivals",
+        "모델 경쟁사"
+      ],
+      "color": "#8b5cf6",
+      "match": "runway|higgsfield|kling|pixverse|getartcraft|evmux|veo|sora|seedance|minimax|hailuo|ltx|\\bwan\\b|grok imagine"
+    },
+    {
+      "id": "templates",
+      "name": [
+        "Templates and ads",
+        "템플릿과 광고"
+      ],
+      "color": "#d97706",
+      "match": "template|ugc|product video|product ad|video ad|reel|photoshoot|virtual staging|avatar|influencer"
+    },
+    {
+      "id": "agent",
+      "name": [
+        "Agent and MCP",
+        "에이전트와 MCP"
+      ],
+      "color": "#0ea5e9",
+      "match": "mcp|chatgpt|claude|codex|agent|api|skill"
+    },
+    {
+      "id": "longform",
+      "name": [
+        "Long video and story",
+        "롱폼과 스토리"
+      ],
+      "color": "#be123c",
+      "match": "long video|long-form|script|story|character|consistency|lip sync|storyboard"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing and credits",
+        "가격과 크레딧"
+      ],
+      "color": "#475569",
+      "match": "pricing|price|credits?|plan|subscription|free|cheap|cost"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#94a3b8",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "rivals",
+    "templates",
+    "agent",
+    "longform",
+    "pricing",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

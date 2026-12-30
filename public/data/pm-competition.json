@@ -1,0 +1,227 @@
+{
+  "checkedAt": "2026-12-29",
+  "ownId": "nim",
+  "title": {
+    "benchmark": {
+      "en": "Product Benchmark",
+      "ko": "제품 벤치마크"
+    },
+    "demand": {
+      "en": "AI UGC Ad Demand",
+      "ko": "AI UGC 광고 수요"
+    }
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "nim",
+        "name": "Nim",
+        "own": true
+      },
+      {
+        "id": "higgsfield",
+        "name": "Higgsfield"
+      },
+      {
+        "id": "krea",
+        "name": "Krea"
+      },
+      {
+        "id": "freepik",
+        "name": "Freepik"
+      }
+    ],
+    "rows": [
+      {
+        "id": "done-for-you-ads",
+        "label": "Done-for-you ads",
+        "labelKo": "광고 대행 제작",
+        "cells": {
+          "nim": {
+            "v": "yes",
+            "note": "Ad Factory is a managed service ('Ads that win, made for you'): 50–500 ads/month from $100/ad, plus free test ads for your brand.",
+            "noteKo": "Ad Factory가 직접 제작하는 관리형 서비스. 월 50~500개, 광고당 $100부터, 무료 테스트 광고 제공.",
+            "sourceUrl": "https://nim.video/ad-factory"
+          },
+          "higgsfield": {
+            "v": "no",
+            "note": "Marketing Studio is self-serve: video-ad templates and MCP skills like /meta-ads and /ugc-flow that you run yourself; no managed ad service is listed.",
+            "noteKo": "Marketing Studio는 셀프서브 동영상 광고 템플릿과 MCP 스킬(/meta-ads, /ugc-flow)로 직접 제작. 대행 서비스 없음.",
+            "sourceUrl": "https://higgsfield.ai/marketing-studio"
+          },
+          "krea": {
+            "v": "no",
+            "note": "Self-serve only: AI Ad Generator makes 'on-brand ads from your website' and Ad Studio completes campaigns in seconds; no done-for-you ad service is listed.",
+            "noteKo": "AI Ad Generator·Ad Studio로 웹사이트에서 몇 초 만에 광고를 만드는 셀프서브 도구만 있고, 대행 서비스는 없음.",
+            "sourceUrl": "https://www.krea.ai/"
+          },
+          "freepik": {
+            "v": "no",
+            "note": "Self-serve platform: Agents, plugins and Spaces help teams 'direct the work' themselves; no done-for-you ad production service is listed.",
+            "noteKo": "에이전트·플러그인·Spaces로 팀이 직접 제작하는 셀프서브 플랫폼. 광고 대행 제작 서비스는 없음.",
+            "sourceUrl": "https://www.freepik.com/"
+          }
+        }
+      },
+      {
+        "id": "one-click-templates",
+        "label": "1-click templates",
+        "labelKo": "원클릭 템플릿",
+        "cells": {
+          "nim": {
+            "v": "yes",
+            "note": "Homepage counts 500+ templates across Ecommerce, UGC, Business and more; FAQ calls them pre-built AI workflows you finish in one click without prompts.",
+            "noteKo": "홈페이지 기준 500개 이상 템플릿. 요금 FAQ는 프롬프트 없이 클릭 한 번으로 끝나는 사전 제작 AI 워크플로라고 설명.",
+            "sourceUrl": "https://nim.video/templates"
+          },
+          "higgsfield": {
+            "v": "yes",
+            "note": "Marketing Studio ships a video-template library with counts shown: UGC 393, Product Showcase 437, Brand and Fashion 166, Motion 307.",
+            "noteKo": "Marketing Studio에 동영상 템플릿 라이브러리를 개수와 함께 공개: UGC 393, 제품 쇼케이스 437, 브랜드·패션 166, 모션 307.",
+            "sourceUrl": "https://higgsfield.ai/marketing-studio"
+          },
+          "krea": {
+            "v": "partial",
+            "note": "Community-made Mini apps and Ad Studio presets give shortcuts, but Krea publishes no curated template library or count (krea.ai/templates returns 404).",
+            "noteKo": "커뮤니티 제작 Mini apps와 Ad Studio 프리셋은 있으나, 큐레이션 템플릿 라이브러리·개수는 없음(/templates 404).",
+            "sourceUrl": "https://www.krea.ai/"
+          },
+          "freepik": {
+            "v": "partial",
+            "note": "Its 250M+ asset library includes pro-designed templates, video templates and mockups, but these are stock design assets rather than one-click AI workflows.",
+            "noteKo": "2.5억 개 자산 라이브러리에 디자인·동영상 템플릿은 있으나, 원클릭 AI 워크플로 템플릿은 아님.",
+            "sourceUrl": "https://www.freepik.com/"
+          }
+        }
+      },
+      {
+        "id": "train-character",
+        "label": "Train a character",
+        "labelKo": "캐릭터 학습",
+        "cells": {
+          "nim": {
+            "v": "no",
+            "note": "Characters come from a preferences-based MCP skill and third-party models; no page offers training a reusable character or face model on your own photos.",
+            "noteKo": "캐릭터는 취향 입력 기반 MCP 스킬과 외부 모델로 만들며, 내 사진으로 캐릭터·얼굴 모델을 학습하는 기능은 없음.",
+            "sourceUrl": "https://nim.video/mcp"
+          },
+          "higgsfield": {
+            "v": "yes",
+            "note": "Soul ID personalization creates a character from your photos and keeps identity consistent across styles, poses and lighting; nav lists Soul ID Character.",
+            "noteKo": "Soul ID로 내 사진에서 캐릭터를 만들어 어떤 스타일·포즈·조명에서도 동일 인물 유지. 메뉴에 'Soul ID Character' 표기.",
+            "sourceUrl": "https://higgsfield.ai/soul-intro"
+          },
+          "krea": {
+            "v": "yes",
+            "note": "Pricing lists LoRA training ('Train — teach Krea your style'): paid tiers include it, Basic with 50 images, while the Free tier is limited.",
+            "noteKo": "요금 페이지에 LoRA 학습('내 스타일 가르치기') 포함. Basic은 50장, 무료 플랜은 제한적.",
+            "sourceUrl": "https://www.krea.ai/pricing"
+          },
+          "freepik": {
+            "v": "yes",
+            "note": "Pricing lists 'Train AI characters' at 3,000 credits per character, with 80, 200 or 500 character slots depending on plan tier.",
+            "noteKo": "요금 페이지에 'AI 캐릭터 학습'이 캐릭터당 3,000크레딧, 플랜별 80·200·500개 슬롯으로 명시.",
+            "sourceUrl": "https://www.freepik.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "public-api",
+        "label": "Public API",
+        "labelKo": "공개 API",
+        "cells": {
+          "nim": {
+            "v": "no",
+            "note": "Nim ships as a web app plus an MCP plugin for ChatGPT and Claude; its llms.txt index and pricing FAQ list no developer API, API keys or endpoints.",
+            "noteKo": "웹앱과 ChatGPT·Claude용 MCP 플러그인이 전부. llms.txt 색인과 요금 FAQ에 개발자 API·키·엔드포인트 없음.",
+            "sourceUrl": "https://nim.video/llms.txt"
+          },
+          "higgsfield": {
+            "v": "yes",
+            "note": "Dedicated Higgsfield API page with 'Create API key', cURL, TypeScript and Python examples, and model endpoints such as Seedance, Kling and Wan.",
+            "noteKo": "전용 API 페이지에서 API 키 생성, cURL·TypeScript·Python 예제, Seedance·Kling·Wan 등 모델 엔드포인트 제공.",
+            "sourceUrl": "https://higgsfield.ai/higgsfield-api"
+          },
+          "krea": {
+            "v": "yes",
+            "note": "Krea API page and docs: create an API key, REST endpoints, async jobs and webhooks for every model at 0% markup with no seat fee.",
+            "noteKo": "Krea API 문서에서 API 키, REST 엔드포인트, 비동기 작업·웹훅을 0% 마크업·좌석비 없이 제공.",
+            "sourceUrl": "https://www.krea.ai/api"
+          },
+          "freepik": {
+            "v": "yes",
+            "note": "Magnific API (formerly Freepik API) page offers an API key, docs, playground and image, video, audio and stock endpoints for developers.",
+            "noteKo": "Magnific API(구 Freepik API)에서 API 키, 문서, 플레이그라운드와 이미지·비디오·오디오·스톡 엔드포인트 제공.",
+            "sourceUrl": "https://www.freepik.com/api"
+          }
+        }
+      },
+      {
+        "id": "audio-voice",
+        "label": "Audio & voice",
+        "labelKo": "음성·오디오",
+        "cells": {
+          "nim": {
+            "v": "partial",
+            "note": "Tools include lip sync, add sound and an MCP Voices skill, and ElevenLabs is named among models; no standalone text-to-speech, music or SFX generator is listed.",
+            "noteKo": "립싱크·소리 추가·MCP Voices 스킬과 ElevenLabs 모델은 있으나, 별도 TTS·음악·효과음 생성기는 없음.",
+            "sourceUrl": "https://nim.video/subscription"
+          },
+          "higgsfield": {
+            "v": "yes",
+            "note": "Has a free AI Text to Speech page and an Audio section, plus sound effects announced with Epidemic Sound.",
+            "noteKo": "무료 AI 텍스트→음성 전용 페이지와 오디오 섹션, Epidemic Sound 기반 효과음 기능 제공.",
+            "sourceUrl": "https://higgsfield.ai/text-to-speech"
+          },
+          "krea": {
+            "v": "yes",
+            "note": "AI Voice makes voiceovers from any script and Lipsync syncs any video to any audio; home counts 20+ tools across images, video, 3D and audio.",
+            "noteKo": "AI Voice로 대본 낭독 음성을 만들고 Lipsync로 영상에 입을 맞춤. 홈 기준 이미지·영상·3D·오디오 20+ 도구.",
+            "sourceUrl": "https://www.krea.ai/"
+          },
+          "freepik": {
+            "v": "yes",
+            "note": "Audio suite covers Text to Speech, Sound Effect Generator and Music Generator, plus an Audio API with voice cloning and lip sync.",
+            "noteKo": "TTS·효과음 생성기·음악 생성기를 갖췄고, 보이스 클로닝·립싱크 포함 오디오 API도 제공.",
+            "sourceUrl": "https://www.freepik.com/"
+          }
+        }
+      }
+    ]
+  },
+  "basis": "Every cell comes from an official company page fetched on 2026-12-29 (see cells.<company>.sourceUrl); yes = stated on an official page; partial = offered with a named limitation; no = not offered on the official pages checked.",
+  "checkedPages": {
+    "nim": [
+      "https://nim.video/",
+      "https://nim.video/ad-factory",
+      "https://nim.video/subscription",
+      "https://nim.video/mcp",
+      "https://nim.video/templates",
+      "https://nim.video/llms.txt"
+    ],
+    "higgsfield": [
+      "https://higgsfield.ai/",
+      "https://higgsfield.ai/pricing",
+      "https://higgsfield.ai/pricing.md",
+      "https://higgsfield.ai/marketing-studio",
+      "https://higgsfield.ai/mcp",
+      "https://higgsfield.ai/higgsfield-api",
+      "https://higgsfield.ai/text-to-speech",
+      "https://higgsfield.ai/soul-intro",
+      "https://higgsfield.ai/team-plan"
+    ],
+    "krea": [
+      "https://www.krea.ai/",
+      "https://www.krea.ai/pricing",
+      "https://www.krea.ai/mcp",
+      "https://www.krea.ai/api",
+      "https://docs.krea.ai/"
+    ],
+    "freepik": [
+      "https://www.freepik.com/",
+      "https://www.freepik.com/pricing",
+      "https://www.freepik.com/mcp",
+      "https://www.freepik.com/api"
+    ]
+  }
+}

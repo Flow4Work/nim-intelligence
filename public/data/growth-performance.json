@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-29",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/nim-video",
+  "crosscheck": "https://www.similarweb.com/website/nim.video/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 223850,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 111700,
+      "mom": -50.1
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      28.9
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      23.6
+    ],
+    [
+      "Search",
+      "검색",
+      19.6
+    ],
+    [
+      "Social",
+      "소셜",
+      9.8
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      6.7
+    ],
+    [
+      "Referrals",
+      "추천 유입",
+      6.3
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      3.2
+    ],
+    [
+      "Email",
+      "이메일",
+      1.9
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "Türkiye",
+      "튀르키예",
+      12.8
+    ],
+    [
+      "Brazil",
+      "브라질",
+      11.1
+    ],
+    [
+      "Mexico",
+      "멕시코",
+      11
+    ],
+    [
+      "India",
+      "인도",
+      8.7
+    ],
+    [
+      "United States",
+      "미국",
+      8
+    ],
+    [
+      "Others",
+      "기타",
+      48.4
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 169,
+    "pagesPerVisit": 4.74,
+    "bounceRate": 41.5
+  },
+  "funnelSource": "https://about.nim.video/careers",
+  "terms": "https://nim.video/subscription",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/nim.video/overview/"
+  },
+  "targets": {
+    "visits": 200000,
+    "bounceRate": 35,
+    "referralAI": 8
+  },
+  "baselineVisits": 111700
+}

@@ -1,0 +1,1963 @@
+{
+  "reviews": [
+    {
+      "id": "tp-6b29f3e780ce418eeca94bc4",
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Do NOT Recommend!  I have had numerous issues with this…",
+      "titleI18n": [
+        "Do NOT Recommend!  I have had numerous issues with this…",
+        "추천하지 않습니다! 이 회사와 여러 문제를 겪었습니다…"
+      ],
+      "summary": [
+        "A US reviewer says Nim charged her for an annual plan she cancelled seconds after purchase and would not refund it, and that her videos come out with nonsense or Russian voice text, misspelled words and malformed visuals such as a three-legged dog.",
+        "미국 사용자는 결제 직후 취소한 연간 플랜이 환불되지 않았다고 말한다. 또한 영상에서 음성 텍스트가 의미 없는 말이나 러시아어로 나오고, 철자가 틀리고, 개 다리가 세 개인 것 같은 잘못된 화면이 생성된다고 지적한다."
+      ],
+      "text": "A US reviewer says Nim charged her for an annual plan she cancelled seconds after purchase and would not refund it, and that her videos come out with nonsense or Russian voice text, misspelled words and malformed visuals such as a three-legged dog.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b29f3e780ce418eeca94bc4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b29f3e780ce418eeca94bc4",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-6ae3cf6b5d18f956aef84f78",
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Horrible",
+      "titleI18n": [
+        "Horrible",
+        "끔찍함"
+      ],
+      "summary": [
+        "An annual subscriber from Brazil says image and video generation fails with every model on both desktop and phone, and that customer support never replied despite a full year already paid.",
+        "브라질의 연간 구독자는 데스크톱과 스마트폰 모두에서 어떤 모델을 골라도 이미지와 영상 생성이 실패한다고 말한다. 1년치를 이미 결제했는데 고객지원은 아무 답이 없다고 한다."
+      ],
+      "text": "An annual subscriber from Brazil says image and video generation fails with every model on both desktop and phone, and that customer support never replied despite a full year already paid.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae3cf6b5d18f956aef84f78",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae3cf6b5d18f956aef84f78",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "g2-13438919",
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "G2",
+      "rating": 1,
+      "date": "2026-09-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Inconsistent product, poor customer service, charged incorrectly",
+      "titleI18n": [
+        "Inconsistent product, poor customer service, charged incorrectly",
+        "일관성 없는 제품, 형편없는 고객지원, 잘못된 청구"
+      ],
+      "summary": [
+        "A verified small-business user says Nim kept charging credits for error-filled outputs that ignored prompts, support ghosted him, and a request to see monthly-plan details ended in an unrefundable annual charge.",
+        "인증된 소규모 사업자 사용자는 프롬프트를 무시한 오류투성이 결과물에도 크레딧이 계속 차감됐고, 고객지원은 응답을 끊었으며, 월간 플랜을 확인하려다 환불 불가한 연간 결제가 이뤄졌다고 말한다."
+      ],
+      "text": "A verified small-business user says Nim kept charging credits for error-filled outputs that ignored prompts, support ghosted him, and a request to see monthly-plan details ended in an unrefundable annual charge.",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/nim-video/reviews/nim-video-review-13438919",
+      "listingUrl": "https://www.g2.com/products/nim-video/reviews/nim-video-review-13438919",
+      "collectedAt": "2026-12-29"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "reviewCount": 11,
+      "url": "https://www.trustpilot.com/review/nim.video",
+      "collectedAt": "2026-12-29",
+      "notes": "Live page: TrustScore 2.0 from 11 reviews; 9 published reviews visible (8x 1-star, 1x 3-star from Nov 2025), 2 not shown. Only 2 reviews fall inside 2026-07-01..2026-12-31."
+    },
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "G2",
+      "rating": 0.5,
+      "reviewCount": 1,
+      "url": "https://www.g2.com/products/nim-video/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "Profile named 'Nim Video' (sellers/nim-video). G2 page itself returns 403 from this machine; values read from websearch-cached G2 page text (last updated Nov 27, 2026): 0.5/5, 1 review, 100% 1-star, review dated 9/10/2026."
+    },
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/nim",
+      "collectedAt": "2026-12-29",
+      "notes": "Blocked: Cloudflare 403 challenge on webfetch and fetch. No rating verified."
+    },
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Capterra",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.capterra.com/search?query=Nim",
+      "collectedAt": "2026-12-29",
+      "notes": "Blocked: 403. Not verified. No Nim iOS/Android app found via iTunes Search API (queries 'nim video ai', 'nim ai video creator', 'nim video maker')."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-30",
+  "officialSources": [
+    {
+      "url": "https://nim.video/subscription",
+      "type": "official website"
+    },
+    {
+      "url": "https://about.nim.video/careers",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-higgsfield-6b347a0784f7eed3f73ff8c3",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Extremely Disappointing Experience",
+      "titleI18n": [
+        "Extremely Disappointing Experience",
+        "지극히 실망스러운 경험"
+      ],
+      "summary": [
+        "A business owner says more than 400 Higgsfield credits went to unusable generations with distorted facial features, with no accountability for the wasted credits.",
+        "사업자는 왜곡된 얼굴 등 쓸 수 없는 결과물에 400크레딧 넘게 소모됐는데 낭비된 크레딧에 대한 어떤 책임도 없었다고 말한다."
+      ],
+      "text": "A business owner says more than 400 Higgsfield credits went to unusable generations with distorted facial features, with no accountability for the wasted credits.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b347a0784f7eed3f73ff8c3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b347a0784f7eed3f73ff8c3",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-runway-6b333793d4c35b62c9582020",
+      "companyId": "runway",
+      "company": "Runway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "**Extremely disappointing results and…",
+      "titleI18n": [
+        "**Extremely disappointing results and…",
+        "**결과물이 극도로 실망스럽고…"
+      ],
+      "summary": [
+        "A trucking-apparel business says a 23-second Runway commercial came out unusable: mechanically wrong trucks, unnatural movement and people in plain black shirts instead of the merchandise.",
+        "트럭킹 의류 사업자가 Runway로 만든 23초 광고가 쓸 수 없을 정도였다고 한다. 트럭 구조가 틀리고 움직임이 부자연스러우며, 홍보하려던 의류가 아니라 평범한 검은 셔츠를 입은 사람들이 나왔다."
+      ],
+      "text": "A trucking-apparel business says a 23-second Runway commercial came out unusable: mechanically wrong trucks, unnatural movement and people in plain black shirts instead of the merchandise.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b333793d4c35b62c9582020",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b333793d4c35b62c9582020",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-runway-6b33123044d7b4560d6dfbc1",
+      "companyId": "runway",
+      "company": "Runway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "833 credits spent and no usable finished video",
+      "titleI18n": [
+        "833 credits spent and no usable finished video",
+        "크레딧 833개를 썼는데 쓸 수 있는 완성 영상이 없다"
+      ],
+      "summary": [
+        "A creator spent 833 credits with 724 charged for two clips that still had major visual errors, and says Runway's support chatbot refused a goodwill credit and would not escalate to a human billing specialist.",
+        "한 크리에이터는 심한 시각 오류가 있는 클립 두 개에 724크레딧을 포함해 833크레딧을 썼다. 고객지원 챗봇이 선의의 크레딧 보상을 거부하고 사람 결제 담당자에게 넘기지 않았다고 한다."
+      ],
+      "text": "A creator spent 833 credits with 724 charged for two clips that still had major visual errors, and says Runway's support chatbot refused a goodwill credit and would not escalate to a human billing specialist.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b33123044d7b4560d6dfbc1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b33123044d7b4560d6dfbc1",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-runway-6b32e64a1e065643607f8a0a",
+      "companyId": "runway",
+      "company": "Runway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Runway is a giant vacuum sucking up…",
+      "titleI18n": [
+        "Runway is a giant vacuum sucking up…",
+        "Runway는 크레딧을 빨아들이는 거대한 진공청소기…"
+      ],
+      "summary": [
+        "A one-line complaint calling Runway a giant vacuum that swallows credits the more you buy, and advising users to stay away.",
+        "Runway를 많이 살수록 크레딧을 더 빨아들이는 거대한 진공청소기라고 부르며 피하라고 권하는 한 줄짜리 불만이다."
+      ],
+      "text": "A one-line complaint calling Runway a giant vacuum that swallows credits the more you buy, and advising users to stay away.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b32e64a1e065643607f8a0a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32e64a1e065643607f8a0a",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-runway-6b32dd0715bd89b132a1fe6e",
+      "companyId": "runway",
+      "company": "Runway",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disappointing video quality and constant upsell pressure",
+      "titleI18n": [
+        "Disappointing video quality and constant upsell pressure",
+        "실망스러운 영상 품질과 끊임없는 업셀 압박"
+      ],
+      "summary": [
+        "A reviewer says the clips were low quality and did not match the prompts, and that every problem was answered with another prompt to pay or upgrade, with no quality gain on the paid plan.",
+        "한 사용자는 클립 품질이 낮고 프롬프트와 맞지 않았다고 한다. 문제가 생길 때마다 결제나 업그레이드를 권했지만 유료 플랜에서도 품질은 나아지지 않았다."
+      ],
+      "text": "A reviewer says the clips were low quality and did not match the prompts, and that every problem was answered with another prompt to pay or upgrade, with no quality gain on the paid plan.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b32dd0715bd89b132a1fe6e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32dd0715bd89b132a1fe6e",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-kling-6b32ffdeac727e1368426281",
+      "companyId": "kling",
+      "company": "Kling AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Created a 30 second video with 6 pages…",
+      "titleI18n": [
+        "Created a 30 second video with 6 pages…",
+        "6페이지짜리 대본으로 30초 영상을 만들었더니…"
+      ],
+      "summary": [
+        "A user says that after building a 30-second video from a six-page script, editing it charged him credits again.",
+        "6페이지 분량의 스크립트로 30초 영상을 만든 뒤, 이를 편집하려니 크레딧이 다시 차감됐다고 한다."
+      ],
+      "text": "A user says that after building a 30-second video from a six-page script, editing it charged him credits again.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b32ffdeac727e1368426281",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32ffdeac727e1368426281",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b337ab1780c3495a2fd1164",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scam company and greedy",
+      "titleI18n": [
+        "Scam company and greedy",
+        "사기 기업, 탐욕스러움"
+      ],
+      "summary": [
+        "A reviewer suspects videos are intentionally poorly rendered to burn credits and asks for draft generation that does not consume credits.",
+        "영상이 크레딧을 소모하게 하려고 일부러 엉망으로 렌더링된다고 의심하며, 크레딧을 쓰지 않는 초안 생성을 요구한다."
+      ],
+      "text": "A reviewer suspects videos are intentionally poorly rendered to burn credits and asks for draft generation that does not consume credits.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b337ab1780c3495a2fd1164",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b337ab1780c3495a2fd1164",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b334f6294a8dbb6c1d2b3a1",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unexpected $378.88 Charge – Extremely Disappointed with Higgsfield AI",
+      "titleI18n": [
+        "Unexpected $378.88 Charge – Extremely Disappointed with Higgsfield AI",
+        "예상치 못한 378.88달러 청구, Higgsfield AI에 극도로 실망"
+      ],
+      "summary": [
+        "A customer found an unexpected $378.88 charge on December 28, 2026 that he says he did not knowingly authorize.",
+        "한 고객은 2026년 12월 28일 자신이 인지하지 못한 378.88달러가 청구된 것을 발견했다고 말한다."
+      ],
+      "text": "A customer found an unexpected $378.88 charge on December 28, 2026 that he says he did not knowingly authorize.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b334f6294a8dbb6c1d2b3a1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b334f6294a8dbb6c1d2b3a1",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-invideo-6b32f54398b5fd78d0ebc753",
+      "companyId": "invideo",
+      "company": "InVideo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Worst software I have ever used",
+      "titleI18n": [
+        "Worst software I have ever used",
+        "내가 써본 최악의 소프트웨어"
+      ],
+      "summary": [
+        "A short one-star post calling InVideo the worst software the reviewer has used and saying developers should pay customers to use it.",
+        "InVideo를 써본 최악의 소프트웨어라 부르며, 개발사가 사용자에게 돈을 줘야 할 정도라고 비난하는 짧은 1점 후기다."
+      ],
+      "text": "A short one-star post calling InVideo the worst software the reviewer has used and saying developers should pay customers to use it.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b32f54398b5fd78d0ebc753",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32f54398b5fd78d0ebc753",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-kling-6b32ba693da735496ad82e76",
+      "companyId": "kling",
+      "company": "Kling AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Efficient at Collecting Payments,",
+      "titleI18n": [
+        "Efficient at Collecting Payments,",
+        "결제받는 데는 효율적,"
+      ],
+      "summary": [
+        "A Pro subscriber says detailed instructions for a singing avatar were ignored and that customer support was unresponsive.",
+        "Pro 구독자는 노래하는 아바타를 만들기 위한 상세 지시가 무시됐고 고객지원도 응답하지 않았다고 말한다."
+      ],
+      "text": "A Pro subscriber says detailed instructions for a singing avatar were ignored and that customer support was unresponsive.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b32ba693da735496ad82e76",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32ba693da735496ad82e76",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b32daff9bbbf008ba3c1cff",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Overpriced and is set up to purposely…",
+      "titleI18n": [
+        "Overpriced and is set up to purposely…",
+        "가격이 비싸고, 일부러 크레딧을…"
+      ],
+      "summary": [
+        "A user says Higgsfield is overpriced, burns credits too fast and does not reliably refund credits for failed videos.",
+        "가격이 지나치게 비싸고 크레딧 소모가 너무 빠르며, 실패한 영상의 크레딧도 제대로 환급해 주지 않는다고 한다."
+      ],
+      "text": "A user says Higgsfield is overpriced, burns credits too fast and does not reliably refund credits for failed videos.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b32daff9bbbf008ba3c1cff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32daff9bbbf008ba3c1cff",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b32cb149d0b1768463a1b53",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged for a billing period when my access was restricted",
+      "titleI18n": [
+        "Charged for a billing period when my access was restricted",
+        "이용이 제한된 기간에도 요금이 청구됨"
+      ],
+      "summary": [
+        "A Plus subscriber charged TRY 3,115.80 on December 5 says support applied the payment to a period when access had been restricted and refused to adjust the dates.",
+        "12월 5일 Plus 요금 3,115.80리라가 청구된 구독자는, 고객지원이 그 결제를 이용이 제한됐던 기간에 배정했고 날짜 조정도 거부했다고 한다."
+      ],
+      "text": "A Plus subscriber charged TRY 3,115.80 on December 5 says support applied the payment to a period when access had been restricted and refused to adjust the dates.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b32cb149d0b1768463a1b53",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32cb149d0b1768463a1b53",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b3244d0dc919184538611ff",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "It looks like a casino - Steal money without consent",
+      "titleI18n": [
+        "It looks like a casino - Steal money without consent",
+        "카지노 같다, 동의 없이 돈을 훔친다"
+      ],
+      "summary": [
+        "A user says credits disappear quickly with no clarity, that cancellation requests were followed by charges for a plan that was never active, and that the saved card cannot be removed.",
+        "사용자는 크레딧이 명확한 안내 없이 빠르게 사라지고, 해지를 요청했는데도 활성화된 적 없는 플랜으로 결제됐으며, 등록한 카드도 삭제할 수 없었다고 말한다."
+      ],
+      "text": "A user says credits disappear quickly with no clarity, that cancellation requests were followed by charges for a plan that was never active, and that the saved card cannot be removed.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b3244d0dc919184538611ff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b3244d0dc919184538611ff",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-higgsfield-6b319b1a01524c1685a45079",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great tools, but increasingly exploitative business practices",
+      "titleI18n": [
+        "Great tools, but increasingly exploitative business practices",
+        "도구는 훌륭하지만 갈수록 착취적인 영업 방식"
+      ],
+      "summary": [
+        "A professional user since August 2025 says the only Christmas upgrade offer on the existing account requires an annual plan, and calls the billing practices increasingly exploitative.",
+        "2025년 8월부터 써 온 프로 사용자는 기존 계정에 제시된 유일한 크리스마스 업그레이드 제안이 연간 플랜만 허용하며, 결제 방식이 갈수록 착취적이라고 말한다."
+      ],
+      "text": "A professional user since August 2025 says the only Christmas upgrade offer on the existing account requires an annual plan, and calls the billing practices increasingly exploitative.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b319b1a01524c1685a45079",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b319b1a01524c1685a45079",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-kling-6b304afef5fc58c008c425a4",
+      "companyId": "kling",
+      "company": "Kling AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "👎👎👎👎👎👎👎👎👎👎👎👎",
+      "titleI18n": [
+        "👎👎👎👎👎👎👎👎👎👎👎👎",
+        "👎👎👎👎👎👎👎👎👎👎👎👎"
+      ],
+      "summary": [
+        "A cancelled subscriber says 900 separately purchased top-up credits were blocked and images already generated while paying were retroactively watermarked.",
+        "구독을 취소한 사용자는 별도로 구매한 900크레딧이 차단됐고, 유료 시절 생성한 이미지에 소급해서 워터마크가 붙었다고 한다."
+      ],
+      "text": "A cancelled subscriber says 900 separately purchased top-up credits were blocked and images already generated while paying were retroactively watermarked.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b304afef5fc58c008c425a4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b304afef5fc58c008c425a4",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-krea-6b3110954ab8288f79814232",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Public page says free 3D generation — the app says upgrade",
+      "titleI18n": [
+        "Public page says free 3D generation — the app says upgrade",
+        "공개 페이지는 무료 3D 생성이라는데 앱은 업그레이드 요구"
+      ],
+      "summary": [
+        "A user says Krea's public 3D generator page presents TRELLIS and Rodin as free for free accounts, but inside the app they hit an 'Upgrade to access this model' wall.",
+        "Krea 공개 페이지는 TRELLIS와 Rodin을 무료 계정에서도 쓸 수 있는 것처럼 안내하지만, 앱 안에서는 '이 모델을 쓰려면 업그레이드' 창이 뜬다고 한다."
+      ],
+      "text": "A user says Krea's public 3D generator page presents TRELLIS and Rodin as free for free accounts, but inside the app they hit an 'Upgrade to access this model' wall.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b3110954ab8288f79814232",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b3110954ab8288f79814232",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b3180b4acd1128d2143b890",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Disappointed",
+      "titleI18n": [
+        "Disappointed",
+        "실망"
+      ],
+      "summary": [
+        "A reviewer calls the marketing predatory and support unhelpful, and says half of the generated videos do not follow the prompt.",
+        "리뷰어는 마케팅이 포식적이고 고객지원은 도움이 안 된다며, 생성된 영상의 절반이 프롬프트를 따르지 않는다고 말한다."
+      ],
+      "text": "A reviewer calls the marketing predatory and support unhelpful, and says half of the generated videos do not follow the prompt.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b3180b4acd1128d2143b890",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b3180b4acd1128d2143b890",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-kling-6b2fa5c907ffcfd7ab3fd1d6",
+      "companyId": "kling",
+      "company": "Kling AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged again while waiting for support to cancel a duplicate subscription",
+      "titleI18n": [
+        "Charged again while waiting for support to cancel a duplicate subscription",
+        "중복 구독 취소를 기다리던 중 다시 청구됨"
+      ],
+      "summary": [
+        "A team ended up with two Team Plan subscriptions, support did not cancel the duplicate, and the account was charged $294 and then about 15,786 TRY again.",
+        "한 팀은 Team Plan 구독이 두 개가 됐는데 고객지원이 중복분을 취소하지 않았고, 294달러에 이어 약 15,786튀르키예리라가 또 청구됐다."
+      ],
+      "text": "A team ended up with two Team Plan subscriptions, support did not cancel the duplicate, and the account was charged $294 and then about 15,786 TRY again.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2fa5c907ffcfd7ab3fd1d6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2fa5c907ffcfd7ab3fd1d6",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-pika-6b2dbb167f754cd209f8bff5",
+      "companyId": "pika",
+      "company": "Pika",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Credits getting wiped",
+      "titleI18n": [
+        "Credits getting wiped",
+        "크레딧이 삭제됨"
+      ],
+      "summary": [
+        "A subscriber says the 900 credits in the starter pack were deleted after a month rolled over before he had used them.",
+        "구독자는 스타터팩의 900크레딧을 다 쓰지 않은 채 한 달이 지나자 크레딧이 삭제됐다고 말한다."
+      ],
+      "text": "A subscriber says the 900 credits in the starter pack were deleted after a month rolled over before he had used them.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2dbb167f754cd209f8bff5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2dbb167f754cd209f8bff5",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-freepik-6b2c9474b4a6463cc44a0a99",
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paid €705 and it's Lost!",
+      "titleI18n": [
+        "Paid €705 and it's Lost!",
+        "705유로를 냈는데 날아감!"
+      ],
+      "summary": [
+        "A Premium+ annual user says that after a later subscription was cancelled and refunded the account showed no plan and zero credits, and that support has not clarified whether the €705 payment was refunded.",
+        "Premium+ 연간 사용자는 이후 다른 구독을 해지·환불받자 계정에 플랜도 크레딧도 없다고 떴고, 고객지원은 705유로 결제가 환불됐는지 분명히 답하지 않았다고 말한다."
+      ],
+      "text": "A Premium+ annual user says that after a later subscription was cancelled and refunded the account showed no plan and zero credits, and that support has not clarified whether the €705 payment was refunded.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2c9474b4a6463cc44a0a99",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2c9474b4a6463cc44a0a99",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-higgsfield-6b2bef8f9874dbd3e06ae52f",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged more than before, no warning, and no refund",
+      "titleI18n": [
+        "Charged more than before, no warning, and no refund",
+        "이전보다 더 결제됐고, 사전 안내도 환불도 없음"
+      ],
+      "summary": [
+        "An Ultra subscriber says the December renewal charged more than earlier renewals with no notice, and that a refund request made minutes later, before any credit was used, was refused twice under a first-purchase-only clause.",
+        "Ultra 구독자는 12월 갱신 때 이전보다 더 많이 결제됐는데 사전 안내가 없었고, 크레딧을 하나도 쓰기 전 몇 분 안에 요청한 환불이 첫 결제만 환불된다는 조항을 근거로 두 번 거절됐다고 말한다."
+      ],
+      "text": "An Ultra subscriber says the December renewal charged more than earlier renewals with no notice, and that a refund request made minutes later, before any credit was used, was refused twice under a first-purchase-only clause.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2bef8f9874dbd3e06ae52f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2bef8f9874dbd3e06ae52f",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-invideo-6b2a83312ad88bac497153ae",
+      "companyId": "invideo",
+      "company": "InVideo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Totally waste of money and can easily…",
+      "titleI18n": [
+        "Totally waste of money and can easily…",
+        "돈을 완전히 버리고, 쉽게 알 수…"
+      ],
+      "summary": [
+        "A user says he paid $100 and got only two videos, calling it money wasted.",
+        "사용자는 100달러를 냈는데 영상 두 개밖에 못 받았다며 돈을 버렸다고 말한다."
+      ],
+      "text": "A user says he paid $100 and got only two videos, calling it money wasted.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2a83312ad88bac497153ae",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a83312ad88bac497153ae",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-krea-6b2abbc3d897f24863983bbf",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Ridiculous Customer service answer…",
+      "titleI18n": [
+        "Ridiculous Customer service answer…",
+        "어이없는 고객지원 답변…"
+      ],
+      "summary": [
+        "A user says a prompt asking to keep numbers exactly still produced $2399 instead of $23.99, and Krea refused to refund credits because the video was already generated.",
+        "숫자를 그대로 유지하라고 지시했는데도 23.99달러가 2399달러로 생성됐고, Krea는 이미 생성된 영상이라며 크레딧 환급을 거부했다고 한다."
+      ],
+      "text": "A user says a prompt asking to keep numbers exactly still produced $2399 instead of $23.99, and Krea refused to refund credits because the video was already generated.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b2abbc3d897f24863983bbf",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2abbc3d897f24863983bbf",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-invideo-6b28942537657966df559a18",
+      "companyId": "invideo",
+      "company": "InVideo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I spent way more than expected working…",
+      "titleI18n": [
+        "I spent way more than expected working…",
+        "예상보다 훨씬 많은 시간을 들였는데…"
+      ],
+      "summary": [
+        "A user says his project was mostly lost near the end, and after almost two weeks he only gets apologies and escalation promises.",
+        "프로젝트가 거의 끝날 무렵 대부분 사라졌고, 거의 2주째 사과와 상부 보고 중이라는 말만 듣고 있다고 한다."
+      ],
+      "text": "A user says his project was mostly lost near the end, and after almost two weeks he only gets apologies and escalation promises.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b28942537657966df559a18",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b28942537657966df559a18",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b26938d53ba1fde878a38f7",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This has to be the weirdest platform…",
+      "titleI18n": [
+        "This has to be the weirdest platform…",
+        "가장 이상한 플랫폼임에 틀림없다…"
+      ],
+      "summary": [
+        "A creator says a bank refund for the wrong subscription led to a permanent account block, and support said they could do nothing while an ongoing series was stuck.",
+        "크리에이터는 잘못된 구독으로 은행에 환불을 요청했다가 계정이 영구 차단됐고, 진행 중이던 시리즈가 멈춘 상태에서 고객지원은 해줄 수 있는 것이 없다고 답했다고 말한다."
+      ],
+      "text": "A creator says a bank refund for the wrong subscription led to a permanent account block, and support said they could do nothing while an ongoing series was stuck.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b26938d53ba1fde878a38f7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b26938d53ba1fde878a38f7",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-pika-6b244f8988f9a39877193f99",
+      "companyId": "pika",
+      "company": "Pika",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "For absolutely no reason and without…",
+      "titleI18n": [
+        "For absolutely no reason and without…",
+        "아무 이유 없이, 설명도 없이…"
+      ],
+      "summary": [
+        "A user says quality dropped sharply and the price of one generation rose about 300%, while support replied that his skill was not up to the desired level; he cancelled.",
+        "한 사용자는 품질이 급락하고 생성 1회 가격이 약 300% 올랐다고 한다. 고객지원은 실력이 부족하다고 답했고 그는 구독을 취소했다."
+      ],
+      "text": "A user says quality dropped sharply and the price of one generation rose about 300%, while support replied that his skill was not up to the desired level; he cancelled.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b244f8988f9a39877193f99",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b244f8988f9a39877193f99",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-invideo-6b232946f07008fd899ee375",
+      "companyId": "invideo",
+      "company": "InVideo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "**A Colossal Waste of Money and Time",
+      "titleI18n": [
+        "**A Colossal Waste of Money and Time",
+        "**돈과 시간을 크게 낭비함"
+      ],
+      "summary": [
+        "A $60 InVideo AI Plus subscriber says the ads it produced had floating book covers, poorly placed graphics and illegible text, and that support admitted the product failed.",
+        "InVideo AI Plus를 60달러에 구독한 사용자는 광고에 책 표지가 떠다니고 그래픽 배치가 엉망이며 글자를 읽을 수 없었다고 한다. 고객지원도 제품이 실패했다고 인정했다고 한다."
+      ],
+      "text": "A $60 InVideo AI Plus subscriber says the ads it produced had floating book covers, poorly placed graphics and illegible text, and that support admitted the product failed.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b232946f07008fd899ee375",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b232946f07008fd899ee375",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-krea-6b212eaaa496d2286418780e",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I don not recommend - Terrible customer support. Stay away!",
+      "titleI18n": [
+        "I don not recommend - Terrible customer support. Stay away!",
+        "추천하지 않음, 최악의 고객지원. 피하세요!"
+      ],
+      "summary": [
+        "A user says Krea ignored a request to correct a VAT number on an invoice and rates the platform far below Higgsfield.",
+        "청구서의 부가세 번호를 고쳐 달라는 요청을 무시했고, 플랫폼이 Higgsfield에도 못 미친다고 평가한다."
+      ],
+      "text": "A user says Krea ignored a request to correct a VAT number on an invoice and rates the platform far below Higgsfield.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b212eaaa496d2286418780e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b212eaaa496d2286418780e",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-higgsfield-6b203e2e60b84dc7b20641ae",
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Even though I added reference images",
+      "titleI18n": [
+        "Even though I added reference images",
+        "레퍼런스 이미지를 넣었는데도"
+      ],
+      "summary": [
+        "A user says reference images were ignored and different characters were generated, and that the credits ran out while retrying, leaving too little to finish even one video.",
+        "사용자는 레퍼런스 이미지를 넣었는데도 다른 캐릭터가 생성됐고, 다시 시도하다 크레딧이 다 떨어져 영상 하나도 못 끝냈다고 말한다."
+      ],
+      "text": "A user says reference images were ignored and different characters were generated, and that the credits ran out while retrying, leaving too little to finish even one video.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b203e2e60b84dc7b20641ae",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b203e2e60b84dc7b20641ae",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-krea-6b1f01eb142a01d34246a4f4",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The website offers a \"Start Free\"…",
+      "titleI18n": [
+        "The website offers a \"Start Free\"…",
+        "웹사이트는 \"Start Free\"를 내세우는데…"
+      ],
+      "summary": [
+        "A new user says the Start Free button in onboarding is misleading because advertised models like Nano Banana 3 cannot be used without paying immediately, and asks for a clearer free tier.",
+        "신규 사용자는 온보딩의 Start Free 버튼이 오해를 부른다며, Nano Banana 3 같은 광고 모델은 바로 결제하지 않으면 쓸 수 없었고 무료 범위를 더 투명하게 안내해 달라고 말한다."
+      ],
+      "text": "A new user says the Start Free button in onboarding is misleading because advertised models like Nano Banana 3 cannot be used without paying immediately, and asks for a clearer free tier.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1f01eb142a01d34246a4f4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1f01eb142a01d34246a4f4",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-ltx-6b1b9670848801c6ee7f7eea",
+      "companyId": "ltx",
+      "company": "LTX Studio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scam!!",
+      "titleI18n": [
+        "Scam!!",
+        "사기!!"
+      ],
+      "summary": [
+        "A subscriber says the $35 monthly credits never accumulate, so eight months of unused credits disappeared, and that cancelling would forfeit them; emails get no reply.",
+        "구독자는 매달 35달러로 사는 크레딧이 쌓이지 않아 8달치 미사용 크레딧이 사라졌고, 해지하면 쓸 수도 없다고 말한다. 이메일에는 답이 없다."
+      ],
+      "text": "A subscriber says the $35 monthly credits never accumulate, so eight months of unused credits disappeared, and that cancelling would forfeit them; emails get no reply.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b1b9670848801c6ee7f7eea",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1b9670848801c6ee7f7eea",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-luma-6b1ae3e847d4d301af183fc2",
+      "companyId": "luma",
+      "company": "Luma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Worst AI program ever",
+      "titleI18n": [
+        "Worst AI program ever",
+        "최악의 AI 프로그램"
+      ],
+      "summary": [
+        "A user says Luma ignored prompts, changed the background and outfit, used up all credits and took eight hours.",
+        "사용자는 Luma가 프롬프트를 무시하고 배경과 의상을 바꿨으며, 크레딧을 다 소진하고 8시간이 걸렸다고 말한다."
+      ],
+      "text": "A user says Luma ignored prompts, changed the background and outfit, used up all credits and took eight hours.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b1ae3e847d4d301af183fc2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1ae3e847d4d301af183fc2",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-krea-6b19983f723bac53a461c180",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Money for nothing",
+      "titleI18n": [
+        "Money for nothing",
+        "돈만 날림"
+      ],
+      "summary": [
+        "A subscriber says the plan promises a certain number of images and videos but the credits were gone after a few generations, and that results ignore the prompt and burn more credits.",
+        "구독자는 플랜이 정해진 수의 이미지·영상을 약속했지만 몇 번 생성하지 않아 크레딧이 다 떨어졌고, 결과물은 프롬프트를 무시한 채 크레딧만 더 소모한다고 말한다."
+      ],
+      "text": "A subscriber says the plan promises a certain number of images and videos but the credits were gone after a few generations, and that results ignore the prompt and burn more credits.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b19983f723bac53a461c180",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b19983f723bac53a461c180",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-freepik-6b10854c3099c84dfb2303eb",
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Credits stolen for 2 consecutive months — Zero response from support",
+      "titleI18n": [
+        "Credits stolen for 2 consecutive months — Zero response from support",
+        "2달 연속 크레딧이 사라짐, 고객지원 무응답"
+      ],
+      "summary": [
+        "A Plus subscriber says 13,315 credits were consumed at the start of the December billing cycle with no usage, the second month in a row, and that support gave no ticket number or confirmation.",
+        "Plus 구독자는 12월 결제 주기 시작에 사용하지 않은 13,315크레딧이 소모됐고 2달 연속 같은 일이 벌어졌는데, 고객지원은 티켓 번호나 확인 메일도 주지 않았다고 말한다."
+      ],
+      "text": "A Plus subscriber says 13,315 credits were consumed at the start of the December billing cycle with no usage, the second month in a row, and that support gave no ticket number or confirmation.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b10854c3099c84dfb2303eb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b10854c3099c84dfb2303eb",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-freepik-6b11cc938184804cae69487b",
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Impossible to run a business with this level of inconsistency",
+      "titleI18n": [
+        "Impossible to run a business with this level of inconsistency",
+        "이 정도로 일관성이 없으면 사업을 할 수 없다"
+      ],
+      "summary": [
+        "A business user says credit pricing changes without notice, with a 10-second Seedance generation going from 1,100 to over 7,000 credits, making project budgets impossible.",
+        "비즈니스 사용자는 크레딧 가격이 통보 없이 바뀌어 10초 Seedance 생성이 1,100크레딧에서 7,000크레딧 넘게로 올랐고, 프로젝트 예산을 세울 수 없다고 말한다."
+      ],
+      "text": "A business user says credit pricing changes without notice, with a 10-second Seedance generation going from 1,100 to over 7,000 credits, making project budgets impossible.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b11cc938184804cae69487b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b11cc938184804cae69487b",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-krea-6b0e36eeaaa4099046c69a11",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "the worse ROI whatever the prompt is…",
+      "titleI18n": [
+        "the worse ROI whatever the prompt is…",
+        "프롬프트가 뭐든 최악의 ROI…"
+      ],
+      "summary": [
+        "A user says generated videos come out unusable regardless of the prompt, and that each fix is charged again, needing four to five paid edits for an acceptable result.",
+        "사용자는 프롬프트가 무엇이든 영상이 쓸 수 없게 나오고, 수정할 때마다 다시 과금되어 만족할 만한 결과까지 4~5번 유료 편집이 필요했다고 말한다."
+      ],
+      "text": "A user says generated videos come out unusable regardless of the prompt, and that each fix is charged again, needing four to five paid edits for an acceptable result.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b0e36eeaaa4099046c69a11",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0e36eeaaa4099046c69a11",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-freepik-6b0d780460b291e36b6fb7eb",
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cancelled on magnific.com, then charged £779 on the legacy account",
+      "titleI18n": [
+        "Cancelled on magnific.com, then charged £779 on the legacy account",
+        "magnific.com에서 해지했는데 구 계정으로 779파운드 결제"
+      ],
+      "summary": [
+        "A long-time user says cancelling on the new Magnific platform did not stop billing on the legacy Freepik system, and a £779 renewal followed in November; remaining credits vanished when the new account dropped to Free.",
+        "오래된 사용자는 새 Magnific 플랫폼에서 해지해도 구 Freepik 결제 시스템의 청구는 계속돼 11월에 779파운드가 결제됐고, 새 계정이 Free로 떨어지며 남은 크레딧도 사라졌다고 말한다."
+      ],
+      "text": "A long-time user says cancelling on the new Magnific platform did not stop billing on the legacy Freepik system, and a £779 renewal followed in November; remaining credits vanished when the new account dropped to Free.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b0d780460b291e36b6fb7eb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0d780460b291e36b6fb7eb",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-ltx-6b0de513ffbcbe110f402146",
+      "companyId": "ltx",
+      "company": "LTX Studio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Not one star",
+      "titleI18n": [
+        "Not one star",
+        "별 하나도 못 줌"
+      ],
+      "summary": [
+        "A user says emails to LTX Studio simply go unanswered and there is no service at all.",
+        "사용자는 LTX Studio에 보낸 이메일에 아무 답이 없고 서비스가 전혀 없다고 말한다."
+      ],
+      "text": "A user says emails to LTX Studio simply go unanswered and there is no service at all.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b0de513ffbcbe110f402146",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0de513ffbcbe110f402146",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-ltx-6b0cfd353b1ad27d0c804dc5",
+      "companyId": "ltx",
+      "company": "LTX Studio",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Free plan does not let you try the core feature before paying",
+      "titleI18n": [
+        "Free plan does not let you try the core feature before paying",
+        "무료 플랜으로는 결제 전에 핵심 기능을 못 써본다"
+      ],
+      "summary": [
+        "A new user says the free plan shows 800 credits but Storyboard asks to upgrade before anything is generated, and the demo form demands technical details, so a beginner cannot try the tool first.",
+        "신규 사용자는 무료 플랜에 800크레딧이 표시되지만 스토리보드에서 아무것도 생성하기 전에 업그레이드를 요구했고 데모 신청도 기술 질문을 강요해, 초보자는 먼저 써볼 수 없었다고 말한다."
+      ],
+      "text": "A new user says the free plan shows 800 credits but Storyboard asks to upgrade before anything is generated, and the demo form demands technical details, so a beginner cannot try the tool first.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b0cfd353b1ad27d0c804dc5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0cfd353b1ad27d0c804dc5",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-kaiber-6b0ae544bbca80b7070dce76",
+      "companyId": "kaiber",
+      "company": "Kaiber",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Un fraude",
+      "titleI18n": [
+        "Un fraude",
+        "사기"
+      ],
+      "summary": [
+        "A Spanish-speaking user says a request for a realistic video based on an existing video, audio and subtitles returned the same video with broken subtitles and worse sound.",
+        "스페인어 사용자는 기존 영상·오디오·자막을 바탕으로 리얼한 영상을 요청했는데 자막은 망가지고 소리는 더 나빠진 같은 영상이 나왔다며 사기라고 말한다."
+      ],
+      "text": "A Spanish-speaking user says a request for a realistic video based on an existing video, audio and subtitles returned the same video with broken subtitles and worse sound.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b0ae544bbca80b7070dce76",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0ae544bbca80b7070dce76",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-pika-6b069c5e810d38a9be2497af",
+      "companyId": "pika",
+      "company": "Pika",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I feel misled by this app’s…",
+      "titleI18n": [
+        "I feel misled by this app’s…",
+        "이 앱의 구독 방식에 속은 기분…"
+      ],
+      "summary": [
+        "A reviewer says he was charged $98 for an annual commitment he did not knowingly agree to and was refused a refund despite cancelling early.",
+        "후기에 따르면 작성자는 인지하지 못한 연간 약정으로 98달러를 청구됐고, 일찍 취소했는데도 환불을 거부당했다."
+      ],
+      "text": "A reviewer says he was charged $98 for an annual commitment he did not knowingly agree to and was refused a refund despite cancelling early.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b069c5e810d38a9be2497af",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b069c5e810d38a9be2497af",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-kaiber-6b04730ac7c73201ce0ec4f0",
+      "companyId": "kaiber",
+      "company": "Kaiber",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Absolute shit",
+      "titleI18n": [
+        "Absolute shit",
+        "완전 쓰레기"
+      ],
+      "summary": [
+        "A user says almost 7,000 credits are left on the account but cannot be used for anything.",
+        "사용자는 계정에 거의 7,000크레딧이 남았는데 아무것에도 쓸 수 없다고 말한다."
+      ],
+      "text": "A user says almost 7,000 credits are left on the account but cannot be used for anything.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b04730ac7c73201ce0ec4f0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b04730ac7c73201ce0ec4f0",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-ltx-6afebb48ec1de97380ef59e5",
+      "companyId": "ltx",
+      "company": "LTX Studio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Biggest waste of money I have ever…",
+      "titleI18n": [
+        "Biggest waste of money I have ever…",
+        "돈 쓴 것 중 최악의 낭비…"
+      ],
+      "summary": [
+        "A user says video generation quality was poor and that correcting a simple mistake made the whole scene glitch; a refund requested within 30 minutes of cancelling was refused.",
+        "사용자는 영상 생성 품질이 형편없었고 간단한 오류를 고치려면 장면 전체가 글리치됐으며, 해지 후 30분 안에 요청한 환불은 거절됐다고 말한다."
+      ],
+      "text": "A user says video generation quality was poor and that correcting a simple mistake made the whole scene glitch; a refund requested within 30 minutes of cancelling was refused.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6afebb48ec1de97380ef59e5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afebb48ec1de97380ef59e5",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-kaiber-6aff70cb98b5169a091d660c",
+      "companyId": "kaiber",
+      "company": "Kaiber",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-11-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great platform, lousy support",
+      "titleI18n": [
+        "Great platform, lousy support",
+        "플랫폼은 훌륭, 지원은 엉망"
+      ],
+      "summary": [
+        "A higher-education customer says the platform produces great clips but no one responds to support requests, including a month-long wait for trust documentation such as HECVAT and SOC II reports.",
+        "고등교육기관 사용자는 플랫폼은 훌륭하지만 지원 요청에 아무도 답하지 않으며, HECVAT·SOC II 같은 신뢰 문서 요청도 한 달 넘게 답이 없었다고 말한다."
+      ],
+      "text": "A higher-education customer says the platform produces great clips but no one responds to support requests, including a month-long wait for trust documentation such as HECVAT and SOC II reports.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aff70cb98b5169a091d660c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aff70cb98b5169a091d660c",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-pika-6af79a209ba637f7a19de180",
+      "companyId": "pika",
+      "company": "Pika",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Classic scam",
+      "titleI18n": [
+        "Classic scam",
+        "전형적인 사기"
+      ],
+      "summary": [
+        "A short one-star post calling Pika a classic scam that wastes time by promising something free.",
+        "무료로 뭔가를 제공한다고 약속하며 시간을 낭비시킨다며 전형적인 사기라고 비난하는 짧은 1점 후기다."
+      ],
+      "text": "A short one-star post calling Pika a classic scam that wastes time by promising something free.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6af79a209ba637f7a19de180",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af79a209ba637f7a19de180",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-krea-6af1266c38830c2b24c49407",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Misleading model selection and credit…",
+      "titleI18n": [
+        "Misleading model selection and credit…",
+        "모델 선택과 크레딧 사용이 오해를 부른다…"
+      ],
+      "summary": [
+        "A user says the model selector shows no credit charge while the selection silently switches to Krea 3 Fast, which consumes credits heavily, and wants the model and cost shown before submitting.",
+        "사용자는 모델 선택기에서 크레딧이 없다고 표시됐는데 실제로는 크레딧을 많이 쓰는 Krea 3 Fast로 바뀌어 과금됐고, 제출 전에 모델과 비용을 명확히 보여 달라고 말한다."
+      ],
+      "text": "A user says the model selector shows no credit charge while the selection silently switches to Krea 3 Fast, which consumes credits heavily, and wants the model and cost shown before submitting.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6af1266c38830c2b24c49407",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af1266c38830c2b24c49407",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-krea-6aef1a135d97d5380f8cbb2c",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Krea has TERRIBLE customer service and…",
+      "titleI18n": [
+        "Krea has TERRIBLE customer service and…",
+        "Krea 고객지원은 끔찍하고…"
+      ],
+      "summary": [
+        "A paid Pro user says a login change locked the account for more than two weeks and customer support never helped.",
+        "유료 Pro 사용자는 로그인 방식이 바뀌면서 2주 넘게 계정이 잠겼는데 고객지원은 아무 도움도 주지 않았다고 말한다."
+      ],
+      "text": "A paid Pro user says a login change locked the account for more than two weeks and customer support never helped.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6aef1a135d97d5380f8cbb2c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aef1a135d97d5380f8cbb2c",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-luma-6ae732380afb652e53ccc3d8",
+      "companyId": "luma",
+      "company": "Luma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "avoid",
+      "titleI18n": [
+        "avoid",
+        "피하세요"
+      ],
+      "summary": [
+        "A reviewer says free credits work okay but paid efficiency drops sharply and warns to multiply free-tier cost estimates by ten.",
+        "무료 크레딧은 그럭저럭 작동하지만 유료로 전환하면 효율이 급락하며, 무료 크레딧 기준 비용 견적에 10을 곱하라고 경고한다."
+      ],
+      "text": "A reviewer says free credits work okay but paid efficiency drops sharply and warns to multiply free-tier cost estimates by ten.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ae732380afb652e53ccc3d8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae732380afb652e53ccc3d8",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-kaiber-6ae5a02b99752fc6d961663f",
+      "companyId": "kaiber",
+      "company": "Kaiber",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scam! Waste of money",
+      "titleI18n": [
+        "Scam! Waste of money",
+        "사기! 돈 낭비"
+      ],
+      "summary": [
+        "A user says the product is not self-explanatory, even a ChatGPT-written prompt did not produce what was wanted, and support took over three hours to say no refund would be given.",
+        "사용자는 제품 설명이 부족해 알아보기 어렵고, ChatGPT로 쓴 프롬프트도 원하는 결과를 내지 않았으며, 고객지원은 3시간 넘게 걸려 환불이 안 된다고만 답했다고 말한다."
+      ],
+      "text": "A user says the product is not self-explanatory, even a ChatGPT-written prompt did not produce what was wanted, and support took over three hours to say no refund would be given.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6ae5a02b99752fc6d961663f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae5a02b99752fc6d961663f",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-ltx-6ae3471a106c1e26bc5ab14b",
+      "companyId": "ltx",
+      "company": "LTX Studio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "WARNING: Stay away from LTX Studio!",
+      "titleI18n": [
+        "WARNING: Stay away from LTX Studio!",
+        "경고: LTX Studio를 멀리 하라!"
+      ],
+      "summary": [
+        "A user who tested the platform once in August says a CAD $57.98 charge appeared two months later, and that a refund was refused with the policy cited and the charge unexplained.",
+        "8월에 한 번 테스트한 사용자는 두 달 뒤 갑자기 57.98 캐나다달러가 결제됐고, 환불은 규정을 근거로 거절당했으며 결제 내역에 대한 설명도 없었다고 말한다."
+      ],
+      "text": "A user who tested the platform once in August says a CAD $57.98 charge appeared two months later, and that a refund was refused with the policy cited and the charge unexplained.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae3471a106c1e26bc5ab14b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae3471a106c1e26bc5ab14b",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-freepik-6adf821eee9de4e6d4c521c1",
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "LACK OF SUPPORT AND SECURITY",
+      "titleI18n": [
+        "LACK OF SUPPORT AND SECURITY",
+        "지원과 보안의 부재"
+      ],
+      "summary": [
+        "A user says a hacked account caused more than €1,300 of damage while the AI chatbot was useless and human assistance took a 48-hour wait; the case is unresolved.",
+        "사용자는 계정이 해킹되어 1,300유로 넘는 피해가 발생했는데 AI 챗봇은 쓸모없었고 사람 도움은 48시간을 기다려야 했으며, 사건이 아직 해결되지 않았다고 말한다."
+      ],
+      "text": "A user says a hacked account caused more than €1,300 of damage while the AI chatbot was useless and human assistance took a 48-hour wait; the case is unresolved.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6adf821eee9de4e6d4c521c1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adf821eee9de4e6d4c521c1",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-freepik-6adf2ecc1ff930797d6894b4",
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Changing plans without any warning",
+      "titleI18n": [
+        "Changing plans without any warning",
+        "사전 안내 없이 플랜 변경"
+      ],
+      "summary": [
+        "An annual Premium user says four video models promised to stay free for the subscription term were later removed from the plan.",
+        "연간 Premium 사용자는 구독 기간 동안 무료로 쓸 수 있다고 보장됐던 4개 영상 모델의 혜택이 통보 없이 사라졌다고 말한다."
+      ],
+      "text": "An annual Premium user says four video models promised to stay free for the subscription term were later removed from the plan.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6adf2ecc1ff930797d6894b4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adf2ecc1ff930797d6894b4",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-kaiber-6acd55a0388f460fb9c23c4f",
+      "companyId": "kaiber",
+      "company": "Kaiber",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "**Charged $29 despite remembering…",
+      "titleI18n": [
+        "**Charged $29 despite remembering…",
+        "**해지했는데도 $29 결제…"
+      ],
+      "summary": [
+        "A trial user says the $5 five-day trial was cancelled on the first day because of video quality, yet $29 was charged on October 12, and support insisted no cancellation was logged and blamed the prompts.",
+        "체험 사용자는 영상 품질이 기대에 못 미쳐 첫날 $5 체험을 해지했는데 10월 12일 $29가 결제됐고, 고객지원은 해지 기록이 없다며 프롬프트 탓을 했다고 말한다."
+      ],
+      "text": "A trial user says the $5 five-day trial was cancelled on the first day because of video quality, yet $29 was charged on October 12, and support insisted no cancellation was logged and blamed the prompts.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6acd55a0388f460fb9c23c4f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acd55a0388f460fb9c23c4f",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-luma-6ad5c7bd405a2993c0097363",
+      "companyId": "luma",
+      "company": "Luma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This a total broken model and seems like a scam",
+      "titleI18n": [
+        "This a total broken model and seems like a scam",
+        "완전히 고장 난 모델, 사기 같음"
+      ],
+      "summary": [
+        "A reviewer says the bot keeps making thousands of mistakes that consume credits, and that customer care replied seven days later saying they could do nothing.",
+        "챗봇이 크레딧을 소모하는 실수를 수천 번 반복하고, 고객센터는 7일 뒤에 아무것도 못 한다고 답했다고 한다."
+      ],
+      "text": "A reviewer says the bot keeps making thousands of mistakes that consume credits, and that customer care replied seven days later saying they could do nothing.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ad5c7bd405a2993c0097363",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad5c7bd405a2993c0097363",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-luma-6ad18c7bc809b8edbcdc8615",
+      "companyId": "luma",
+      "company": "Luma",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This app is horrible",
+      "titleI18n": [
+        "This app is horrible",
+        "끔찍한 앱"
+      ],
+      "summary": [
+        "A user says the video looks nice but shows a different product than the one sent, Luma keeps changing it when asked, and then pushes a subscription.",
+        "영상은 그럴듯하지만 보낸 제품과 다른 물건이 나오고, 수정을 요청해도 계속 바꾸다가 구독을 권한다고 한다."
+      ],
+      "text": "A user says the video looks nice but shows a different product than the one sent, Luma keeps changing it when asked, and then pushes a subscription.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ad18c7bc809b8edbcdc8615",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad18c7bc809b8edbcdc8615",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-kaiber-6acef3838629fa3a2424ef74",
+      "companyId": "kaiber",
+      "company": "Kaiber",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Avoid Kaiber Studio [Scammers]",
+      "titleI18n": [
+        "Avoid Kaiber Studio [Scammers]",
+        "Kaiber Studio을 피하라 [사기꾼들]"
+      ],
+      "summary": [
+        "A user describes rude customer support, confusing subscription plans and poorly designed workflows, and says responses to criticism feel defensive.",
+        "사용자는 무례한 고객지원, 혼란스러운 구독 플랜, 엉성한 워크플로를 지적하며, 비판에 대한 대응이 방어적이라고 말한다."
+      ],
+      "text": "A user describes rude customer support, confusing subscription plans and poorly designed workflows, and says responses to criticism feel defensive.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6acef3838629fa3a2424ef74",
+      "listingUrl": "https://www.trustpilot.com/reviews/6acef3838629fa3a2424ef74",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-aitubo-6ac9299d2982418c829fa6dd",
+      "companyId": "aitubo",
+      "company": "Aitubo",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "TOTAL SCAM",
+      "titleI18n": [
+        "TOTAL SCAM",
+        "완전 사기"
+      ],
+      "summary": [
+        "A user says nobody at customer support ever replies and that the advertised free option does not exist, with every creation attempt met by a subscribe popup.",
+        "사용자는 고객지원 누구도 답하지 않고, 광고된 무료 옵션은 실제로 없어 생성을 시도할 때마다 구독 팝업이 뜬다고 말한다."
+      ],
+      "text": "A user says nobody at customer support ever replies and that the advertised free option does not exist, with every creation attempt met by a subscribe popup.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ac9299d2982418c829fa6dd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac9299d2982418c829fa6dd",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-krea-6aa2ddef61d58ab4d079d16b",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-09-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charges after cancellation",
+      "titleI18n": [
+        "Charges after cancellation",
+        "해지 후에도 결제"
+      ],
+      "summary": [
+        "A former subscriber says image generation crashed so often the plan was cancelled, and that $10 has been charged every month for a year afterwards until the bank blocked the merchant.",
+        "전 구독자는 이미지 생성이 자주 멈춰 해지했는데도 이후 1년 동안 매달 10달러가 결제됐고 은행이 가맹점을 차단하고 나서야 멈췄다고 말한다."
+      ],
+      "text": "A former subscriber says image generation crashed so often the plan was cancelled, and that $10 has been charged every month for a year afterwards until the bank blocked the merchant.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aa2ddef61d58ab4d079d16b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa2ddef61d58ab4d079d16b",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-krea-6a9b12c6695127f3002141f1",
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-09-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No way to cancel subscription",
+      "titleI18n": [
+        "No way to cancel subscription",
+        "구독 해지 방법이 없음"
+      ],
+      "summary": [
+        "A user says there is no way to cancel, email support is only an AI, and the Stripe cancel button they point to does not exist.",
+        "사용자는 해지 방법이 없고 이메일 고객지원은 AI일 뿐이며, 안내받은 Stripe 페이지의 해지 버튼도 존재하지 않는다고 말한다."
+      ],
+      "text": "A user says there is no way to cancel, email support is only an AI, and the Stripe cancel button they point to does not exist.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a9b12c6695127f3002141f1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a9b12c6695127f3002141f1",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-viddo-6a8d3bb1acc6ab6e4204ea43",
+      "companyId": "viddo",
+      "company": "Viddo AI",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The rejection of prompts defies logic.",
+      "titleI18n": [
+        "The rejection of prompts defies logic.",
+        "프롬프트 거절이 논리를 벗어난다."
+      ],
+      "summary": [
+        "A user says a prompt for a moderate drama returned graphic violence while a more benign prompt, using the user's own photo, was rejected for sensitivity or copyright concerns.",
+        "사용자는 온건한 드라마 프롬프트로는 과도한 폭력 영상이 나오고, 직접 찍은 사진을 쓴 더 무해한 프롬프트는 민감 정보·저작권 우려로 거절됐다고 말한다."
+      ],
+      "text": "A user says a prompt for a moderate drama returned graphic violence while a more benign prompt, using the user's own photo, was rejected for sensitivity or copyright concerns.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a8d3bb1acc6ab6e4204ea43",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8d3bb1acc6ab6e4204ea43",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-ltx-6a844d29af084f1341779c8b",
+      "companyId": "ltx",
+      "company": "LTX Studio",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "We had a terrible experience with LTX…",
+      "titleI18n": [
+        "We had a terrible experience with LTX…",
+        "LTX와 끔찍한 경험을 했다…"
+      ],
+      "summary": [
+        "A team says that after a few hours of poor results the refund was refused for exceeding a credit threshold, and that per-generation credit use was never clear.",
+        "한 팀은 몇 시간 써보고 결과가 나빠 환불을 요청했는데 크레딧 사용량이 기준을 넘었다는 이유로 거절됐고, 생성 시마다 크레딧이 얼마나 드는지 알 수 없었다고 말한다."
+      ],
+      "text": "A team says that after a few hours of poor results the refund was refused for exceeding a credit threshold, and that per-generation credit use was never clear.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a844d29af084f1341779c8b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a844d29af084f1341779c8b",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "id": "tp-freepik-6a59cf92fc05fc6ec3af740b",
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-07-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Huge credit consumption with unclear Video Upscaler confirmation",
+      "titleI18n": [
+        "Huge credit consumption with unclear Video Upscaler confirmation",
+        "확인도 제대로 안 된 Video Upscaler가 크레딧 대량 소모"
+      ],
+      "summary": [
+        "A Premium+ annual user says two Video Upscaler runs consumed 137,126 credits, over 27% of the yearly allowance and more than €100 worth, with no clear confirmation beforehand.",
+        "Premium+ 연간 사용자는 Video Upscaler 두 번 실행에 연간 크레딧의 27% 넘는 137,126크레딧(100유로 상당)이 사전 확인 없이 소모됐다고 말한다."
+      ],
+      "text": "A Premium+ annual user says two Video Upscaler runs consumed 137,126 credits, over 27% of the yearly allowance and more than €100 worth, with no clear confirmation beforehand.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a59cf92fc05fc6ec3af740b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a59cf92fc05fc6ec3af740b",
+      "collectedAt": "2026-12-30"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "runway",
+      "company": "Runway",
+      "platform": "Trustpilot",
+      "rating": 1.1,
+      "reviewCount": 452,
+      "url": "https://www.trustpilot.com/review/runwayml.com",
+      "collectedAt": "2026-12-29",
+      "notes": "Live page 2026-12-29: TrustScore 1.1, 452 reviews."
+    },
+    {
+      "companyId": "runway",
+      "company": "Runway",
+      "platform": "G2",
+      "rating": 4.2,
+      "reviewCount": 178,
+      "url": "https://www.g2.com/products/runway-2022-01-04/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 page text via websearch cache (last updated Nov 27, 2026): 4.2/5, 178 reviews, 57% 5-star, 2% 1-star."
+    },
+    {
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "reviewCount": 6553,
+      "url": "https://www.trustpilot.com/review/higgsfield.ai",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 4.0, 6,553 reviews (19% 1-star, 3% 2-star)."
+    },
+    {
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 120,
+      "url": "https://www.g2.com/products/higgsfield/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 page text via websearch cache (last updated Nov 27, 2026): 4.5/5, 120 reviews, 81% 5-star, 6% 1-star."
+    },
+    {
+      "companyId": "higgsfield",
+      "company": "Higgsfield",
+      "platform": "Capterra",
+      "rating": 4.4,
+      "reviewCount": 29,
+      "url": "https://www.capterra.com/p/10125646/Higgsfield",
+      "collectedAt": "2026-12-29",
+      "notes": "Capterra page text via websearch cache (last updated Dec 11, 2026): 4.4 from 29 reviews (22 five-star)."
+    },
+    {
+      "companyId": "kling",
+      "company": "Kling AI",
+      "platform": "Trustpilot",
+      "rating": 1.1,
+      "reviewCount": 503,
+      "url": "https://www.trustpilot.com/review/klingai.com",
+      "collectedAt": "2026-12-29",
+      "notes": "Live page: TrustScore 1.1, 503 reviews."
+    },
+    {
+      "companyId": "kling",
+      "company": "Kling AI",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 5,
+      "url": "https://www.g2.com/products/kling-ai/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 page text via websearch cache (last updated Nov 28, 2026): 4.7/5, 5 reviews, all 5-star (thin sample)."
+    },
+    {
+      "companyId": "pika",
+      "company": "Pika",
+      "platform": "Trustpilot",
+      "rating": 2.2,
+      "reviewCount": 83,
+      "url": "https://www.trustpilot.com/review/pika.art",
+      "collectedAt": "2026-12-29",
+      "notes": "Live page: TrustScore 2.2, 83 reviews."
+    },
+    {
+      "companyId": "luma",
+      "company": "Luma",
+      "platform": "Trustpilot",
+      "rating": 1.5,
+      "reviewCount": 74,
+      "url": "https://www.trustpilot.com/review/lumalabs.ai",
+      "collectedAt": "2026-12-29",
+      "notes": "Live page: TrustScore 1.5, 74 reviews."
+    },
+    {
+      "companyId": "invideo",
+      "company": "InVideo",
+      "platform": "Trustpilot",
+      "rating": 1.7,
+      "reviewCount": 1040,
+      "url": "https://www.trustpilot.com/review/invideo.io",
+      "collectedAt": "2026-12-29",
+      "notes": "Live page: TrustScore 1.7, 1,040 reviews (profile name 'Invideo Studio')."
+    },
+    {
+      "companyId": "invideo",
+      "company": "InVideo",
+      "platform": "G2",
+      "rating": 4.2,
+      "reviewCount": 185,
+      "url": "https://www.g2.com/products/invideo/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 page text via websearch cache (last updated Nov 27, 2026): 4.2/5, 185 reviews, 75% 5-star, 10% 1-star."
+    },
+    {
+      "companyId": "krea",
+      "company": "Krea",
+      "platform": "Trustpilot",
+      "rating": 3.5,
+      "reviewCount": 208,
+      "url": "https://www.trustpilot.com/review/krea.ai",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 3.5, 208 reviews (34% 1-star, 8% 2-star)."
+    },
+    {
+      "companyId": "freepik",
+      "company": "Freepik (Magnific)",
+      "platform": "Trustpilot",
+      "rating": 3.8,
+      "reviewCount": 3254,
+      "url": "https://www.trustpilot.com/review/www.magnific.com",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 3.8, 3,254 reviews on the 'Magnific' profile (formerly Freepik; 16% 1-star, 2% 2-star)."
+    },
+    {
+      "companyId": "ltx",
+      "company": "LTX Studio",
+      "platform": "Trustpilot",
+      "rating": 1.5,
+      "reviewCount": 88,
+      "url": "https://www.trustpilot.com/review/ltx.studio",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 1.5, 88 reviews (87% 1-star)."
+    },
+    {
+      "companyId": "kaiber",
+      "company": "Kaiber",
+      "platform": "Trustpilot",
+      "rating": 2.3,
+      "reviewCount": 172,
+      "url": "https://www.trustpilot.com/review/kaiber.ai",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 2.3, 172 reviews on the 'Kaiber Superstudio' profile (41% 1-star, 4% 2-star)."
+    },
+    {
+      "companyId": "viddo",
+      "company": "Viddo AI",
+      "platform": "Trustpilot",
+      "rating": 2.5,
+      "reviewCount": 22,
+      "url": "https://www.trustpilot.com/review/www.viddo.ai",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 2.5, 22 reviews (68% 1-star); only 1 review dated inside 2026 H2."
+    },
+    {
+      "companyId": "aitubo",
+      "company": "Aitubo",
+      "platform": "Trustpilot",
+      "rating": 1.6,
+      "reviewCount": 48,
+      "url": "https://www.trustpilot.com/review/aitubo.ai",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 1.6, 48 reviews (88% 1-star); only 1 review dated inside 2026 H2."
+    },
+    {
+      "companyId": "sora",
+      "company": "Sora (OpenAI)",
+      "platform": "Trustpilot",
+      "rating": 1.2,
+      "reviewCount": 1535,
+      "url": "https://www.trustpilot.com/review/openai.com",
+      "collectedAt": "2026-12-30",
+      "notes": "OpenAI company profile on Trustpilot (sora.com has no page of its own): TrustScore 1.2, 1,535 reviews, 85% 1-star. Recent reviews concern ChatGPT and Codex, none mention Sora, so no Sora review row is attributed from it."
+    },
+    {
+      "companyId": "basedlabs",
+      "company": "BasedLabs",
+      "platform": "Trustpilot",
+      "rating": 2.7,
+      "reviewCount": 11,
+      "url": "https://www.trustpilot.com/review/basedlabs.ai",
+      "collectedAt": "2026-12-30",
+      "notes": "Live page 2026-12-30: TrustScore 2.7, 11 reviews (73% 1-star); newest review is April 2026, none inside 2026 H2."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-30",
+    "pages": [
+      "https://www.trustpilot.com/review/higgsfield.ai",
+      "https://www.trustpilot.com/review/krea.ai",
+      "https://www.trustpilot.com/review/www.magnific.com",
+      "https://www.trustpilot.com/review/ltx.studio",
+      "https://www.trustpilot.com/review/kaiber.ai",
+      "https://www.trustpilot.com/review/www.viddo.ai",
+      "https://www.trustpilot.com/review/aitubo.ai",
+      "https://www.trustpilot.com/review/openai.com",
+      "https://www.trustpilot.com/review/basedlabs.ai",
+      "https://www.trustpilot.com/review/runwayml.com",
+      "https://www.trustpilot.com/review/pika.art",
+      "https://www.trustpilot.com/review/klingai.com",
+      "https://www.trustpilot.com/review/lumalabs.ai",
+      "https://www.trustpilot.com/review/invideo.io"
+    ],
+    "counts": {
+      "higgsfield": 11,
+      "runway": 4,
+      "kling": 4,
+      "invideo": 4,
+      "krea": 10,
+      "pika": 4,
+      "freepik": 7,
+      "ltx": 6,
+      "luma": 4,
+      "kaiber": 6,
+      "aitubo": 1,
+      "viddo": 1
+    }
+  },
+  "brandLogos": {
+    "nim": "/brand/agent-mochi.webp",
+    "runway": "",
+    "higgsfield": "",
+    "kling": "",
+    "pika": "",
+    "luma": "",
+    "invideo": "",
+    "krea": "",
+    "freepik": "",
+    "ltx": "",
+    "kaiber": "",
+    "viddo": "",
+    "aitubo": "",
+    "sora": "",
+    "basedlabs": ""
+  },
+  "names": {
+    "nim": "Nim",
+    "runway": "Runway",
+    "higgsfield": "Higgsfield",
+    "kling": "Kling AI",
+    "pika": "Pika",
+    "luma": "Luma",
+    "invideo": "InVideo",
+    "krea": "Krea",
+    "freepik": "Freepik (Magnific)",
+    "ltx": "LTX Studio",
+    "kaiber": "Kaiber",
+    "viddo": "Viddo AI",
+    "aitubo": "Aitubo",
+    "sora": "Sora (OpenAI)",
+    "basedlabs": "BasedLabs"
+  },
+  "profiles": {
+    "nim": {
+      "model": [
+        "Multi-model AI video creation app (model catalog + templates + AI agent)",
+        "멀티모델 AI 영상 제작 앱(모델 카탈로그 + 템플릿 + AI 에이전트)"
+      ],
+      "price": [
+        "From $17/mo monthly, $14/mo annual",
+        "시작가 $17/mo monthly, $14/mo annual"
+      ],
+      "priceUrl": "https://nim.video/subscription",
+      "difference": [
+        "Nim is an all-in-one, multi-model AI video creation app: 50+ video and image models (Veo, Kling, Seedance, MiniMax, Wan, Grok, FLUX, Nano Banana, GPT Image and more), 500+ one-click templates and an AI agent, delivered as a web workspace, an MCP plugin for ChatGPT and Claude, and a done-for-you Ad Factory service for brands.",
+        "Nim은 50개 이상의 영상·이미지 AI 모델(Veo, Kling, Seedance, MiniMax, Wan, Grok, FLUX, Nano Banana, GPT Image 등)과 500개 이상의 원클릭 템플릿, AI 에이전트를 한곳에 모은 멀티모델 AI 영상 제작 앱이다. 웹 워크스페이스, ChatGPT·Claude용 MCP 플러그인, 브랜드용 대행 서비스 Ad Factory로 제공된다."
+      ]
+    }
+  },
+  "ownId": "nim"
+}

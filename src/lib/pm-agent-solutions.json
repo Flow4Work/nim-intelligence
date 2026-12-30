@@ -1,0 +1,2620 @@
+{
+  "proposals": [
+    {
+      "id": "two-tap-cancel",
+      "topic": {
+        "en": "Easy to leave",
+        "ko": "쉬운 해지"
+      },
+      "title": {
+        "en": "Cancel a plan in two taps",
+        "ko": "두 번 누르면 구독 해지"
+      },
+      "problem": {
+        "en": "Subscribers who want to stop paying face several confirmation screens and often give up.",
+        "ko": "결제를 멈추려는 구독자가 확인 화면을 여러 개 지나다 지쳐 포기합니다."
+      },
+      "feature": {
+        "en": "One Cancel button ends renewal at the period end and emails a dated receipt.",
+        "ko": "해지 버튼 하나로 다음 결제를 멈추고, 날짜가 적힌 영수증을 메일로 보냅니다."
+      },
+      "how": [
+        {
+          "en": "Put one Cancel subscription button at the top of the plan page.",
+          "ko": "플랜 페이지 맨 위에 해지 버튼 하나를 둡니다."
+        },
+        {
+          "en": "Ask one optional reason, stop renewal at the period end, email a receipt.",
+          "ko": "이유는 선택으로 한 번 묻고, 다음 결제를 멈춘 뒤 영수증을 보냅니다."
+        }
+      ],
+      "flow": {
+        "en": "Plan page → Cancel → optional reason → receipt email",
+        "ko": "플랜 페이지 → 해지 → 선택 이유 → 영수증 메일"
+      },
+      "success": {
+        "en": "Cancel completion rate",
+        "ko": "해지 완료율"
+      },
+      "validation": {
+        "en": "Cancel-flow A/B, 3 weeks",
+        "ko": "해지 화면 A/B 3주"
+      },
+      "planTask": {
+        "id": "pm-two-tap-cancel",
+        "en": "Ship a one-screen cancel with email receipt",
+        "ko": "한 화면 해지·메일 영수증 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 6,
+        "end": 16,
+        "stepsEn": [
+          "Move cancel to one button on the plan page.",
+          "Stop renewal at the period end and send a dated receipt.",
+          "Measure how many people finish cancelling."
+        ],
+        "stepsKo": [
+          "해지를 플랜 페이지의 버튼 하나로 옮깁니다.",
+          "다음 결제를 멈추고 날짜가 적힌 영수증을 보냅니다.",
+          "해지를 끝까지 마친 비율을 측정합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Cancel in two taps",
+          "ko": "두 번 누르면 해지"
+        },
+        "problem": {
+          "en": "Cancelling takes five confusing decisions.",
+          "ko": "해지에 확인 화면이 다섯 개나 필요합니다."
+        },
+        "opportunity": {
+          "en": "One Cancel button ends renewal and sends a receipt.",
+          "ko": "해지 버튼 하나로 갱신을 멈추고 영수증을 보냅니다."
+        },
+        "detail": {
+          "en": "Subscribers said cancelling takes about five confusing decisions. With one Cancel button and an emailed receipt, they can stop renewal in two taps.",
+          "ko": "구독자들은 해지에 확인 화면이 다섯 개나 필요하다고 적었습니다. 이에 따라, 해지 버튼 하나와 메일 영수증을 주는 해결책을 통해 두 번 누르고 갱신을 멈출 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "HeyGen",
+          "domain": "heygen.com",
+          "logo": ""
+        },
+        {
+          "name": "Creatify",
+          "domain": "creatify.ai",
+          "logo": ""
+        },
+        {
+          "name": "OpenArt",
+          "domain": "openart.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Cancelling ends in two taps",
+            "ko": "두 번 누르면 해지 끝"
+          },
+          "sub": {
+            "en": "cancel and receipt",
+            "ko": "해지와 영수증"
+          },
+          "activity": {
+            "en": "One button on the plan page stops the next payment at the period end and emails a dated receipt.",
+            "ko": "플랜 페이지의 버튼 하나가 다음 결제를 멈추고 날짜가 적힌 영수증을 메일로 보냅니다."
+          }
+        },
+        "children": [
+          {
+            "id": "one-button",
+            "name": {
+              "en": "Single Cancel button",
+              "ko": "해지 버튼 하나"
+            },
+            "activity": {
+              "en": "Ends renewal at the end of the paid period, with no extra screens.",
+              "ko": "추가 화면 없이 결제 기간이 끝나는 날 갱신을 멈춥니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "reason-optional",
+            "name": {
+              "en": "Optional reason",
+              "ko": "선택 이유"
+            },
+            "activity": {
+              "en": "Asks why in one optional tap and never blocks the cancel.",
+              "ko": "이유를 선택으로 한 번 묻고 해지를 막지 않습니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "receipt-email",
+            "name": {
+              "en": "Receipt email",
+              "ko": "영수증 메일"
+            },
+            "activity": {
+              "en": "Emails the end date and the amount no longer charged.",
+              "ko": "종료 날짜와 더 청구되지 않을 금액을 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "One Cancel button, an optional reason and an emailed receipt.",
+              "ko": "해지 버튼 하나, 선택 이유, 메일 영수증."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "One button · receipt",
+              "ko": "버튼 하나 · 영수증"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "One-screen cancel",
+              "ko": "한 화면 해지"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Single Cancel button on the plan page",
+                  "ko": "플랜 페이지에 해지 버튼 하나"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Optional one-tap reason",
+                  "ko": "선택형 한 번 이유"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Dated receipt by email",
+                  "ko": "날짜 적힌 메일 영수증"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · pause option before cancel",
+                  "ko": "나중 · 해지 전 일시정지 제안"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of people who start to cancel and finish.",
+              "ko": "해지를 시작한 사람 중 끝까지 마친 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Cancel completion rate",
+              "ko": "해지 완료율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Cancels finished",
+              "ko": "해지 완료율"
+            },
+            "cardDesc": {
+              "en": "Finished ÷ started.",
+              "ko": "완료 ÷ 시작."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Cancels finished on the first visit",
+                  "ko": "첫 방문에 끝낸 해지"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with the old cancel flow",
+                  "ko": "기존 해지 흐름과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · cancels undone by mistake",
+                  "ko": "가드레일 · 실수로 해지한 경우"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B between the old flow and one button for three weeks.",
+              "ko": "기존 흐름과 버튼 하나를 3주 동안 A/B로 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Cancel A/B · 3 weeks",
+              "ko": "해지 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Cancel-flow A/B",
+              "ko": "해지 화면 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, all paid plans.",
+              "ko": "3주, 모든 유료 플랜."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Half of cancel visitors get one button",
+                  "ko": "해지 방문자 절반에 버튼 하나"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Record screens reached and finished cancels",
+                  "ko": "도달 화면과 완료 건 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if completion rises and tickets fall",
+                  "ko": "완료율이 오르고 문의가 줄면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Fewer cancels means less revenue.",
+              "ko": "해지가 줄지 않아 매출이 줄 수 있음."
+            },
+            "fix": {
+              "en": "Measure complaints and chargebacks too.",
+              "ko": "불만·결제 취소 건도 함께 봅니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Accidental cancels rise.",
+              "ko": "실수로 해지하는 경우가 늘 수 있음."
+            },
+            "fix": {
+              "en": "Show the end date and a one-tap undo.",
+              "ko": "종료 날짜와 한 번 되돌리기를 보여줍니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A subscriber who opens the plan page can stop renewal with one Cancel button and gets a dated receipt by email.",
+          "ko": "플랜 페이지를 연 구독자는 해지 버튼 하나로 갱신을 멈추고 날짜가 적힌 영수증을 메일로 받습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Open the plan page",
+              "ko": "플랜 페이지 열기"
+            },
+            "description": {
+              "en": "A subscriber who wants to stop paying opens the plan page and sees one Cancel subscription button.",
+              "ko": "결제를 멈추려는 구독자가 플랜 페이지를 열면 해지 버튼 하나가 보입니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Cancel is confirmed",
+              "ko": "해지 확정"
+            },
+            "description": {
+              "en": "One optional reason is asked and the cancel is accepted at once; renewal stops at the end of the paid period.",
+              "ko": "선택 이유를 한 번 묻고 두 번째 확인을 누르면 해지가 저장됩니다. 갱신은 결제한 기간이 끝나는 날 멈춥니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Receipt arrives",
+              "ko": "영수증 도착"
+            },
+            "description": {
+              "en": "An email shows the end date, the last payment and the amount no longer charged.",
+              "ko": "메일에 종료 날짜, 마지막 결제, 더 청구되지 않을 금액이 나옵니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Plan page",
+              "ko": "플랜 페이지"
+            },
+            "note": {
+              "en": "Cancel tab",
+              "ko": "해지 탭"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Two taps done?",
+              "ko": "두 번 눌렀나?"
+            },
+            "note": {
+              "en": "button then confirm",
+              "ko": "버튼 후 확인"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Receipt sent",
+              "ko": "영수증 발송"
+            },
+            "note": {
+              "en": "renewal stopped",
+              "ko": "갱신 중지"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Billing update",
+              "ko": "결제 갱신 처리"
+            },
+            "note": {
+              "en": "Stripe portal",
+              "ko": "Stripe 포털"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side",
+            "type": "page",
+            "label": {
+              "en": "Reason screen",
+              "ko": "이유 화면"
+            },
+            "note": {
+              "en": "step two, optional",
+              "ko": "2단계, 선택"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Finish cancel",
+              "ko": "해지 마치기"
+            },
+            "note": {
+              "en": "confirm once",
+              "ko": "한 번 확인"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "sidecheck",
+            "type": "logic",
+            "label": {
+              "en": "Cancel saved?",
+              "ko": "해지 저장됨?"
+            },
+            "note": {
+              "en": "renewal flag off",
+              "ko": "갱신 꺼짐"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "stop",
+            "type": "page",
+            "label": {
+              "en": "Try again",
+              "ko": "다시 시도"
+            },
+            "note": {
+              "en": "shown to user",
+              "ko": "사용자에게 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "side",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "sidecheck"
+          },
+          {
+            "from": "sidecheck",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "sidecheck",
+            "to": "stop",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "icon": "chart",
+          "name": {
+            "en": "Cancels finished, not dropped",
+            "ko": "해지 완료율"
+          },
+          "activity": {
+            "en": "Share of people who start to cancel and finish.",
+            "ko": "해지를 시작한 사람 중 끝까지 마친 비율."
+          }
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log cancel steps",
+              "ko": "해지 단계 기록"
+            },
+            "activity": {
+              "en": "Record each screen reached in the cancel flow.",
+              "ko": "해지 흐름에서 도달한 화면을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Old flow vs one button for 3 weeks.",
+              "ko": "기존 흐름과 버튼 하나를 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-kpi",
+            "name": {
+              "en": "Billing tickets",
+              "ko": "결제 문의"
+            },
+            "activity": {
+              "en": "Track tickets about cancel and refund.",
+              "ko": "해지·환급 관련 문의를 추적합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly cancel digest",
+              "ko": "주간 해지 요약"
+            },
+            "activity": {
+              "en": "Post completion and ticket numbers to Slack.",
+              "ko": "완료율과 문의 수를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pause-plan",
+      "topic": {
+        "en": "Pause not cancel",
+        "ko": "해지 대신 멈춤"
+      },
+      "title": {
+        "en": "Pause the plan, keep the credits",
+        "ko": "구독 잠시 멈추고 크레딧 유지"
+      },
+      "problem": {
+        "en": "Freelancers with a quiet month cancel for good because the only choice is to keep paying or lose access.",
+        "ko": "한 달이 한가한 프리랜서는 계속 결제하거나 이용권을 잃거나 둘 중 하나라 아예 해지해 버립니다."
+      },
+      "feature": {
+        "en": "Pause billing for one to three months, keep credits, and resume on the chosen date.",
+        "ko": "1~3개월 결제를 멈추고 크레딧을 지키며, 고른 날짜에 다시 시작합니다."
+      },
+      "how": [
+        {
+          "en": "Offer Pause next to Cancel with one to three month choices.",
+          "ko": "해지 옆에 일시정지를 두고 1~3개월 중 고르게 합니다."
+        },
+        {
+          "en": "Keep credits during the pause and resume billing on the chosen date.",
+          "ko": "쉬는 동안 크레딧을 유지하고 고른 날짜에 결제를 다시 시작합니다."
+        }
+      ],
+      "flow": {
+        "en": "Plan page → Pause → pick a length → resume on date",
+        "ko": "플랜 페이지 → 일시정지 → 기간 선택 → 날짜에 재개"
+      },
+      "success": {
+        "en": "Paused plans resumed",
+        "ko": "일시정지 후 재개율"
+      },
+      "validation": {
+        "en": "Pause offer A/B, 6 weeks",
+        "ko": "일시정지 A/B 6주"
+      },
+      "planTask": {
+        "id": "pm-pause-plan",
+        "en": "Ship pause with kept credits and auto resume",
+        "ko": "크레딧 유지·자동 재개 일시정지 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 10,
+        "end": 22,
+        "stepsEn": [
+          "Add Pause next to Cancel with one to three month choices.",
+          "Keep credits during the pause and email the resume date.",
+          "Resume billing on the chosen date unless the user cancels."
+        ],
+        "stepsKo": [
+          "해지 옆에 1~3개월 일시정지를 추가합니다.",
+          "쉬는 동안 크레딧을 유지하고 재개 날짜를 메일로 보냅니다.",
+          "사용자가 해지하지 않으면 고른 날짜에 결제를 다시 시작합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Pause instead of losing the plan",
+          "ko": "해지 대신 잠시 멈추기"
+        },
+        "problem": {
+          "en": "A quiet month pushes subscribers to cancel for good.",
+          "ko": "한가한 달 때문에 구독자들이 영영 해지해 버립니다."
+        },
+        "opportunity": {
+          "en": "Pause billing for a month or two and keep credits.",
+          "ko": "한두 달 결제를 멈추고 크레딧은 그대로 둡니다."
+        },
+        "detail": {
+          "en": "Subscribers who cancel after a quiet month lose their plan. With a pause that keeps credits, they can stop billing for a while and return.",
+          "ko": "한 달 쉬려던 구독자들이 해지 후 플랜을 잃어버립니다. 이에 따라, 크레딧을 지키고 원하는 날짜에 다시 시작하는 일시정지 해결책을 통해 잠시 결제를 멈췄다 돌아올 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "HeyGen",
+          "domain": "heygen.com",
+          "logo": ""
+        },
+        {
+          "name": "Runway",
+          "domain": "runwayml.com",
+          "logo": ""
+        },
+        {
+          "name": "Arcads",
+          "domain": "arcads.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Quiet months pause, not cancel",
+            "ko": "한가한 달은 해지 대신 멈춤"
+          },
+          "sub": {
+            "en": "the resume date",
+            "ko": "다시 시작할 날짜"
+          },
+          "activity": {
+            "en": "A subscriber pauses billing for one to three months, keeps credits and resumes on the chosen date.",
+            "ko": "구독자는 1~3개월 결제를 멈추고 크레딧을 지킨 뒤 고른 날짜에 다시 시작합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "pause-offer",
+            "name": {
+              "en": "Pause offer",
+              "ko": "일시정지 제안"
+            },
+            "activity": {
+              "en": "Shows Pause beside Cancel with one to three month choices.",
+              "ko": "해지 옆에 1~3개월 선택지를 가진 일시정지를 보여줍니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "keep-credits",
+            "name": {
+              "en": "Credits held",
+              "ko": "크레딧 보관"
+            },
+            "activity": {
+              "en": "Leaves the remaining credits on the account while billing is paused.",
+              "ko": "결제가 멈춘 동안 남은 크레딧을 계정에 그대로 둡니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "auto-resume",
+            "name": {
+              "en": "Resume on date",
+              "ko": "날짜에 재개"
+            },
+            "activity": {
+              "en": "Restarts billing on the chosen date and emails a reminder first.",
+              "ko": "고른 날짜에 결제를 다시 시작하고 그전에 메일로 알립니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "resume-note",
+            "name": {
+              "en": "Resume reminder",
+              "ko": "재개 알림 메일"
+            },
+            "activity": {
+              "en": "Sends the resume date and one-tap cancel link before billing restarts.",
+              "ko": "결제 재개 전에 날짜와 한 번 해지 링크를 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Pause for one to three months, credits kept, resume on a date.",
+              "ko": "1~3개월 정지, 크레딧 유지, 날짜에 재개."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Pause · keep credits",
+              "ko": "정지 · 크레딧 유지 · 재개"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Pause the plan",
+              "ko": "구독 일시정지"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Pause option beside Cancel",
+                  "ko": "해지 옆 일시정지 선택지"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Credits kept during the pause",
+                  "ko": "정지 기간 크레딧 유지"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Automatic resume on chosen date",
+                  "ko": "고른 날짜 자동 재개"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · buy a small credit pack while paused",
+                  "ko": "나중 · 정지 중 소액 크레딧 구매"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of paused plans that resume instead of cancelling.",
+              "ko": "일시정지한 플랜 중 해지 대신 재개한 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Paused plans resumed",
+              "ko": "일시정지 후 재개율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Resume rate",
+              "ko": "재개율"
+            },
+            "cardDesc": {
+              "en": "Resumed ÷ paused.",
+              "ko": "재개 ÷ 정지."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Paused plans that resume billing",
+                  "ko": "결제를 다시 시작한 정지 플랜"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with cancel-only visitors",
+                  "ko": "해지만 있던 방문자와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · paused users who never return",
+                  "ko": "가드레일 · 돌아오지 않은 사용자"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B of pause offer vs cancel-only for six weeks.",
+              "ko": "일시정지 제안과 해지만 있는 화면을 6주 A/B로 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Pause offer A/B · 6 weeks",
+              "ko": "일시정지 A/B · 6주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Pause offer A/B",
+              "ko": "일시정지 A/B"
+            },
+            "cardDesc": {
+              "en": "Six weeks, paid subscribers.",
+              "ko": "6주, 유료 구독자."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show Pause to half of cancel visitors",
+                  "ko": "해지 방문자 절반에 일시정지 표시"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Record pauses, resumes and cancels",
+                  "ko": "정지·재개·해지 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if resumed revenue beats control",
+                  "ko": "재개 매출이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Paused users never come back.",
+              "ko": "정지한 사용자가 돌아오지 않을 수 있음."
+            },
+            "fix": {
+              "en": "Send a reminder before the resume date.",
+              "ko": "재개 날짜 전에 알림을 보냅니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Credits pile up while paused.",
+              "ko": "정지 계정에 크레딧이 쌓일 수 있음."
+            },
+            "fix": {
+              "en": "Cap the pause at three months per year.",
+              "ko": "연간 3개월로 정지를 제한합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A subscriber pauses billing for one to three months, keeps credits and resumes automatically on the chosen date.",
+          "ko": "구독자는 해지 대신 1~3개월 결제를 멈추고 크레딧을 지켜, 고른 날짜에 자동으로 다시 시작합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Pause is chosen",
+              "ko": "일시정지 선택"
+            },
+            "description": {
+              "en": "On the plan page a subscriber picks Pause beside Cancel and chooses one to three months.",
+              "ko": "플랜 페이지에서 해지 옆의 일시정지를 골라 1~3개월 중 하나를 선택합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is the date set?",
+              "ko": "날짜가 정해졌나요?"
+            },
+            "description": {
+              "en": "The resume date is confirmed, credits stay on the account and billing stops until that date.",
+              "ko": "재개 날짜를 확인하면 크레딧은 계정에 남고 그날까지 결제가 멈춥니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Resume on the date",
+              "ko": "날짜에 재개"
+            },
+            "description": {
+              "en": "A reminder email goes out first; on the chosen date billing restarts and the credits are still there.",
+              "ko": "먼저 알림 메일이 가고, 고른 날짜에 결제가 다시 시작되며 크레딧은 그대로 있습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Plan page",
+              "ko": "플랜 페이지"
+            },
+            "note": {
+              "en": "Pause beside Cancel",
+              "ko": "해지 옆 정지"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Date chosen?",
+              "ko": "날짜 골랐나?"
+            },
+            "note": {
+              "en": "1 to 3 months",
+              "ko": "1~3개월"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Billing paused",
+              "ko": "결제 정지"
+            },
+            "note": {
+              "en": "credits kept",
+              "ko": "크레딧 유지"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Resume job",
+              "ko": "재개 작업"
+            },
+            "note": {
+              "en": "on chosen date",
+              "ko": "고른 날짜에"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side",
+            "type": "page",
+            "label": {
+              "en": "Date options",
+              "ko": "날짜 선택"
+            },
+            "note": {
+              "en": "1, 2 or 3 months",
+              "ko": "1·2·3개월"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Confirm pause",
+              "ko": "정지 확정"
+            },
+            "note": {
+              "en": "one tap",
+              "ko": "한 번 누름"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "sidecheck",
+            "type": "logic",
+            "label": {
+              "en": "Pause saved?",
+              "ko": "정지 저장됨?"
+            },
+            "note": {
+              "en": "billing flag off",
+              "ko": "결제 꺼짐"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "stop",
+            "type": "page",
+            "label": {
+              "en": "Try again",
+              "ko": "다시 시도"
+            },
+            "note": {
+              "en": "shown to user",
+              "ko": "사용자에게 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "side",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "sidecheck"
+          },
+          {
+            "from": "sidecheck",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "sidecheck",
+            "to": "stop",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "icon": "chart",
+          "name": {
+            "en": "Paused plans that come back",
+            "ko": "일시정지 후 재개율"
+          },
+          "activity": {
+            "en": "Share of paused plans that resume instead of cancelling.",
+            "ko": "일시정지한 플랜 중 해지 대신 재개한 비율."
+          }
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log pause events",
+              "ko": "일시정지 기록"
+            },
+            "activity": {
+              "en": "Record pauses, resumes and cancels after a pause.",
+              "ko": "일시정지·재개·정지 후 해지를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Offer pause vs cancel-only for 6 weeks.",
+              "ko": "일시정지 제안과 해지만 있는 화면을 6주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-kpi",
+            "name": {
+              "en": "Revenue kept",
+              "ko": "지킨 매출"
+            },
+            "activity": {
+              "en": "Track billing resumed after each pause.",
+              "ko": "일시정지 후 다시 시작된 결제를 봅니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "track-mail",
+            "name": {
+              "en": "Monthly pause report",
+              "ko": "월간 정지 리포트"
+            },
+            "activity": {
+              "en": "Email pause and resume results to the team.",
+              "ko": "정지·재개 결과를 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      }
+    },
+    {
+      "id": "character-sheet-lock",
+      "topic": {
+        "en": "Same face everywhere",
+        "ko": "장면마다 같은 얼굴"
+      },
+      "title": {
+        "en": "Reuse one character in every shot",
+        "ko": "한 캐릭터를 모든 장면에 재사용"
+      },
+      "problem": {
+        "en": "In multi-shot stories the face drifts between clips, so the hero looks like a stranger by the end.",
+        "ko": "여러 장면 이야기에서 클립마다 얼굴이 달라져, 마지막에는 주인공이 남처럼 보입니다."
+      },
+      "feature": {
+        "en": "Save a character from a few photos, tag it in each shot, and Nim sends it to every model.",
+        "ko": "사진 몇 장으로 캐릭터를 저장해 장면마다 지정하면, 어떤 모델이든 같은 얼굴을 받습니다."
+      },
+      "how": [
+        {
+          "en": "Build a saved character from a few photos and a name.",
+          "ko": "사진 몇 장과 이름으로 저장할 캐릭터를 만듭니다."
+        },
+        {
+          "en": "Tag the character in each shot; Nim sends the reference to that model.",
+          "ko": "장면마다 캐릭터를 지정하면 렌더할 모델에 참고 얼굴을 함께 보냅니다."
+        }
+      ],
+      "flow": {
+        "en": "Photos → saved character → tag each shot → render",
+        "ko": "사진 → 캐릭터 저장 → 장면마다 지정 → 렌더"
+      },
+      "success": {
+        "en": "Character match rate",
+        "ko": "저장 캐릭터 일치율"
+      },
+      "validation": {
+        "en": "Character tag pilot, 4 weeks",
+        "ko": "캐릭터 지정 실험 4주"
+      },
+      "planTask": {
+        "id": "pm-character-sheet-lock",
+        "en": "Ship a saved character used in every shot",
+        "ko": "모든 장면에 쓰는 저장 캐릭터 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 8,
+        "end": 26,
+        "stepsEn": [
+          "Let creators save a character from a few photos.",
+          "Pass the saved character to every model that renders a shot.",
+          "Tag it in each shot and warn when a shot does not use it."
+        ],
+        "stepsKo": [
+          "사진 몇 장으로 캐릭터를 저장하게 합니다.",
+          "장면을 렌더하는 모든 모델에 저장 캐릭터를 넘깁니다.",
+          "장면마다 지정하고 쓰지 않은 장면은 경고합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "One face across every shot",
+          "ko": "모든 장면에 같은 얼굴"
+        },
+        "problem": {
+          "en": "The hero looks different in every new clip.",
+          "ko": "새 클립마다 주인공 얼굴이 달라집니다."
+        },
+        "opportunity": {
+          "en": "Save a character once and tag it in every shot.",
+          "ko": "캐릭터를 한 번 저장해 모든 장면에 지정합니다."
+        },
+        "detail": {
+          "en": "Creators said the same character changes face between shots. With one saved character tagged in every shot, they can keep the same face from first clip to last.",
+          "ko": "크리에이터들은 같은 캐릭터가 장면마다 다른 얼굴이 된다고 말했습니다. 이에 따라, 저장한 캐릭터를 모든 장면에 지정하는 해결책을 통해 첫 장면부터 끝까지 같은 얼굴을 유지할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Runway",
+          "domain": "runwayml.com",
+          "logo": ""
+        },
+        {
+          "name": "Higgsfield",
+          "domain": "higgsfield.ai",
+          "logo": ""
+        },
+        {
+          "name": "Kling",
+          "domain": "kling.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "The same face in every shot",
+            "ko": "모든 장면에 같은 얼굴"
+          },
+          "sub": {
+            "en": "the saved character",
+            "ko": "저장된 캐릭터"
+          },
+          "activity": {
+            "en": "A character saved from a few photos is tagged in each shot and sent to every model that renders one.",
+            "ko": "사진 몇 장으로 저장한 캐릭터를 장면마다 지정해, 렌더하는 모든 모델에 함께 보냅니다."
+          }
+        },
+        "children": [
+          {
+            "id": "save-character",
+            "name": {
+              "en": "Save a character",
+              "ko": "캐릭터 저장"
+            },
+            "activity": {
+              "en": "Builds a reusable character from a few photos and a name.",
+              "ko": "사진 몇 장과 이름으로 다시 쓸 캐릭터를 만듭니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tag-shots",
+            "name": {
+              "en": "Tag each shot",
+              "ko": "장면마다 지정"
+            },
+            "activity": {
+              "en": "Lets the creator tag the character in every shot of a story.",
+              "ko": "이야기의 모든 장면에 캐릭터를 지정하게 합니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "pass-to-model",
+            "name": {
+              "en": "Send to every model",
+              "ko": "모든 모델에 전달"
+            },
+            "activity": {
+              "en": "Attaches the saved character as a reference for whichever model renders the shot.",
+              "ko": "어떤 모델이 렌더하든 저장 캐릭터를 참고 자료로 붙입니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "untagged-alert",
+            "name": {
+              "en": "Untagged shot alert",
+              "ko": "미지정 장면 경고"
+            },
+            "activity": {
+              "en": "Warns before render when a shot has no character tag.",
+              "ko": "캐릭터를 지정하지 않은 장면은 렌더 전에 경고합니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Save a character, tag it per shot, send it to every model.",
+              "ko": "사진으로 캐릭터를 저장하고 장면마다 지정해 모든 모델에 보냅니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Save · tag · send to model",
+              "ko": "저장 · 지정 · 모델 전달"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Saved character",
+              "ko": "저장 캐릭터"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Character saved from a few photos",
+                  "ko": "사진 몇 장으로 캐릭터 저장"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Tag a character in every shot",
+                  "ko": "장면마다 캐릭터 지정"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Reference sent to every model",
+                  "ko": "모든 모델에 참고 얼굴 전달"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · share characters with a team",
+                  "ko": "나중 · 팀과 캐릭터 공유"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of shots that use the saved character.",
+              "ko": "저장 캐릭터를 사용한 장면 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Shots on the saved character",
+              "ko": "저장 캐릭터 일치율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Character use rate",
+              "ko": "캐릭터 사용률"
+            },
+            "cardDesc": {
+              "en": "Tagged ÷ all shots.",
+              "ko": "지정 ÷ 전체 장면."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Shots with a character tag",
+                  "ko": "캐릭터를 지정한 장면"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with untagged stories",
+                  "ko": "지정하지 않은 이야기와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · re-renders from a changed face",
+                  "ko": "가드레일 · 얼굴이 달라 생긴 재렌더"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Tagged vs untagged stories for four weeks.",
+              "ko": "지정한 이야기와 안 한 이야기를 4주 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Tag pilot · 4 weeks",
+              "ko": "캐릭터 지정 실험 · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Character tag pilot",
+              "ko": "캐릭터 지정 실험"
+            },
+            "cardDesc": {
+              "en": "Four weeks, story projects.",
+              "ko": "4주, 스토리 프로젝트."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Half of story projects get a character",
+                  "ko": "스토리 프로젝트 절반에 캐릭터 제공"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Record face re-renders per shot",
+                  "ko": "장면별 얼굴 재렌더 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if face re-renders drop by a third",
+                  "ko": "얼굴 재렌더가 3분의 1 줄면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Too few photos give a weak face.",
+              "ko": "사진이 적으면 얼굴이 약해질 수 있음."
+            },
+            "fix": {
+              "en": "Ask for three angles before saving.",
+              "ko": "저장 전에 세 방향 사진을 요청합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Models use references differently.",
+              "ko": "모델마다 참고 얼굴 처리가 다름."
+            },
+            "fix": {
+              "en": "Test each model and label the ones that hold.",
+              "ko": "모델별로 시험해 잘 유지하는 모델을 표시합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A character saved once from a few photos is tagged in every shot, so the same face reaches whichever model renders it.",
+          "ko": "사진 몇 장으로 한 번 저장한 캐릭터를 모든 장면에 지정해, 어떤 모델이 렌더해도 같은 얼굴이 나옵니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Character is tagged",
+              "ko": "캐릭터 지정"
+            },
+            "description": {
+              "en": "The creator saves a character from a few photos and tags it in the shots of a story.",
+              "ko": "크리에이터가 사진 몇 장으로 캐릭터를 저장하고 이야기의 장면들에 지정합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is a shot tagged?",
+              "ko": "장면에 지정됐나요?"
+            },
+            "description": {
+              "en": "An untagged shot gets a warning before render. A tagged shot carries the saved character to its model.",
+              "ko": "지정하지 않은 장면은 렌더 전에 경고를 받습니다. 지정한 장면은 저장 캐릭터를 모델에 함께 보냅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Same face renders",
+              "ko": "같은 얼굴로 렌더"
+            },
+            "description": {
+              "en": "Every shot renders with the same saved face, and a shot without the tag is held back for a decision.",
+              "ko": "모든 장면이 같은 얼굴로 렌더되고, 지정 없는 장면은 결정 전까지 멈춰 있습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Story shots",
+              "ko": "이야기 장면"
+            },
+            "note": {
+              "en": "list of shots",
+              "ko": "장면 목록"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Tagged?",
+              "ko": "지정됐나?"
+            },
+            "note": {
+              "en": "character on shot",
+              "ko": "장면에 캐릭터"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Face kept",
+              "ko": "같은 얼굴 렌더"
+            },
+            "note": {
+              "en": "reference attached",
+              "ko": "참고 얼굴 첨부"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Reference sender",
+              "ko": "참고 얼굴 전달"
+            },
+            "note": {
+              "en": "to each model",
+              "ko": "모델마다"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side",
+            "type": "page",
+            "label": {
+              "en": "Untagged shot",
+              "ko": "미지정 장면"
+            },
+            "note": {
+              "en": "no character tag",
+              "ko": "캐릭터 지정 없음"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Tag character",
+              "ko": "캐릭터 지정"
+            },
+            "note": {
+              "en": "one tap",
+              "ko": "한 번 누름"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "sidecheck",
+            "type": "logic",
+            "label": {
+              "en": "Photos ok?",
+              "ko": "사진 충분?"
+            },
+            "note": {
+              "en": "three angles",
+              "ko": "세 방향"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "stop",
+            "type": "page",
+            "label": {
+              "en": "Ask for photos",
+              "ko": "사진 요청"
+            },
+            "note": {
+              "en": "shown to user",
+              "ko": "사용자에게 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "side",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "sidecheck"
+          },
+          {
+            "from": "sidecheck",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "sidecheck",
+            "to": "stop",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "icon": "chart",
+          "name": {
+            "en": "Shots that match the character",
+            "ko": "캐릭터 일치 장면"
+          },
+          "activity": {
+            "en": "Share of shots that use the saved character.",
+            "ko": "저장 캐릭터를 사용한 장면 비율."
+          }
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log character tags",
+              "ko": "캐릭터 지정 기록"
+            },
+            "activity": {
+              "en": "Record which shots used a saved character.",
+              "ko": "어떤 장면이 저장 캐릭터를 썼는지 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Tagged vs untagged stories for 4 weeks.",
+              "ko": "지정한 이야기와 안 한 이야기를 4주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-kpi",
+            "name": {
+              "en": "Re-render count",
+              "ko": "재렌더 횟수"
+            },
+            "activity": {
+              "en": "Track re-renders caused by a changed face.",
+              "ko": "얼굴이 달라 생긴 재렌더를 셉니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly character digest",
+              "ko": "주간 캐릭터 요약"
+            },
+            "activity": {
+              "en": "Post tag use and re-renders to Slack.",
+              "ko": "지정 사용률과 재렌더를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "face-repair",
+      "topic": {
+        "en": "Repair a drifted shot",
+        "ko": "틀어진 장면 수리"
+      },
+      "title": {
+        "en": "Fix a drifted face in one tap",
+        "ko": "틀어진 얼굴만 한 번에 고치기"
+      },
+      "problem": {
+        "en": "Re-rendering a whole clip to fix one wrong face wastes credits and often returns the same face.",
+        "ko": "얼굴 하나를 고치려고 클립 전체를 다시 만들면 크레딧이 낭비되고, 같은 얼굴이 또 나오기도 합니다."
+      },
+      "feature": {
+        "en": "Nim flags shots whose face differs from the saved character and swaps in the right face.",
+        "ko": "저장한 캐릭터와 얼굴이 다른 장면을 찾아, 원래 사진의 얼굴로 바꿔줍니다."
+      },
+      "how": [
+        {
+          "en": "Compare each finished shot with the saved character.",
+          "ko": "완성된 장면을 저장 캐릭터와 비교합니다."
+        },
+        {
+          "en": "On a flagged shot, swap only the face and keep the rest of the clip.",
+          "ko": "표시된 장면은 얼굴만 바꾸고 나머지 영상은 그대로 둡니다."
+        }
+      ],
+      "flow": {
+        "en": "Finished shot → face compare → swap face → clip ready",
+        "ko": "완성 장면 → 얼굴 비교 → 얼굴 교체 → 클립 완성"
+      },
+      "success": {
+        "en": "Repaired shots kept",
+        "ko": "교체 후 사용률"
+      },
+      "validation": {
+        "en": "Face repair A/B, 4 weeks",
+        "ko": "얼굴 교체 A/B 4주"
+      },
+      "planTask": {
+        "id": "pm-face-repair",
+        "en": "Ship one-tap face repair on flagged shots",
+        "ko": "표시 장면 얼굴 교체 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 14,
+        "end": 26,
+        "stepsEn": [
+          "Compare each finished shot with the saved character.",
+          "Offer a face swap that keeps the rest of the clip.",
+          "Track how many repaired shots are kept."
+        ],
+        "stepsKo": [
+          "완성된 장면을 저장 캐릭터와 비교합니다.",
+          "나머지 영상은 두고 얼굴만 바꾸는 기능을 답니다.",
+          "교체한 장면 중 실제로 쓴 비율을 봅니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Repair the face, not the clip",
+          "ko": "클립 말고 얼굴만 수리"
+        },
+        "problem": {
+          "en": "Fixing one wrong face means re-rendering the whole clip.",
+          "ko": "얼굴 하나를 고치려면 클립을 통째로 다시 만들어야 합니다."
+        },
+        "opportunity": {
+          "en": "Swap in the right face on flagged shots in one tap.",
+          "ko": "표시된 장면의 얼굴만 한 번에 바꿔줍니다."
+        },
+        "detail": {
+          "en": "Creators said fixing a wrong face meant paying for a whole new render. With one-tap face repair on flagged shots, they can fix the face without a re-render.",
+          "ko": "크리에이터들은 얼굴이 틀렸을 때 영상을 통째로 다시 만들어 돈을 더 썼습니다. 이에 따라, 표시된 장면의 얼굴만 바꿔주는 해결책을 통해 클립을 다시 만들지 않고 고칠 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-wrench.svg",
+      "competitors": [
+        {
+          "name": "Higgsfield",
+          "domain": "higgsfield.ai",
+          "logo": ""
+        },
+        {
+          "name": "Runway",
+          "domain": "runwayml.com",
+          "logo": ""
+        },
+        {
+          "name": "OpenArt",
+          "domain": "openart.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Off-model shots get repaired",
+            "ko": "얼굴이 틀린 장면만 수리"
+          },
+          "sub": {
+            "en": "the saved face photo",
+            "ko": "저장한 얼굴 사진"
+          },
+          "activity": {
+            "en": "A shot whose face differs from the saved character is flagged and fixed by a face swap.",
+            "ko": "저장 캐릭터와 얼굴이 다른 장면을 찾아, 나머지 영상은 두고 얼굴만 바꿔 고칩니다."
+          }
+        },
+        "children": [
+          {
+            "id": "compare-face",
+            "name": {
+              "en": "Compare the face",
+              "ko": "얼굴 비교"
+            },
+            "activity": {
+              "en": "Checks each finished shot against the saved character before stitching.",
+              "ko": "이어 붙이기 전에 완성된 장면을 저장 캐릭터와 비교합니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "flag-shot",
+            "name": {
+              "en": "Flag the shot",
+              "ko": "장면 표시"
+            },
+            "activity": {
+              "en": "Marks the shot and shows the creator what looks different.",
+              "ko": "장면을 표시하고 무엇이 다른지 보여줍니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "swap-face",
+            "name": {
+              "en": "Swap only the face",
+              "ko": "얼굴만 교체"
+            },
+            "activity": {
+              "en": "Puts the saved face into the shot and keeps motion, clothes and background.",
+              "ko": "저장한 얼굴을 장면에 넣고 움직임·옷·배경은 그대로 둡니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "repair-report",
+            "name": {
+              "en": "Repair report",
+              "ko": "수리 리포트"
+            },
+            "activity": {
+              "en": "Emails how many shots were repaired and credits not spent.",
+              "ko": "수리한 장면과 아낀 크레딧을 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Compare shots to the saved character, swap a wrong face.",
+              "ko": "장면마다 저장 캐릭터와 비교하고 틀린 얼굴을 한 번에 바꿉니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Compare · flag · swap face",
+              "ko": "비교 · 표시 · 얼굴 교체"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Face repair",
+              "ko": "얼굴 수리"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Compare each shot with the saved character",
+                  "ko": "장면마다 저장 캐릭터와 비교"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Flag a shot with a changed face",
+                  "ko": "얼굴이 바뀐 장면 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-tap face swap that keeps the clip",
+                  "ko": "클립은 두고 얼굴만 한 번에 교체"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · repair a voice the same way",
+                  "ko": "나중 · 음성도 같은 방식으로 수리"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of repaired shots kept in the final video.",
+              "ko": "교체한 장면 중 최종 영상에 남은 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Repaired shots kept",
+              "ko": "교체 장면 사용률"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Repair kept rate",
+              "ko": "수리 사용률"
+            },
+            "cardDesc": {
+              "en": "Kept ÷ repaired.",
+              "ko": "사용 ÷ 교체."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Repaired shots kept in the final cut",
+                  "ko": "최종 영상에 남은 교체 장면"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with full re-renders",
+                  "ko": "전체 재렌더와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · swaps that look fake",
+                  "ko": "가드레일 · 어색해 보이는 교체"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Swap vs full re-render on flagged shots for four weeks.",
+              "ko": "표시 장면을 교체와 전체 재렌더로 나눠 4주 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Face repair A/B · 4 weeks",
+              "ko": "얼굴 교체 A/B · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Face repair A/B",
+              "ko": "얼굴 교체 A/B"
+            },
+            "cardDesc": {
+              "en": "Four weeks, flagged shots.",
+              "ko": "4주, 표시된 장면."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Send flagged shots to swap or re-render",
+                  "ko": "표시 장면을 교체·재렌더로 나눕니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Record kept rate and credits spent",
+                  "ko": "사용률과 쓴 크레딧 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if kept rate matches a re-render",
+                  "ko": "사용률이 재렌더와 비슷하면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "A swapped face looks pasted on.",
+              "ko": "교체한 얼굴이 붙인 듯 보일 수 있음."
+            },
+            "fix": {
+              "en": "Blend lighting and keep the original motion.",
+              "ko": "조명을 맞추고 원래 움직임을 유지합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "The face check flags good shots.",
+              "ko": "멀쩡한 장면을 표시할 수 있음."
+            },
+            "fix": {
+              "en": "Let the creator dismiss a flag once.",
+              "ko": "한 번 표시를 무시하면 다시 띄우지 않습니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A shot whose face differs from the saved character is flagged and repaired with a face swap, without a full re-render.",
+          "ko": "저장 캐릭터와 얼굴이 다른 장면은 표시되어, 클립 전체를 다시 만들지 않고 얼굴만 바꿔 고칩니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Shot is compared",
+              "ko": "장면 비교"
+            },
+            "description": {
+              "en": "Each finished shot is compared with the saved character before clips are stitched together.",
+              "ko": "이어 붙이기 전에 완성된 각 장면을 저장 캐릭터와 비교합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Does the face match?",
+              "ko": "얼굴이 같나요?"
+            },
+            "description": {
+              "en": "A shot that looks different is flagged with the saved face photo beside it, ready to swap.",
+              "ko": "달라 보이는 장면은 저장 얼굴 사진과 함께 표시되어 바로 바꿀 수 있습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Swap, then the clip is ready",
+              "ko": "교체 후 클립 완성"
+            },
+            "description": {
+              "en": "The face is swapped in one tap and the rest of the clip stays; the creator keeps or dismisses it.",
+              "ko": "한 번 누르면 얼굴만 바뀌고 나머지 영상은 그대로입니다. 사용자가 쓰거나 무시합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Finished shot",
+              "ko": "완성된 장면"
+            },
+            "note": {
+              "en": "after render",
+              "ko": "렌더 직후"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Face matches?",
+              "ko": "얼굴 같나?"
+            },
+            "note": {
+              "en": "vs saved character",
+              "ko": "저장 캐릭터와 비교"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Clip ready",
+              "ko": "클립 완성"
+            },
+            "note": {
+              "en": "no re-render",
+              "ko": "재렌더 없음"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Face compare",
+              "ko": "얼굴 비교"
+            },
+            "note": {
+              "en": "before stitching",
+              "ko": "이어 붙이기 전"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side",
+            "type": "page",
+            "label": {
+              "en": "Shot flagged",
+              "ko": "장면 표시"
+            },
+            "note": {
+              "en": "face looks different",
+              "ko": "얼굴이 달라 보임"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Swap face",
+              "ko": "얼굴 교체"
+            },
+            "note": {
+              "en": "one tap",
+              "ko": "한 번 누름"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "sidecheck",
+            "type": "logic",
+            "label": {
+              "en": "Looks right?",
+              "ko": "제대로 보임?"
+            },
+            "note": {
+              "en": "creator confirms",
+              "ko": "사용자 확인"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "stop",
+            "type": "page",
+            "label": {
+              "en": "Dismiss flag",
+              "ko": "표시 무시"
+            },
+            "note": {
+              "en": "keeps original",
+              "ko": "원본 유지"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "side",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "sidecheck"
+          },
+          {
+            "from": "sidecheck",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "sidecheck",
+            "to": "stop",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "icon": "chart",
+          "name": {
+            "en": "Repaired shots actually used",
+            "ko": "교체 장면 사용률"
+          },
+          "activity": {
+            "en": "Share of repaired shots kept in the final video.",
+            "ko": "교체한 장면 중 최종 영상에 남은 비율."
+          }
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log face checks",
+              "ko": "얼굴 검사 기록"
+            },
+            "activity": {
+              "en": "Record each comparison, flag and repair.",
+              "ko": "비교·표시·수리를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Swap vs full re-render for flagged shots, 4 weeks.",
+              "ko": "표시 장면을 교체와 전체 재렌더로 나눠 4주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-kpi",
+            "name": {
+              "en": "Credits saved",
+              "ko": "아낀 크레딧"
+            },
+            "activity": {
+              "en": "Compare credits spent on damaged shots.",
+              "ko": "망가진 장면에 쓴 크레딧을 비교합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly repair digest",
+              "ko": "주간 수리 요약"
+            },
+            "activity": {
+              "en": "Post repair count and kept rate to Slack.",
+              "ko": "수리 건수와 사용률을 Slack에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    }
+  ]
+}

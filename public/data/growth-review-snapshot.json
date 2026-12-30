@@ -1,0 +1,85 @@
+{
+  "checkedAt": "2026-12-30",
+  "ratings": [
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "reviewCount": 11,
+      "url": "https://www.trustpilot.com/review/nim.video",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "G2",
+      "rating": 0.5,
+      "reviewCount": 1,
+      "url": "https://www.g2.com/products/nim-video/reviews",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/nim",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "companyId": "nim",
+      "company": "Nim",
+      "platform": "Capterra",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.capterra.com/search?query=Nim",
+      "collectedAt": "2026-12-29"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-6b29f3e780ce418eeca94bc4",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b29f3e780ce418eeca94bc4",
+      "rating": 1,
+      "titleI18n": [
+        "Do NOT Recommend!  I have had numerous issues with this…",
+        "추천하지 않습니다! 이 회사와 여러 문제를 겪었습니다…"
+      ],
+      "summary": [
+        "A US reviewer says Nim charged her for an annual plan she cancelled seconds after purchase and would not refund it, and that her videos come out with nonsense or Russian voice text, misspelled words and malformed visuals such as a three-legged dog.",
+        "미국 사용자는 결제 직후 취소한 연간 플랜이 환불되지 않았다고 말한다. 또한 영상에서 음성 텍스트가 의미 없는 말이나 러시아어로 나오고, 철자가 틀리고, 개 다리가 세 개인 것 같은 잘못된 화면이 생성된다고 지적한다."
+      ]
+    },
+    {
+      "id": "tp-6ae3cf6b5d18f956aef84f78",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae3cf6b5d18f956aef84f78",
+      "rating": 1,
+      "titleI18n": [
+        "Horrible",
+        "끔찍함"
+      ],
+      "summary": [
+        "An annual subscriber from Brazil says image and video generation fails with every model on both desktop and phone, and that customer support never replied despite a full year already paid.",
+        "브라질의 연간 구독자는 데스크톱과 스마트폰 모두에서 어떤 모델을 골라도 이미지와 영상 생성이 실패한다고 말한다. 1년치를 이미 결제했는데 고객지원은 아무 답이 없다고 한다."
+      ]
+    },
+    {
+      "id": "g2-13438919",
+      "topic": "pricing",
+      "url": "https://www.g2.com/products/nim-video/reviews/nim-video-review-13438919",
+      "rating": 1,
+      "titleI18n": [
+        "Inconsistent product, poor customer service, charged incorrectly",
+        "일관성 없는 제품, 형편없는 고객지원, 잘못된 청구"
+      ],
+      "summary": [
+        "A verified small-business user says Nim kept charging credits for error-filled outputs that ignored prompts, support ghosted him, and a request to see monthly-plan details ended in an unrefundable annual charge.",
+        "인증된 소규모 사업자 사용자는 프롬프트를 무시한 오류투성이 결과물에도 크레딧이 계속 차감됐고, 고객지원은 응답을 끊었으며, 월간 플랜을 확인하려다 환불 불가한 연간 결제가 이뤄졌다고 말한다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://about.nim.video/careers",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "landing_view",
+      "First visible page of a session on nim.video",
+      "client",
+      "path,locale,referrer,utm_source,experiment_variant"
+    ],
+    [
+      "signup_started",
+      "User clicks Try for free, Sign up or Log in and the auth screen opens",
+      "client",
+      "entry_surface,locale,referrer"
+    ],
+    [
+      "signup_completed",
+      "Account is created and the first session starts",
+      "server",
+      "signup_method,entry_surface,experiment_variant"
+    ],
+    [
+      "template_opened",
+      "User opens a template detail page",
+      "client",
+      "template_id,category,is_premium,shelf_rank"
+    ],
+    [
+      "generation_started",
+      "User clicks Generate on a model, tool or template",
+      "client",
+      "model_name,modality,credit_cost,source"
+    ],
+    [
+      "generation_completed",
+      "A render finishes and the asset is delivered",
+      "server",
+      "model_name,credit_cost,latency_ms,duration_seconds"
+    ],
+    [
+      "generation_failed",
+      "A render errors or times out and credits are returned",
+      "server",
+      "model_name,error_code,latency_ms"
+    ],
+    [
+      "credits_purchased",
+      "Checkout completes for a plan or credit pack",
+      "server",
+      "plan_id,price_usd,billing_cycle,experiment_variant"
+    ],
+    [
+      "mcp_connected",
+      "OAuth 2.1 connection to the MCP server succeeds",
+      "server",
+      "client_name,client_version,auth_flow"
+    ],
+    [
+      "mcp_tool_called",
+      "MCP server receives a tool call",
+      "server",
+      "tool_name,client_name,success,latency_ms"
+    ],
+    [
+      "chat_video_created",
+      "Chat delivers a finished video from a user prompt",
+      "server",
+      "skill_name,model_name,duration_seconds"
+    ],
+    [
+      "day7_return",
+      "A user returns and completes one generation 7 days after signup",
+      "server",
+      "cohort_week,plan_id,entry_surface"
+    ]
+  ]
+}

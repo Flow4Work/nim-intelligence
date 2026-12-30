@@ -1,0 +1,127 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Nim",
+      "domain": "nim.video",
+      "visits": 111700,
+      "mom": -50.1,
+      "search": 19.6,
+      "direct": 28.9,
+      "source": "https://vaneform.com/e/nim-video",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Kaiber",
+      "domain": "kaiber.ai",
+      "visits": 92610,
+      "mom": -13.44,
+      "search": 34.6,
+      "direct": 47.2,
+      "source": "https://vaneform.com/e/kaiber-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Multi-model AI video suite: Canvas generates with Kling, Wan, Veo, Sora 2, Seedance, FLUX and Nano Banana, plus a Beat Sync music-video batch tool and a timeline Editor. Nearest direct rival in the 0.70-0.90x band below Nim."
+    },
+    {
+      "name": "Aitubo",
+      "domain": "aitubo.ai",
+      "visits": 110040,
+      "mom": -30.22,
+      "search": 27.9,
+      "direct": 55.1,
+      "source": "https://vaneform.com/e/aitubo-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Multi-model AI image and video generation platform ('the most advanced image and video generation models are all here' - Seedream, Nano Banana, GPT Image, Kling etc.) with photo/video effects and a creator community; claims 2,000,000+ users."
+    },
+    {
+      "name": "LTX Studio",
+      "domain": "ltx.studio",
+      "visits": 105570,
+      "mom": 2.67,
+      "search": 6.7,
+      "direct": 58.9,
+      "source": "https://vaneform.com/e/ltx-studio",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Lightricks' all-in-one generative video platform for filmmakers, advertisers and creative teams: text/image-to-video on the LTX-2 model, preset visual styles, AI Characters/Objects/Locations elements, script-storyboard-edit workspace. Closest smaller rival by traffic after the 0.70-0.90x band; runs its own LTX model rather than a multi-vendor catalog."
+    },
+    {
+      "name": "Viddo AI",
+      "domain": "viddo.ai",
+      "visits": 299500,
+      "mom": -10.83,
+      "search": 29.4,
+      "direct": 46.5,
+      "source": "https://vaneform.com/e/viddo-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "All-in-one multi-model AI video generator wrapping Google Veo 3.1, Kling 4.5, Seedance 2.6, MiniMax, Wan, Hailuo, Runway and OmniHuman with one-click video creator, prompt library, marketing-video and long-to-shorts tools; pitches 'unbeatable lowest price' per second."
+    },
+    {
+      "name": "Sora (OpenAI)",
+      "domain": "sora.com",
+      "visits": 309020,
+      "mom": -17.13,
+      "search": 56.1,
+      "direct": 30.4,
+      "source": "https://vaneform.com/e/sora-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "OpenAI's own AI video app and the category benchmark Nim's buyers compare against. Included as a head-to-head catch-up rival on traffic (2.77x Nim) although it is a single-vendor model, not a multi-model catalog."
+    },
+    {
+      "name": "BasedLabs",
+      "domain": "basedlabs.ai",
+      "visits": 568660,
+      "mom": 24.41,
+      "search": 56.8,
+      "direct": 33.3,
+      "source": "https://vaneform.com/e/basedlabs-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI image and video generator with '50+ powerful AI models' (Veo, Kling, Wan, Seedance, Nano Banana, GPT Image, FLUX...) plus video editor, face swap, voice changer and use-case pages (AI influencer, UGC, ads); credit-pack pricing; claims 'trusted by thousands of creators'."
+    },
+    {
+      "name": "Freepik (Magnific)",
+      "domain": "freepik.com",
+      "visits": 721070,
+      "mom": -25.12,
+      "search": 40.8,
+      "direct": 35.4,
+      "source": "https://vaneform.com/e/freepik-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Rebranded 'Magnific (formerly Freepik)' AI creative platform: multi-model image and video generation (Seedance, Kling, Veo, Nano Banana...), video project editor, huge template/stock library - same 'all models + templates' proposition at 6.45x Nim's traffic."
+    },
+    {
+      "name": "Krea",
+      "domain": "krea.ai",
+      "visits": 4870000,
+      "mom": 6.23,
+      "search": 37.7,
+      "direct": 46.2,
+      "source": "https://vaneform.com/e/krea-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'Free AI video and image studio for Pros': Seedance, Kling, Veo and other video models in one app, Krea Agent ('Describe it, Agent makes it'), AI Ad Generator, Krea Nodes, realtime and 3D tools - the closest multi-model creative-suite analogue at 43.6x Nim's traffic."
+    },
+    {
+      "name": "Higgsfield",
+      "domain": "higgsfield.ai",
+      "visits": 48030000,
+      "mom": 1.91,
+      "search": 18.2,
+      "direct": 55.1,
+      "source": "https://vaneform.com/e/higgsfield-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "'AI-native creative suite' for images, video, voice and audio with Soul ID characters, AI influencer/effects, MCP, Agentic Studios, Marketing Studio and third-party models (Veo, Kling, Wan, Seedance, MiniMax) - the fastest-growing direct rival by positioning, at 430x Nim's traffic."
+    }
+  ]
+}

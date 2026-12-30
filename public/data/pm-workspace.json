@@ -1,0 +1,2152 @@
+{
+  "briefing": {},
+  "proposals": [
+    {
+      "id": "refund-failed-clips",
+      "topic": {
+        "en": "Fair credits",
+        "ko": "공정한 크레딧"
+      },
+      "title": {
+        "en": "Get credits back for bad clips",
+        "ko": "못 쓸 영상은 크레딧 환급"
+      },
+      "problem": {
+        "en": "Creators pay credits for clips that come out broken or ignore the prompt, then pay again to retry.",
+        "ko": "결과가 망가졌거나 지시를 무시한 영상에도 크레딧이 나가고, 다시 만들 때 또 차감됩니다."
+      },
+      "feature": {
+        "en": "Broken clips are credited back automatically; one tap retries the same prompt for free.",
+        "ko": "망가진 영상은 크레딧을 자동 환급하고, 같은 프롬프트로 무료 재시도를 한 번에 엽니다."
+      },
+      "how": [
+        {
+          "en": "Detect failed, blank or error clips and refund their credits at once.",
+          "ko": "실패·빈 화면·오류 영상은 즉시 찾아 크레딧을 환급합니다."
+        },
+        {
+          "en": "A Not usable button on any clip returns credits and queues a free retry.",
+          "ko": "못 쓸 영상이면 사용 불가 버튼으로 크레딧을 돌려받고 무료로 다시 만듭니다."
+        }
+      ],
+      "flow": {
+        "en": "Broken clip → Not usable → credits back → free retry",
+        "ko": "망가진 영상 → 사용 불가 → 크레딧 환급 → 무료 재시도"
+      },
+      "success": {
+        "en": "Credit-back rate",
+        "ko": "크레딧 환급률"
+      },
+      "validation": {
+        "en": "Refund A/B test, 4 weeks",
+        "ko": "환급 A/B 실험 4주"
+      },
+      "planTask": {
+        "id": "pm-refund-failed-clips",
+        "en": "Refund credits for failed clips automatically",
+        "ko": "실패 클립 크레딧 자동 환급",
+        "kind": "building",
+        "phase": 0,
+        "start": 8,
+        "end": 22,
+        "stepsEn": [
+          "Detect error and blank clips the moment they finish rendering.",
+          "Refund their credits and add a one-tap Not usable button.",
+          "Run one free retry of the same prompt and track refunds."
+        ],
+        "stepsKo": [
+          "렌더가 끝나는 순간 오류·빈 클립을 찾아냅니다.",
+          "크레딧을 환급하고 한 번에 누르는 사용 불가 버튼을 답니다.",
+          "같은 프롬프트를 한 번 무료로 다시 돌리고 환급 현황을 봅니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Charged for failures, then charged again to correct them",
+            "ko": "실패한 결과에 비용을 물리고, 고치려면 또 크레딧을 냈다"
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b2d719bc893f945b4022e86",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "No guarantee that you will get refunded back the credits from the videos that did not come out right",
+            "ko": "잘못 나온 영상의 크레딧을 돌려받을 보장이 없다"
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b32daff9bbbf008ba3c1cff",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "A business model that makes customers pay for AI mistakes.",
+            "ko": "AI가 저지른 실수를 고객이 돈으로 메우는 구조다"
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b1aeb8489ad338032d82c87",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "I have already paid for a full year of service, yet I cannot use the product I purchased.",
+            "ko": "1년 치를 다 결제했는데 구독한 제품을 쓸 수가 없다"
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6ae3cf6b5d18f956aef84f78",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "I spent hours troubleshooting uploads and repeating the same instructions for one reel.",
+            "ko": "한 편 만드느라 몇 시간을 업로드 오류와 반복 지시에 써버렸다"
+          },
+          "source": "App Store · 1/5",
+          "url": "https://apps.apple.com/us/app/ai-avatar-generator-heygen/id6711356409",
+          "domain": "apps.apple.com",
+          "logo": "/brands/pm/logo-apps-apple-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Credit-back for broken clips",
+          "ko": "망친 클립 크레딧 환급"
+        },
+        "problem": {
+          "en": "Credits vanish on clips that fail or ignore the brief.",
+          "ko": "실패하거나 지시를 무시한 클립에도 크레딧이 사라집니다."
+        },
+        "opportunity": {
+          "en": "Failed clips refund credits and re-run once for free.",
+          "ko": "실패한 클립은 크레딧을 돌려주고 한 번 무료로 다시 만듭니다."
+        },
+        "detail": {
+          "en": "Users posted that broken or unusable clips still cost credits. With automatic credit-back and a free retry, they can test ideas without paying twice.",
+          "ko": "유저들은 망가진 영상에도 크레딧이 그대로 나간다고 게시했습니다. 이에 따라, 실패한 클립을 자동 환급하는 해결책을 통해 두 번 결제하지 않고 마음 놓고 시도할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "Runway",
+          "domain": "runwayml.com",
+          "logo": ""
+        },
+        {
+          "name": "Higgsfield",
+          "domain": "higgsfield.ai",
+          "logo": ""
+        },
+        {
+          "name": "OpenArt",
+          "domain": "openart.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Broken clips are made whole",
+            "ko": "망가진 클립은 보상"
+          },
+          "sub": {
+            "en": "refund and retry",
+            "ko": "환급과 재시도"
+          },
+          "activity": {
+            "en": "A broken clip refunds its credits on the spot and re-runs the same prompt once for free.",
+            "ko": "망가진 클립은 크레딧을 즉시 돌려주고 같은 프롬프트를 한 번 무료로 다시 돌립니다."
+          }
+        },
+        "children": [
+          {
+            "id": "detect-failures",
+            "name": {
+              "en": "Failure detector",
+              "ko": "실패 감지"
+            },
+            "activity": {
+              "en": "Flags error, blank and corrupted clips the moment they finish rendering.",
+              "ko": "오류·빈 화면·깨진 클립을 렌더가 끝나는 순간 표시합니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "refund-credits",
+            "name": {
+              "en": "Credit refund",
+              "ko": "크레딧 환급"
+            },
+            "activity": {
+              "en": "Returns the credits a flagged clip cost straight to the account balance.",
+              "ko": "표시된 클립에 쓴 크레딧을 계정 잔액으로 곧바로 돌려줍니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "free-retry",
+            "name": {
+              "en": "Free retry",
+              "ko": "무료 재시도"
+            },
+            "activity": {
+              "en": "Re-runs the same prompt and settings once at no credit cost.",
+              "ko": "같은 프롬프트와 설정으로 한 번 더 무료로 생성합니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "refund-receipt",
+            "name": {
+              "en": "Refund receipt email",
+              "ko": "환급 영수증 메일"
+            },
+            "activity": {
+              "en": "Emails what was refunded, why, and the new balance.",
+              "ko": "무엇이 왜 환급됐는지와 새 잔액을 메일로 알립니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Auto-refund for failed clips and a one-tap Not usable refund.",
+              "ko": "실패 클립 자동 환급과 사용 불가 한 번 누르기 환급."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Auto-refund · free retry",
+              "ko": "자동 환급 · 무료 재시도"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Refund and retry",
+              "ko": "환급·재시도"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Auto-refund for failed or blank clips",
+                  "ko": "실패·빈 클립 자동 환급"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Not usable button on every clip",
+                  "ko": "모든 클립에 사용 불가 버튼"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One free retry of the same prompt",
+                  "ko": "같은 프롬프트 1회 무료 재시도"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · monthly refund cap per plan",
+                  "ko": "나중 · 플랜별 월 환급 한도"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of broken clips whose credits come back.",
+              "ko": "망가진 클립 중 크레딧을 돌려받은 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Credit-back rate",
+              "ko": "크레딧 환급률"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Refunds per failed clip",
+              "ko": "실패 클립 환급률"
+            },
+            "cardDesc": {
+              "en": "Refunded ÷ flagged clips.",
+              "ko": "환급 건 ÷ 표시된 클립."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Refund within one minute of flagging",
+                  "ko": "표시 후 1분 안에 환급"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with the 4 weeks before launch",
+                  "ko": "출시 전 4주와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · refund abuse per account",
+                  "ko": "가드레일 · 계정당 환급 악용"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on new users for four weeks.",
+              "ko": "신규 유저를 4주 동안 A/B로 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Refund A/B · 4 weeks",
+              "ko": "환급 A/B · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Refund A/B test",
+              "ko": "환급 A/B 실험"
+            },
+            "cardDesc": {
+              "en": "Four weeks, new users only.",
+              "ko": "4주, 신규 유저만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Auto-flag failed clips and refund them",
+                  "ko": "실패 클립 표시·자동 환급"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add the Not usable button and free retry",
+                  "ko": "사용 불가 버튼과 무료 재시도 추가"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if retry starts rise without abuse",
+                  "ko": "악용 없이 재시도가 늘면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Users abuse free retries.",
+              "ko": "무료 재시도를 악용할 수 있음."
+            },
+            "fix": {
+              "en": "Cap free retries per account each month.",
+              "ko": "계정당 월 무료 재시도 횟수를 제한합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Refunds hide a failing model.",
+              "ko": "환급이 잦은 모델을 가릴 수 있음."
+            },
+            "fix": {
+              "en": "Alert the team when one model fails more.",
+              "ko": "모델별 실패율이 오르면 팀에 알립니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Model credit costs differ widely.",
+              "ko": "모델마다 크레딧 단가 차이가 큼."
+            },
+            "fix": {
+              "en": "Refund exactly what the clip was charged.",
+              "ko": "그 클립에 차감된 만큼만 돌려줍니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A broken clip gives its credits back in one tap and re-runs once for free, so one idea never costs twice.",
+          "ko": "망가진 클립은 누르면 크레딧을 돌려주고 무료로 한 번 더 만들어, 한 아이디어에 두 번 결제하지 않습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A clip finishes",
+              "ko": "클립이 완성됨"
+            },
+            "description": {
+              "en": "Every finished clip is checked for errors, blank frames and missing output before it counts.",
+              "ko": "완성된 클립은 모두 오류·빈 화면·출력 누락 여부를 검사합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is it usable?",
+              "ko": "쓸 수 있나요?"
+            },
+            "description": {
+              "en": "Failed clips are refunded at once. A clip the user marks Not usable also gets its credits back.",
+              "ko": "실패한 클립은 즉시 환급합니다. 사용자가 사용 불가로 표시한 클립도 크레딧을 돌려받습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Free retry runs",
+              "ko": "무료 재시도 실행"
+            },
+            "description": {
+              "en": "The same prompt runs once more at no cost and an email shows the refund and the new balance.",
+              "ko": "같은 프롬프트를 한 번 더 무료로 돌리고, 메일로 환급 내역과 새 잔액을 보여줍니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Finished clip",
+              "ko": "완성된 클립"
+            },
+            "note": {
+              "en": "auto-checked",
+              "ko": "자동 검사"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Broken?",
+              "ko": "망가졌나?"
+            },
+            "note": {
+              "en": "error · blank · flagged",
+              "ko": "오류·빈 화면·신고"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Credits returned",
+              "ko": "크레딧 환급"
+            },
+            "note": {
+              "en": "retry runs free",
+              "ko": "무료 재시도 진행"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Refund ledger",
+              "ko": "환급 원장"
+            },
+            "note": {
+              "en": "PostHog log",
+              "ko": "PostHog 기록"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side",
+            "type": "page",
+            "label": {
+              "en": "Clip flagged",
+              "ko": "클립 표시"
+            },
+            "note": {
+              "en": "user marks Not usable",
+              "ko": "사용 불가 표시"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Tap Not usable",
+              "ko": "사용 불가 누름"
+            },
+            "note": {
+              "en": "on the clip",
+              "ko": "클립에서"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "sidecheck",
+            "type": "logic",
+            "label": {
+              "en": "Refund ok?",
+              "ko": "환급 가능?"
+            },
+            "note": {
+              "en": "within monthly cap",
+              "ko": "월 한도 이내"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "stop",
+            "type": "page",
+            "label": {
+              "en": "Limit reached",
+              "ko": "한도 도달"
+            },
+            "note": {
+              "en": "shown to user",
+              "ko": "사용자에게 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "side",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "sidecheck"
+          },
+          {
+            "from": "sidecheck",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "sidecheck",
+            "to": "stop",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "icon": "chart",
+          "name": {
+            "en": "Credits returned per bad clip",
+            "ko": "망가진 클립당 환급률"
+          },
+          "activity": {
+            "en": "Share of flagged clips that are refunded and retried.",
+            "ko": "표시된 클립 중 환급 후 재시도까지 간 비율."
+          }
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log refund events",
+              "ko": "환급 이벤트 기록"
+            },
+            "activity": {
+              "en": "Record every flagged clip, refund and retry.",
+              "ko": "클립 표시·환급·재시도를 모두 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split new users into refund on vs off for 4 weeks.",
+              "ko": "신규 유저를 환급 켜기·끄기로 나눠 4주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly refund digest",
+              "ko": "주간 환급 요약"
+            },
+            "activity": {
+              "en": "Post refund and retry numbers to Slack each week.",
+              "ko": "환급·재시도 수치를 매주 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-kpi",
+            "name": {
+              "en": "Billing-ticket watch",
+              "ko": "결제 문의 추적"
+            },
+            "activity": {
+              "en": "Track support tickets about failed generations.",
+              "ko": "실패 생성 관련 지원 문의를 추적합니다."
+            },
+            "icon": "chart"
+          }
+        ]
+      }
+    },
+    {
+      "id": "text-voice-check",
+      "topic": {
+        "en": "Clean output",
+        "ko": "정확한 결과물"
+      },
+      "title": {
+        "en": "Catch wrong voices and typos early",
+        "ko": "다른 언어 음성·오타 자동 검수"
+      },
+      "problem": {
+        "en": "Clips come back with Russian or Greek voice-over and misspelled on-screen text, found only after upload.",
+        "ko": "영상에서 러시아어·그리스어 음성이나 오타 자막이 뒤늦게 발견돼 다시 만들어야 합니다."
+      },
+      "feature": {
+        "en": "Before export, Nim reads voice language, subtitles and on-screen text, and re-renders bad shots.",
+        "ko": "내보내기 전에 음성 언어·자막·화면 글자를 읽고, 틀린 장면은 다시 만듭니다."
+      },
+      "how": [
+        {
+          "en": "Read the script, the voice track and every word drawn on screen.",
+          "ko": "대본·음성 트랙·화면에 그려진 글자를 모두 읽습니다."
+        },
+        {
+          "en": "Block export on a wrong language or misspelled word, then re-render that shot.",
+          "ko": "언어가 다르거나 철자가 틀리면 내보내기를 막고 그 장면만 다시 만듭니다."
+        }
+      ],
+      "flow": {
+        "en": "Draft → read text and voice → pass or re-render → export",
+        "ko": "초안 → 글자·음성 검사 → 통과 또는 재생성 → 내보내기"
+      },
+      "success": {
+        "en": "Clean-export share",
+        "ko": "정상 내보내기 비율"
+      },
+      "validation": {
+        "en": "QA gate A/B, 3 weeks",
+        "ko": "검수 게이트 A/B 3주"
+      },
+      "planTask": {
+        "id": "pm-text-voice-check",
+        "en": "Ship a pre-export voice and text check",
+        "ko": "내보내기 전 음성·글자 검수 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 10,
+        "end": 24,
+        "stepsEn": [
+          "Read the voice track and compare its language with the script.",
+          "Read on-screen text and subtitles, then flag misspellings.",
+          "Block export on a failed check and re-render that shot only."
+        ],
+        "stepsKo": [
+          "음성 트랙을 읽어 대본과 언어가 같은지 비교합니다.",
+          "화면 글자와 자막을 읽고 오타를 표시합니다.",
+          "검사에 실패하면 내보내기를 막고 그 장면만 다시 만듭니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Many of my videos have nonsense language for voiced text OR Russian; the text given in the prompt image changes to nonsense letters.",
+            "ko": "음성이 러시아어나 횡설수설로 나오고, 프롬프트 이미지의 글자도 엉뚱한 문자로 바뀝니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b29f3e780ce418eeca94bc4",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Some Chinese characters were missing from the subtitles, subtitles overlapped headlines, and the narration did not match my instructions.",
+            "ko": "자막에서 중국어 글자가 빠지고 제목과 겹쳤으며, 내레이션도 지시와 달랐습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b2e17f957a3e5fee258aa8c",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "It even started speaking in some foreign language in the middle of a long video run.",
+            "ko": "긴 영상을 만들다 중간에 갑자기 외국어로 말하기 시작했습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b2326620c23b43e712d8015",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Sometimes the emotion and emphasis is horrible and there is no way to correct it.",
+            "ko": "감정과 강조가 이상한데 고칠 방법이 없습니다."
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/reviews/6a9b3cde7aa25fbf5414d81f",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "The vocals were offbeat, the character lip-sync was terrible",
+            "ko": "보컬이 박자를 벗어나고 입모양도 엉망이었습니다."
+          },
+          "source": "App Store · 1/5",
+          "url": "https://apps.apple.com/us/app/invideo-ai-video-editor/id6471394316",
+          "domain": "apps.apple.com",
+          "logo": "/brands/pm/logo-apps-apple-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Catch wrong voice and text first",
+          "ko": "음성·글자 오류 먼저 잡기"
+        },
+        "problem": {
+          "en": "Wrong-language voice and typos slip into final videos.",
+          "ko": "다른 언어 음성과 오타가 완성 영상에 그대로 들어갑니다."
+        },
+        "opportunity": {
+          "en": "Pre-export check re-renders wrong shots.",
+          "ko": "내보내기 전 검사가 틀린 음성·글자 장면을 다시 만듭니다."
+        },
+        "detail": {
+          "en": "Creators reported videos with Russian voice-over and misspelled on-screen text. With a pre-export check, they can fix wrong speech and text before posting.",
+          "ko": "크리에이터들은 음성이 러시아어로 나오고 화면 글자에 오타가 난다고 남겼습니다. 이에 따라, 내보내기 전 음성·글자를 검사하는 해결책을 통해 올리기 전에 고칠 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "InVideo",
+          "domain": "invideo.io",
+          "logo": ""
+        },
+        {
+          "name": "Synthesia",
+          "domain": "synthesia.io",
+          "logo": ""
+        },
+        {
+          "name": "HeyGen",
+          "domain": "heygen.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Nothing wrong gets exported",
+            "ko": "틀린 언어·오타 없는 영상"
+          },
+          "sub": {
+            "en": "what the check reads",
+            "ko": "검사하는 대상"
+          },
+          "activity": {
+            "en": "Every export is read for spoken language, subtitle text and on-screen words before it can be downloaded.",
+            "ko": "내보내기 전에 음성 언어·자막·화면 글자를 읽고, 틀린 장면은 다시 만듭니다."
+          }
+        },
+        "children": [
+          {
+            "id": "read-voice",
+            "name": {
+              "en": "Read script and voice",
+              "ko": "대본·음성 읽기"
+            },
+            "activity": {
+              "en": "Transcribes the voice track and checks its language against the script.",
+              "ko": "음성 트랙을 받아 적어 대본과 언어가 같은지 확인합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "read-text",
+            "name": {
+              "en": "Read on-screen text",
+              "ko": "화면 글자 읽기"
+            },
+            "activity": {
+              "en": "Reads every word drawn in the frame and checks the spelling.",
+              "ko": "화면에 그려진 모든 단어를 읽고 철자를 확인합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "rerender-shot",
+            "name": {
+              "en": "Re-render bad shot",
+              "ko": "틀린 장면 재생성"
+            },
+            "activity": {
+              "en": "Replaces only the shot that failed, keeping the rest of the edit.",
+              "ko": "검사에 실패한 장면만 다시 만들어 나머지 편집은 유지합니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "qa-slack",
+            "name": {
+              "en": "QA report to Slack",
+              "ko": "Slack QA 리포트"
+            },
+            "activity": {
+              "en": "Posts the weekly list of failed checks and the model behind each.",
+              "ko": "매주 실패한 검사와 해당 모델 목록을 Slack에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Read voice language, subtitles and on-screen text.",
+              "ko": "내보내기 전에 음성 언어·자막·화면 글자를 읽습니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Voice check · text check",
+              "ko": "음성 검사 · 글자 검사"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Pre-export check",
+              "ko": "내보내기 전 검수"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Voice language check against the script",
+                  "ko": "대본 대비 음성 언어 검사"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Spelling check on text and subtitles",
+                  "ko": "화면 글자·자막 철자 검사"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Re-render only the failed shot",
+                  "ko": "실패한 장면만 다시 만들기"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · style and brand word list",
+                  "ko": "나중 · 브랜드 고유어 목록"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of exports that pass the check first time.",
+              "ko": "검사를 한 번에 통과한 내보내기 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Clean-export share",
+              "ko": "정상 내보내기 비율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "First-time pass rate",
+              "ko": "첫 검사 통과율"
+            },
+            "cardDesc": {
+              "en": "Passed ÷ all exports.",
+              "ko": "통과 ÷ 전체 내보내기."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Exports that pass without a re-render",
+                  "ko": "재생성 없이 통과한 내보내기"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with projects checked off",
+                  "ko": "검사 끄기 그룹과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · exports blocked by mistake",
+                  "ko": "가드레일 · 잘못 막힌 내보내기"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on new projects for three weeks.",
+              "ko": "새 프로젝트를 3주 동안 A/B로 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "QA gate A/B · 3 weeks",
+              "ko": "검수 게이트 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "QA gate A/B",
+              "ko": "검수 게이트 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, new projects only.",
+              "ko": "3주, 새 프로젝트만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Run the check on every export in group A",
+                  "ko": "A그룹의 모든 내보내기에 검사 적용"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Record pass, failure type and re-render",
+                  "ko": "통과·실패 유형·재생성 기록"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if rework drops without false blocks",
+                  "ko": "오차단 없이 재작업이 줄면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "The check blocks a correct export.",
+              "ko": "멀쩡한 내보내기를 막을 수 있음."
+            },
+            "fix": {
+              "en": "Let the user override after one warning.",
+              "ko": "경고 한 번 뒤 사용자가 넘길 수 있게 합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Dialects and brand names flagged",
+              "ko": "방언·브랜드명을 오류로 볼 수 있음."
+            },
+            "fix": {
+              "en": "Keep an allow-list of names per project.",
+              "ko": "프로젝트별 허용 목록을 둡니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Extra checks slow every export.",
+              "ko": "검사 때문에 내보내기가 느려짐."
+            },
+            "fix": {
+              "en": "Run the check while the user previews.",
+              "ko": "미리보기 동안 검사를 돌립니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "Before download, a video's voice, subtitles and on-screen text are read; a wrong shot is re-rendered on its own.",
+          "ko": "영상을 내려받기 전에 음성·자막·화면 글자를 읽고, 틀린 장면만 다시 만들어 내보냅니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Export is requested",
+              "ko": "내보내기 요청"
+            },
+            "description": {
+              "en": "When the user clicks export, the draft enters a check of voice, subtitles and on-screen text.",
+              "ko": "사용자가 내보내기를 누르면 초안이 음성·자막·화면 글자 검사로 들어갑니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Does it pass?",
+              "ko": "통과하나요?"
+            },
+            "description": {
+              "en": "A wrong language, a missing character or a misspelled word sends the shot back for a re-render.",
+              "ko": "언어가 다르거나 글자가 빠지거나 철자가 틀리면 그 장면을 다시 만들도록 보냅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Clean file, or one re-render",
+              "ko": "정상 파일 또는 한 번 재생성"
+            },
+            "description": {
+              "en": "A passing draft downloads at once. A failed shot is re-rendered alone, then checked again before export.",
+              "ko": "통과한 초안은 바로 내려받습니다. 실패한 장면만 다시 만든 뒤 다시 검사합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Draft ready",
+              "ko": "초안 완성"
+            },
+            "note": {
+              "en": "user taps Export",
+              "ko": "내보내기 누름"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Check passed?",
+              "ko": "검사 통과?"
+            },
+            "note": {
+              "en": "voice · subtitles · text",
+              "ko": "음성·자막·글자"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Export ready",
+              "ko": "내보내기 완료"
+            },
+            "note": {
+              "en": "file can download",
+              "ko": "파일 내려받기 가능"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Text reader",
+              "ko": "글자 판독기"
+            },
+            "note": {
+              "en": "reads every frame",
+              "ko": "모든 프레임 읽기"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side",
+            "type": "page",
+            "label": {
+              "en": "Shot flagged",
+              "ko": "장면 표시"
+            },
+            "note": {
+              "en": "wrong language or typo",
+              "ko": "언어 오류·오타"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Re-render shot",
+              "ko": "장면 재생성"
+            },
+            "note": {
+              "en": "one tap",
+              "ko": "한 번 누름"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "sidecheck",
+            "type": "logic",
+            "label": {
+              "en": "Now clean?",
+              "ko": "이제 정상?"
+            },
+            "note": {
+              "en": "checked again",
+              "ko": "다시 검사"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "stop",
+            "type": "page",
+            "label": {
+              "en": "Needs a fix",
+              "ko": "수정 필요"
+            },
+            "note": {
+              "en": "shown to user",
+              "ko": "사용자에게 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "side",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "sidecheck"
+          },
+          {
+            "from": "sidecheck",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "sidecheck",
+            "to": "stop",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "icon": "chart",
+          "name": {
+            "en": "Clean exports without rework",
+            "ko": "재작업 없는 정상 내보내기"
+          },
+          "activity": {
+            "en": "Share of exports that pass the check first time.",
+            "ko": "검사를 한 번에 통과한 내보내기 비율."
+          }
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log check results",
+              "ko": "검사 결과 기록"
+            },
+            "activity": {
+              "en": "Record each check, failure type and model.",
+              "ko": "검사·실패 유형·모델을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split projects into check on vs off for 3 weeks.",
+              "ko": "프로젝트를 검사 켜기·끄기로 나눠 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-kpi",
+            "name": {
+              "en": "Re-render rate",
+              "ko": "재생성 비율"
+            },
+            "activity": {
+              "en": "Track how many shots need a second render.",
+              "ko": "두 번째 렌더가 필요한 장면 수를 봅니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "track-mail",
+            "name": {
+              "en": "Weekly model report",
+              "ko": "주간 모델 리포트"
+            },
+            "activity": {
+              "en": "Email the failure list per model to the team.",
+              "ko": "모델별 실패 목록을 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shot-plan-approval",
+      "topic": {
+        "en": "Shot plan first",
+        "ko": "장면 계획 먼저"
+      },
+      "title": {
+        "en": "See each shot and its cost first",
+        "ko": "렌더 전에 장면·비용 먼저 보기"
+      },
+      "problem": {
+        "en": "Creators write long briefs, then pay for clips that ignore half of it and pay again to fix them.",
+        "ko": "긴 지시를 적어 렌더를 기다려도 결과가 절반만 따르고, 고치려면 크레딧을 또 씁니다."
+      },
+      "feature": {
+        "en": "An editable shot list with model and cost per shot; nothing renders until approved.",
+        "ko": "장면별 모델·크레딧 비용이 적힌 편집 가능한 장면 목록을 먼저 승인받습니다."
+      },
+      "how": [
+        {
+          "en": "Turn one sentence into shots with dialogue, camera and a model for each.",
+          "ko": "한 문장을 대사·카메라·모델이 적힌 장면들로 나눕니다."
+        },
+        {
+          "en": "Show the cost per shot, let users edit or drop one, then render approved shots.",
+          "ko": "장면별 비용을 보여주고 수정·삭제하게 한 뒤 승인된 장면만 렌더합니다."
+        }
+      ],
+      "flow": {
+        "en": "Idea → shot plan with costs → edit and approve → render",
+        "ko": "아이디어 → 비용 포함 장면 계획 → 수정·승인 → 렌더"
+      },
+      "success": {
+        "en": "First-plan approval rate",
+        "ko": "첫 계획 승인율"
+      },
+      "validation": {
+        "en": "Plan-first pilot, 4 weeks",
+        "ko": "계획 먼저 실험 4주"
+      },
+      "planTask": {
+        "id": "pm-shot-plan-approval",
+        "en": "Ship an editable shot plan before rendering",
+        "ko": "렌더 전 편집 가능한 장면 계획 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 12,
+        "end": 28,
+        "stepsEn": [
+          "Split the idea into shots with dialogue, camera and model.",
+          "Show the credit cost of each shot and let users edit or drop it.",
+          "Render only approved shots and record how often the first plan is accepted."
+        ],
+        "stepsKo": [
+          "아이디어를 대사·카메라·모델이 적힌 장면으로 나눕니다.",
+          "장면별 크레딧 비용을 보여주고 수정·삭제하게 합니다.",
+          "승인된 장면만 렌더하고 첫 계획이 승인된 비율을 기록합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "OpenArt Director is misleading and unreliable; their Director repeatedly fails to follow instructions.",
+            "ko": "OpenArt Director는 지시를 제대로 따르지 않고 믿을 수 없습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b3046f8bdf0f2a54cf02134",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Despite extensive and detailed instructions, the application produced irrelevant footage, plain grey backgrounds.",
+            "ko": "자세한 지시를 줬는데도 엉뚱한 영상과 회색 배경만 나왔습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b25a65e0f47f9050f6cea3d",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "It repeatedly missed key instructions in my prompts. I spent more credits trying to fix the same scene.",
+            "ko": "프롬프트의 핵심 지시를 계속 빠뜨려 같은 장면을 고치느라 크레딧을 더 썼습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b21bf92eb69d69696b66b05",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "You need to be an ads creative expert or you will burn through credits attempting to direct it for a usable output.",
+            "ko": "광고 전문가가 아니면 쓸 만한 결과를 얻기까지 크레딧을 다 써버립니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b17c7d9c67d5cb445fa9f88",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Approve the plan before render",
+          "ko": "렌더 전 계획 승인"
+        },
+        "problem": {
+          "en": "Long briefs come back half-followed after paying.",
+          "ko": "긴 지시를 적어도 크레딧을 쓴 뒤에야 절반만 반영된 걸 압니다."
+        },
+        "opportunity": {
+          "en": "An editable shot list with cost per shot, approved first.",
+          "ko": "장면별 비용이 적힌 목록을 먼저 승인받고 렌더합니다."
+        },
+        "detail": {
+          "en": "Users posted that renders ignore much of a detailed brief. With an editable shot plan and cost per shot, they can fix the plan before spending.",
+          "ko": "유저들은 자세한 지시를 렌더가 절반도 따르지 않는다고 게시했습니다. 이에 따라, 장면별 비용이 적힌 계획을 먼저 승인하는 해결책을 통해 크레딧을 쓰기 전에 고칠 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "OpenArt",
+          "domain": "openart.ai",
+          "logo": ""
+        },
+        {
+          "name": "InVideo",
+          "domain": "invideo.io",
+          "logo": ""
+        },
+        {
+          "name": "Creatify",
+          "domain": "creatify.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Every shot is agreed first",
+            "ko": "렌더 전에 모든 장면 합의"
+          },
+          "sub": {
+            "en": "the approved shot plan",
+            "ko": "승인된 장면 계획"
+          },
+          "activity": {
+            "en": "The idea becomes a shot list with model and credit cost, and only approved shots are rendered.",
+            "ko": "아이디어를 모델·크레딧 비용이 적힌 장면 목록으로 만들고, 승인된 장면만 렌더합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "shot-writer",
+            "name": {
+              "en": "Shot planner",
+              "ko": "장면 설계"
+            },
+            "activity": {
+              "en": "Splits the idea into shots with dialogue, camera and a suggested model.",
+              "ko": "아이디어를 대사·카메라·추천 모델이 적힌 장면으로 나눕니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "cost-estimate",
+            "name": {
+              "en": "Cost per shot",
+              "ko": "장면별 비용"
+            },
+            "activity": {
+              "en": "Shows the credits each shot will use before anything renders.",
+              "ko": "렌더 전에 장면마다 쓸 크레딧을 보여줍니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "plan-approve",
+            "name": {
+              "en": "Edit and approve",
+              "ko": "수정·승인"
+            },
+            "activity": {
+              "en": "Users edit a line, swap a model or drop a shot, then approve the plan.",
+              "ko": "사용자가 대사·모델을 바꾸거나 장면을 빼고 계획을 승인합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "render-approved",
+            "name": {
+              "en": "Render approved shots",
+              "ko": "승인 장면 렌더"
+            },
+            "activity": {
+              "en": "Starts rendering only the approved shots and reports progress.",
+              "ko": "승인된 장면만 렌더하고 진행 상황을 알려줍니다."
+            },
+            "icon": "play"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A shot list with model and cost, approved before any render.",
+              "ko": "렌더 전에 모델·비용이 적힌 장면 목록을 승인합니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Shot list · cost · approve",
+              "ko": "장면 목록 · 비용 · 승인"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Shot plan first",
+              "ko": "장면 계획 먼저"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Editable shot list with dialogue and camera",
+                  "ko": "대사·카메라가 든 편집 장면 목록"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Model and credit cost shown per shot",
+                  "ko": "장면별 모델·크레딧 비용 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Render starts only after approval",
+                  "ko": "승인 후에만 렌더 시작"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · share the plan for team review",
+                  "ko": "나중 · 팀 검토용 계획 공유"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of shot plans approved without a rewrite.",
+              "ko": "다시 쓰지 않고 승인된 장면 계획 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "First-plan approval rate",
+              "ko": "첫 계획 승인율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Plan approval rate",
+              "ko": "계획 승인율"
+            },
+            "cardDesc": {
+              "en": "Approved ÷ plans shown.",
+              "ko": "승인 ÷ 제시된 계획."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Plans approved with no shot dropped",
+                  "ko": "장면 삭제 없이 승인된 계획"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with direct-render projects",
+                  "ko": "바로 렌더한 프로젝트와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · time added before first clip",
+                  "ko": "가드레일 · 첫 클립까지 걸리는 시간"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Plan-first pilot on new projects for four weeks.",
+              "ko": "새 프로젝트에 4주 동안 계획 먼저 방식을 적용합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Plan-first pilot · 4 weeks",
+              "ko": "계획 먼저 실험 · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Plan-first pilot",
+              "ko": "계획 먼저 실험"
+            },
+            "cardDesc": {
+              "en": "Four weeks, new projects only.",
+              "ko": "4주, 새 프로젝트만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show the shot plan before every first render",
+                  "ko": "첫 렌더 전에 장면 계획을 보여줍니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Record approvals, edits and re-renders",
+                  "ko": "승인·수정·재렌더를 기록합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if approval tops 60% and rework drops",
+                  "ko": "승인율 60% 이상이면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Users skip the plan to go faster.",
+              "ko": "빨리 받으려고 계획을 건너뛸 수 있음."
+            },
+            "fix": {
+              "en": "Keep approval to one tap on a single screen.",
+              "ko": "한 화면에서 한 번 누르면 승인되게 합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Cost estimates are off sometimes.",
+              "ko": "모델에 따라 비용 예측이 틀릴 수 있음."
+            },
+            "fix": {
+              "en": "Label estimates as a range until render.",
+              "ko": "렌더 전까지는 범위로 표시합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Renders still miss the plan.",
+              "ko": "계획은 맞아도 렌더가 어길 수 있음."
+            },
+            "fix": {
+              "en": "Show the approved line beside each shot.",
+              "ko": "장면 옆에 승인된 문장을 함께 띄웁니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "The user approves a shot list with model and credit cost before any render starts, and only approved shots are rendered.",
+          "ko": "사용자가 렌더 전에 모델·크레딧 비용이 적힌 장면 목록을 승인하고, 승인된 장면만 렌더됩니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Idea becomes a plan",
+              "ko": "아이디어가 계획으로"
+            },
+            "description": {
+              "en": "The agent splits one idea into shots with dialogue, camera and a suggested model, and shows the cost of each shot.",
+              "ko": "에이전트가 아이디어를 대사·카메라·추천 모델이 적힌 장면으로 나누고 장면별 비용을 보여줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is the plan approved?",
+              "ko": "계획이 승인됐나요?"
+            },
+            "description": {
+              "en": "The user edits a line, swaps a model or drops a shot. Approving the plan unlocks rendering.",
+              "ko": "사용자가 대사·모델을 바꾸거나 장면을 뺍니다. 승인하면 렌더가 열립니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Approved shots render",
+              "ko": "승인 장면 렌더"
+            },
+            "description": {
+              "en": "Only approved shots are rendered, with the approved line shown beside each one.",
+              "ko": "승인된 장면만 렌더하고, 각 장면 옆에 승인된 문장을 보여줍니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "One-line idea",
+              "ko": "한 줄 아이디어"
+            },
+            "note": {
+              "en": "typed by the user",
+              "ko": "사용자가 입력"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Plan approved?",
+              "ko": "계획 승인?"
+            },
+            "note": {
+              "en": "user taps Approve",
+              "ko": "승인을 누름"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Shots render",
+              "ko": "승인 장면 렌더"
+            },
+            "note": {
+              "en": "cost as quoted",
+              "ko": "안내한 비용대로"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Shot planner",
+              "ko": "장면 설계기"
+            },
+            "note": {
+              "en": "drafts the shot list",
+              "ko": "장면 목록 초안"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side",
+            "type": "page",
+            "label": {
+              "en": "Plan editor",
+              "ko": "계획 편집"
+            },
+            "note": {
+              "en": "edit line or model",
+              "ko": "대사·모델 수정"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Approve plan",
+              "ko": "계획 승인"
+            },
+            "note": {
+              "en": "one tap",
+              "ko": "한 번 누름"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "sidecheck",
+            "type": "logic",
+            "label": {
+              "en": "All shots ok?",
+              "ko": "모두 정상?"
+            },
+            "note": {
+              "en": "cost within budget",
+              "ko": "예산 내 비용"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "stop",
+            "type": "page",
+            "label": {
+              "en": "Back to edit",
+              "ko": "편집으로 되돌림"
+            },
+            "note": {
+              "en": "shown to user",
+              "ko": "사용자에게 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "side",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "sidecheck"
+          },
+          {
+            "from": "sidecheck",
+            "to": "result",
+            "mark": "yes"
+          },
+          {
+            "from": "sidecheck",
+            "to": "stop",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "icon": "chart",
+          "name": {
+            "en": "Plans approved as written",
+            "ko": "첫 계획 승인율"
+          },
+          "activity": {
+            "en": "Share of shot plans approved without a rewrite.",
+            "ko": "다시 쓰지 않고 승인된 장면 계획 비율."
+          }
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log plan events",
+              "ko": "계획 이벤트 기록"
+            },
+            "activity": {
+              "en": "Record edits, drops and approvals per shot.",
+              "ko": "장면별 수정·삭제·승인을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split new projects into plan-first vs direct render.",
+              "ko": "새 프로젝트를 계획 먼저·바로 렌더로 나눕니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-kpi",
+            "name": {
+              "en": "Rework credits saved",
+              "ko": "아낀 재작업 크레딧"
+            },
+            "activity": {
+              "en": "Compare credits spent on re-renders per project.",
+              "ko": "프로젝트당 재렌더 크레딧을 비교합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly plan digest",
+              "ko": "주간 계획 요약"
+            },
+            "activity": {
+              "en": "Post approval and rework numbers to Slack.",
+              "ko": "승인율·재작업 수치를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    }
+  ]
+}

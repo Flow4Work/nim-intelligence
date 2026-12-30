@@ -1,0 +1,153 @@
+{
+  "checkedAt": "2026-12-29",
+  "source": "https://nim.video",
+  "sourceRead": "2026-12-29T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 5000000,
+  "perkOpens": 500,
+  "registeredUsers": 5000000,
+  "livePerks": 50,
+  "monthlyVisitors": 111700,
+  "monthlyOpens": 0,
+  "catalogueCount": 6,
+  "top": [
+    [
+      "nim",
+      28110
+    ],
+    [
+      "nim video",
+      3890
+    ],
+    [
+      "higgsfield ai",
+      1230000
+    ],
+    [
+      "nim ai",
+      1800
+    ],
+    [
+      "runway",
+      903180
+    ]
+  ],
+  "issues": [
+    {
+      "id": "video-credit-mismatch",
+      "severity": "high",
+      "url": "https://nim.video/subscription",
+      "title": "Plan cards promise 10-credit videos, but no published video model costs 10 credits",
+      "titleKo": "요금 카드는 영상 1편 10크레딧을 약속하지만, 공개된 영상 모델 중 10크레딧짜리는 없다",
+      "reproduce": "Open https://nim.video/subscription and read the plan cards, then open the FAQ 'How many credits does each model cost?' and compare.",
+      "reproduceKo": "https://nim.video/subscription을 열어 요금 카드를 읽고, FAQ 'How many credits does each model cost?'의 모델별 크레딧 표와 비교한다.",
+      "observed": "Every paid plan card divides credits by 10 per video: Starter 1,700 credits = 'Up to 170 videos, 850 images', Pro 4,500 = 'Up to 450 videos', Max 12,000 = 'Up to 1200 videos'. In the same page's published table the cheapest video model is Grok Imagine 1.5 Lite at 20 credits, then Veo 3.1 Lite video-only 25, MiniMax H3 30, LTX-2.3 Fast 30, Hailuo 2.3 Fast 35, while flagship models cost 150-325 credits (Wan 3.0 Prime 325, Seedance 2.6 300, Veo 3.1 + Sound 300).",
+      "observedKo": "모든 유료 요금 카드가 영상 1편을 10크레딧으로 나눈다. Starter 1,700크레딧='최대 170편, 이미지 850장', Pro 4,500='최대 450편', Max 12,000='최대 1200편'. 그런데 같은 페이지의 공개 표에서 가장 싼 영상 모델은 Grok Imagine 1.5 Lite 20크레딧, 이어 Veo 3.1 Lite(영상만) 25, MiniMax H3 30, LTX-2.3 Fast 30, Hailuo 2.3 Fast 35이고, 주력 모델은 150~325크레딧(Wan 3.0 Prime 325, Seedance 2.6 300, Veo 3.1 + Sound 300)이다.",
+      "impact": "The headline video allowance overstates what a buyer gets by 2-30x depending on model, and the '$0.02/s Starting price' on the homepage cannot be reproduced from any published number. Buyers comparing against Krea, Higgsfield or Kaiber cannot tell the real cost per clip.",
+      "impactKo": "대표 영상 편수는 모델에 따라 실제의 2~30배를 부풀려 보여주며, 홈페이지의 '$0.02/s 시작가'도 공개된 수치로는 재현할 수 없다. Krea, Higgsfield, Kaiber와 비교하는 구매자는 클립당 실제 비용을 알 수 없다.",
+      "recommendation": "Quote the video count at the cheapest real model (e.g. 'up to 85 videos at 20 credits') or at a stated mixed average, and publish a dollars-per-second table per model.",
+      "recommendationKo": "영상 편수는 가장 싼 실제 모델 기준(예: 20크레딧 기준 최대 85편)이나 명시한 혼합 평균으로 표기하고, 모델별 초당 달러 표를 공개하라.",
+      "screenshot": null
+    },
+    {
+      "id": "welcome-pack-autorenew",
+      "severity": "medium",
+      "url": "https://nim.video/subscription",
+      "title": "No Free plan card, and the only trial path is a $5 pack that auto-renews after 3 days",
+      "titleKo": "무료 요금제 카드가 없고, 유일한 체험 경로가 3일 뒤 자동 갱신되는 $5 팩이다",
+      "reproduce": "Open https://nim.video/subscription logged out: the cards are Starter, Pro, Max, Team. Then read FAQ 'Can I try Nim before buying a subscription?' and 'Can I download my creations without Nim watermark?'. Click 'Try for free' on https://nim.video/.",
+      "reproduceKo": "로그아웃 상태로 https://nim.video/subscription을 열면 카드는 Starter, Pro, Max, Team뿐이다. 이어 FAQ 'Can I try Nim before buying a subscription?', 'Can I download my creations without Nim watermark?'를 읽고, https://nim.video/의 'Try for free'를 클릭한다.",
+      "observed": "Pricing shows no Free plan, yet the FAQ says 'The watermark is applied on Free and Starter plans' and that 'with the $5 Welcome pack you get 2000 credits ... After 3 days your plan renews automatically'. The homepage CTA 'Try for free' links straight to /login. No free-tier limits or welcome-pack renewal price are stated.",
+      "observedKo": "요금 페이지에 무료 요금제가 없는데, FAQ에는 '워터마크는 Free와 Starter 플랜에 적용된다', '$5 웰컴 팩으로 2000크레딧을 체험하게 되며 3일 뒤 플랜이 자동 갱신된다'고 적혀 있다. 홈페이지 'Try for free'는 곧바로 /login으로 연결된다. 무료 한도나 웰컴 팩 갱신 가격은 안내되지 않는다.",
+      "impact": "A first-time visitor cannot see what 'free' includes and may not notice the 3-day auto-renewal, which is a refund/chargeback and trust risk.",
+      "impactKo": "첫 방문자는 '무료'에 무엇이 포함되는지 알 수 없고 3일 자동 갱신을 놓치기 쉬워 환불·분쟁과 신뢰 훼손 위험이 있다.",
+      "recommendation": "Show a Free tier card with its limits, and put 'then $X every 3 days/month, cancel anytime' beside the Welcome pack.",
+      "recommendationKo": "무료 요금제 카드와 한도를 표시하고, 웰컴 팩 옆에 '이후 3일/월마다 $X 자동 결제, 언제든 취소'를 명시하라.",
+      "screenshot": null
+    },
+    {
+      "id": "annual-default-toggle",
+      "severity": "medium",
+      "url": "https://nim.video/subscription",
+      "title": "Pricing defaults to annual billing and headlines the monthly-equivalent price",
+      "titleKo": "요금 페이지가 연간 결제를 기본값으로 두고 월 환산 가격을 대표 숫자로 보여준다",
+      "reproduce": "Open https://nim.video/subscription logged out without touching the Monthly/Annual toggle and look at the four plan cards.",
+      "reproduceKo": "로그아웃 상태로 https://nim.video/subscription을 열어 Monthly/Annual 토글을 건드리지 않고 네 개 카드를 본다.",
+      "observed": "The page loads with 'Annual · Save up to 47%' selected; cards show the old price struck through next to the annual-equivalent: $17 -> $14, $30 -> $20, $75 -> $40, $200 -> $160, followed by '/month'. The amount actually charged for the year ($168, $240, $480, $1,920) is only in the FAQ ('I accidentally purchased an annual plan...').",
+      "observedKo": "페이지는 'Annual · Save up to 47%'가 선택된 상태로 열리고, 카드에는 취소선 가격과 연간 환산가가 나란히 붙는다: $17 → $14, $30 → $20, $75 → $40, $200 → $160 뒤에 '/month'. 1년치 실제 청구액($168, $240, $480, $1,920)은 FAQ('I accidentally purchased an annual plan...')에만 나온다.",
+      "impact": "Buyers can mistake $14 for a monthly price and meet a $168 charge at checkout; the FAQ itself has a dedicated question for people who accidentally bought annual.",
+      "impactKo": "구매자가 $14를 월 가격으로 오인한 뒤 결제창에서 $168 청구를 마주칠 수 있고, FAQ에 '실수로 연간 플랜을 구매했다'는 질문이 따로 있을 정도다.",
+      "recommendation": "Default to Monthly, or label the number 'Billed annually: $168/yr ($14/mo)'.",
+      "recommendationKo": "기본값을 월간으로 두거나 '연간 결제: $168/년(월 $14)'처럼 표기하라.",
+      "screenshot": null
+    },
+    {
+      "id": "trustpilot-unclaimed",
+      "severity": "medium",
+      "url": "https://www.trustpilot.com/review/nim.video",
+      "title": "Trustpilot shows an unclaimed profile at 2.0/5 from 11 reviews next to 2K-7K-review rivals",
+      "titleKo": "트러스트파일럿에 미청구 프로필이 리뷰 11건·2.0/5로 노출되고, 경쟁사는 리뷰 2천~7천 건이다",
+      "reproduce": "Open https://www.trustpilot.com/review/nim.video and read the header and the 'People also looked at' box.",
+      "reproduceKo": "https://www.trustpilot.com/review/nim.video를 열어 상단과 'People also looked at' 영역을 읽는다.",
+      "observed": "Page shows 'NIM Reviews 11 · 2.0 Poor', 'Unclaimed profile', 'This company hasn't invited their customers'. The same page's competitor strip lists OpenArt 3.4 (2K reviews), Higgsfield AI 4.0 (6.5K reviews), Lovart 1.5 (86), Vidu and others.",
+      "observedKo": "페이지에는 'NIM 리뷰 11건 · 2.0 Poor', '미청구 프로필', '이 회사는 고객에게 리뷰를 요청한 적이 없음'이 표시된다. 같은 페이지의 경쟁사 목록에는 OpenArt 3.4(리뷰 2천), Higgsfield AI 4.0(리뷰 6.5천), Lovart 1.5(86건), Vidu 등이 있다.",
+      "impact": "Branded-search due diligence ends on a 2.0 score with no owner replies while the same screen promotes better-reviewed rivals.",
+      "impactKo": "브랜드 검색 후 비교 검토가 답변 없는 2.0점에서 끝나고, 같은 화면에서 더 좋은 평점의 경쟁사를 홍보하는 꼴이 된다.",
+      "recommendation": "Claim the profile, reply to all 11 reviews, and invite happy template users to review.",
+      "recommendationKo": "프로필을 청구하고 11건 모두에 답변하며, 만족한 템플릿 사용자에게 리뷰를 요청하라.",
+      "screenshot": null
+    },
+    {
+      "id": "mcp-signin-gate",
+      "severity": "low",
+      "url": "https://nim.video/mcp",
+      "title": "Every MCP 'Connect' button opens a sign-in dialog; no setup steps or endpoint on the public page",
+      "titleKo": "MCP 페이지의 모든 'Connect' 버튼이 로그인 창을 열고, 공개 페이지에는 설정 방법·엔드포인트가 없다",
+      "reproduce": "Open https://nim.video/mcp logged out and click the top 'Connect in ChatGPT' button.",
+      "reproduceKo": "로그아웃 상태로 https://nim.video/mcp를 열고 상단의 'Connect in ChatGPT' 버튼을 클릭한다.",
+      "observed": "Clicking 'Connect in ChatGPT' opens a 'Sign in to get started' dialog (Continue with Google / Apple / email). The buttons 'Connect in ChatGPT' and 'Connect in Claude' are plain buttons, not links: the page's only hyperlink is the logo. The public page shows skill names (Product creatives, Long videos, Hooks, Characters, Locations, UGC, Voices, Multi-angle) but no install command, MCP endpoint, tool list or credit cost; the endpoint https://mcp.nim.video/mcp, its OAuth 2.1 requirement and the tool list appear only in https://nim.video/llms.txt.",
+      "observedKo": "'Connect in ChatGPT'를 클릭하면 'Sign in to get started' 창(Google/Apple/이메일)이 열린다. 'Connect in ChatGPT', 'Connect in Claude'는 링크가 아닌 일반 버튼이며 페이지의 유일한 하이퍼링크는 로고다. 공개 페이지에는 스킬 이름(Product creatives, Long videos, Hooks, Characters, Locations, UGC, Voices, Multi-angle)만 보이고 설치 명령, MCP 엔드포인트, 도구 목록, 크레딧 소모는 없다. 엔드포인트 https://mcp.nim.video/mcp, OAuth 2.1 요구, 도구 목록은 https://nim.video/llms.txt에만 있다.",
+      "impact": "ChatGPT/Claude users evaluating Nim without an account cannot see how to connect or what it costs; the 'agent-ready' differentiator is hidden behind signup.",
+      "impactKo": "계정 없이 Nim을 검토하는 ChatGPT·Claude 사용자는 연결 방법과 비용을 볼 수 없어, '에이전트 지원' 차별점이 가입 장벽 뒤에 가려진다.",
+      "recommendation": "Show the endpoint, per-client setup steps and credit cost inline, with Connect buttons that lead to a copyable prompt.",
+      "recommendationKo": "엔드포인트, 클라이언트별 설정 단계, 크레딧 비용을 페이지에 바로 보여주고 Connect 버튼은 복사 가능한 프롬프트로 연결하라.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "creators",
+      "labelKo": "크리에이터",
+      "display": "5M+",
+      "value": 5000000,
+      "sourceUrl": "https://nim.video/",
+      "quote": "5M+ Creators"
+    },
+    {
+      "label": "templates",
+      "labelKo": "템플릿",
+      "display": "500+",
+      "value": 500,
+      "sourceUrl": "https://nim.video/",
+      "quote": "500+ Templates"
+    },
+    {
+      "label": "models and tools",
+      "labelKo": "모델·도구",
+      "display": "50+ models and tools",
+      "value": 50,
+      "sourceUrl": "https://nim.video/",
+      "quote": "50+ models and tools"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "creators",
+    "registeredUsersKo": "크리에이터",
+    "perkOpensEn": "templates",
+    "perkOpensKo": "템플릿",
+    "livePerksEn": "models and tools",
+    "livePerksKo": "모델·도구",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}
